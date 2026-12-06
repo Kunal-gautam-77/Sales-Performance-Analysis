@@ -1,0 +1,1201 @@
+Order ID,Order Date,Customer Name,Region,Segment,Category,Product Name,Quantity,Discount,Sales,Profit,Year,Month,Month Number,Profit Margin
+ORD-10756,2024-01-01,Customer 136,East,Corporate,Office Supplies,Paper,6,0.1,313.37,126.59,2024,Jan,1,0.4039633659890864
+ORD-10980,2024-01-01,Customer 040,North,Consumer,Furniture,Office Chair,2,0.1,254.36,76.96,2024,Jan,1,0.30256329611574145
+ORD-10649,2024-01-01,Customer 013,South,Consumer,Office Supplies,Paper,2,0.05,72.69,28.67,2024,Jan,1,0.3944146375017197
+ORD-11138,2024-01-01,Customer 271,West,Home Office,Furniture,Office Chair,3,0.05,1758.09,457.53,2024,Jan,1,0.2602426496937017
+ORD-10213,2024-01-02,Customer 172,South,Consumer,Furniture,Office Chair,2,0.0,1150.27,372.7,2024,Jan,1,0.32401088440105363
+ORD-10069,2024-01-02,Customer 002,North,Corporate,Office Supplies,Pen Set,2,0.05,6.76,2.74,2024,Jan,1,0.4053254437869823
+ORD-10269,2024-01-02,Customer 104,East,Consumer,Office Supplies,Notebook,2,0.0,35.19,15.96,2024,Jan,1,0.45353793691389604
+ORD-10884,2024-01-03,Customer 028,Central,Consumer,Technology,Keyboard,6,0.0,2858.16,1089.55,2024,Jan,1,0.3812067903826238
+ORD-10956,2024-01-04,Customer 143,South,Corporate,Technology,Printer,3,0.05,1423.2,446.05,2024,Jan,1,0.3134134345137718
+ORD-10421,2024-01-05,Customer 008,Central,Consumer,Office Supplies,Paper,3,0.0,74.62,31.59,2024,Jan,1,0.4233449477351916
+ORD-10722,2024-01-05,Customer 103,East,Consumer,Furniture,Desk,1,0.1,436.4,114.29,2024,Jan,1,0.2618927589367553
+ORD-11025,2024-01-05,Customer 256,Central,Corporate,Office Supplies,Paper,5,0.2,213.53,78.75,2024,Jan,1,0.368800636912846
+ORD-10133,2024-01-05,Customer 198,West,Corporate,Office Supplies,Pen Set,1,0.1,39.17,15.44,2024,Jan,1,0.3941792187898902
+ORD-10834,2024-01-05,Customer 258,North,Corporate,Furniture,Office Chair,1,0.1,447.86,115.31,2024,Jan,1,0.2574688518733533
+ORD-10952,2024-01-06,Customer 205,North,Consumer,Office Supplies,Envelope,3,0.05,170.76,71.53,2024,Jan,1,0.41889201218083866
+ORD-10883,2024-01-07,Customer 127,South,Corporate,Technology,Keyboard,5,0.05,4053.13,810.47,2024,Jan,1,0.19996151122712572
+ORD-10863,2024-01-08,Customer 223,North,Corporate,Technology,Mouse,5,0.0,2046.23,583.44,2024,Jan,1,0.28512923767122955
+ORD-10694,2024-01-08,Customer 114,Central,Consumer,Furniture,Filing Cabinet,2,0.2,1002.28,208.16,2024,Jan,1,0.2076864748373708
+ORD-10276,2024-01-09,Customer 234,North,Consumer,Office Supplies,Notebook,4,0.0,103.43,37.44,2024,Jan,1,0.36198395049792126
+ORD-10599,2024-01-09,Customer 113,Central,Consumer,Furniture,Table,7,0.05,671.25,173.59,2024,Jan,1,0.2586070763500931
+ORD-10990,2024-01-10,Customer 279,North,Consumer,Furniture,Office Chair,2,0.1,147.82,39.92,2024,Jan,1,0.27005817886618866
+ORD-10719,2024-01-10,Customer 257,North,Home Office,Furniture,Office Chair,7,0.15,2749.06,760.91,2024,Jan,1,0.2767891570209453
+ORD-11100,2024-01-11,Customer 179,West,Consumer,Office Supplies,Storage Box,1,0.0,35.17,14.83,2024,Jan,1,0.4216661927779357
+ORD-10688,2024-01-12,Customer 057,Central,Consumer,Office Supplies,Envelope,5,0.0,293.89,125.01,2024,Jan,1,0.4253632311409031
+ORD-10513,2024-01-12,Customer 233,North,Consumer,Office Supplies,Notebook,5,0.0,229.94,86.73,2024,Jan,1,0.3771853527007046
+ORD-10994,2024-01-13,Customer 241,South,Consumer,Technology,Mouse,1,0.05,851.52,253.6,2024,Jan,1,0.2978203682826005
+ORD-10054,2024-01-14,Customer 034,East,Corporate,Technology,Headphones,7,0.1,3726.89,1158.72,2024,Jan,1,0.3109080225067013
+ORD-10139,2024-01-15,Customer 171,North,Home Office,Furniture,Bookshelf,6,0.15,1204.43,321.35,2024,Jan,1,0.26680670524646516
+ORD-10890,2024-01-15,Customer 266,North,Consumer,Furniture,Office Chair,7,0.0,4241.58,1311.21,2024,Jan,1,0.3091324459281683
+ORD-11060,2024-01-15,Customer 143,Central,Corporate,Office Supplies,Envelope,1,0.1,51.13,21.87,2024,Jan,1,0.4277332290240563
+ORD-11084,2024-01-15,Customer 091,North,Consumer,Furniture,Filing Cabinet,6,0.25,2329.62,615.86,2024,Jan,1,0.26436071118894927
+ORD-10098,2024-01-15,Customer 220,South,Consumer,Technology,Mouse,7,0.2,333.06,65.73,2024,Jan,1,0.1973518284993695
+ORD-10491,2024-01-16,Customer 250,South,Consumer,Furniture,Desk,3,0.15,1636.02,419.95,2024,Jan,1,0.25669001601447416
+ORD-10341,2024-01-17,Customer 116,Central,Corporate,Technology,Headphones,4,0.1,3150.39,716.08,2024,Jan,1,0.22729884236554843
+ORD-10366,2024-01-18,Customer 280,South,Consumer,Office Supplies,Storage Box,5,0.05,232.03,88.99,2024,Jan,1,0.38352799206999094
+ORD-10560,2024-01-19,Customer 181,North,Consumer,Furniture,Bookshelf,5,0.0,1362.97,426.83,2024,Jan,1,0.31316169834992696
+ORD-10391,2024-01-20,Customer 081,North,Consumer,Technology,Keyboard,5,0.25,2952.41,591.48,2024,Jan,1,0.200338028932296
+ORD-10007,2024-01-21,Customer 259,South,Consumer,Furniture,Desk,2,0.0,1275.82,377.95,2024,Jan,1,0.2962408490225894
+ORD-10048,2024-01-21,Customer 061,South,Consumer,Office Supplies,Storage Box,1,0.0,51.86,20.93,2024,Jan,1,0.40358657925183183
+ORD-10320,2024-01-22,Customer 147,West,Consumer,Technology,Monitor,5,0.05,2311.27,519.89,2024,Jan,1,0.22493693943156792
+ORD-10030,2024-01-22,Customer 247,West,Consumer,Technology,Headphones,6,0.2,1991.6,388.7,2024,Jan,1,0.19516971279373369
+ORD-11105,2024-01-23,Customer 021,South,Corporate,Technology,Headphones,4,0.15,721.04,196.83,2024,Jan,1,0.27298069455231333
+ORD-10481,2024-01-23,Customer 061,West,Corporate,Technology,Monitor,2,0.1,586.94,127.21,2024,Jan,1,0.21673424881589257
+ORD-10746,2024-01-23,Customer 053,North,Corporate,Office Supplies,Storage Box,6,0.15,13.8,5.69,2024,Jan,1,0.41231884057971013
+ORD-11042,2024-01-23,Customer 067,South,Consumer,Technology,Laptop,3,0.2,2420.74,597.07,2024,Jan,1,0.2466477192924478
+ORD-10578,2024-01-25,Customer 284,North,Consumer,Office Supplies,Paper,2,0.25,36.57,10.7,2024,Jan,1,0.29258955427946404
+ORD-11165,2024-01-25,Customer 067,East,Home Office,Technology,Laptop,7,0.0,7049.72,2003.46,2024,Jan,1,0.2841900103833911
+ORD-10906,2024-01-25,Customer 191,North,Corporate,Furniture,Office Chair,6,0.25,2367.6,572.6,2024,Jan,1,0.241848285183308
+ORD-10861,2024-01-26,Customer 160,West,Consumer,Office Supplies,Storage Box,3,0.0,122.83,46.91,2024,Jan,1,0.38190995685093215
+ORD-10966,2024-01-26,Customer 131,East,Home Office,Office Supplies,Storage Box,6,0.0,42.29,17.5,2024,Jan,1,0.4138094112083235
+ORD-10328,2024-01-27,Customer 104,North,Consumer,Technology,Keyboard,5,0.2,4473.83,903.77,2024,Jan,1,0.20201259323666745
+ORD-10164,2024-01-28,Customer 025,West,Corporate,Office Supplies,Storage Box,2,0.0,18.63,8.34,2024,Jan,1,0.4476650563607085
+ORD-10874,2024-01-28,Customer 236,South,Consumer,Furniture,Table,6,0.2,687.66,167.15,2024,Jan,1,0.24307070354535673
+ORD-10117,2024-01-28,Customer 182,North,Corporate,Office Supplies,Envelope,1,0.25,28.26,9.41,2024,Jan,1,0.3329794762915782
+ORD-10894,2024-01-28,Customer 160,East,Consumer,Office Supplies,Notebook,2,0.15,51.75,19.95,2024,Jan,1,0.3855072463768116
+ORD-10613,2024-01-29,Customer 208,West,Consumer,Technology,Laptop,1,0.05,801.16,234.82,2024,Jan,1,0.2931000049927605
+ORD-11126,2024-01-29,Customer 129,South,Corporate,Technology,Printer,5,0.1,3372.64,853.73,2024,Jan,1,0.25313404336069073
+ORD-11195,2024-02-01,Customer 279,East,Corporate,Technology,Mouse,6,0.0,6237.28,2088.67,2024,Feb,2,0.33486872482877156
+ORD-10315,2024-02-02,Customer 139,Central,Corporate,Office Supplies,Storage Box,2,0.1,36.69,13.32,2024,Feb,2,0.36304170073589537
+ORD-10120,2024-02-02,Customer 198,East,Corporate,Technology,Mouse,4,0.15,575.95,157.91,2024,Feb,2,0.27417310530427985
+ORD-10917,2024-02-03,Customer 156,Central,Corporate,Office Supplies,Notebook,5,0.05,88.27,35.48,2024,Feb,2,0.40194856689702047
+ORD-10763,2024-02-03,Customer 231,West,Consumer,Furniture,Filing Cabinet,5,0.25,2371.51,481.7,2024,Feb,2,0.20311953143777592
+ORD-10518,2024-02-04,Customer 257,South,Corporate,Technology,Laptop,5,0.0,4766.7,1544.11,2024,Feb,2,0.323936895546185
+ORD-10064,2024-02-04,Customer 026,Central,Corporate,Office Supplies,Notebook,5,0.15,64.45,27.65,2024,Feb,2,0.4290147401086113
+ORD-10153,2024-02-05,Customer 281,East,Consumer,Office Supplies,Pen Set,3,0.1,143.1,46.81,2024,Feb,2,0.3271139063591894
+ORD-10389,2024-02-05,Customer 119,West,Consumer,Technology,Printer,6,0.0,7149.47,2324.54,2024,Feb,2,0.3251345903962112
+ORD-10547,2024-02-06,Customer 178,West,Home Office,Technology,Printer,3,0.2,2134.38,383.11,2024,Feb,2,0.1794947478893168
+ORD-10274,2024-02-06,Customer 200,West,Consumer,Technology,Keyboard,3,0.0,1791.31,437.31,2024,Feb,2,0.24412859862335387
+ORD-10350,2024-02-06,Customer 014,West,Home Office,Furniture,Bookshelf,3,0.2,854.53,212.56,2024,Feb,2,0.24874492411032967
+ORD-10322,2024-02-07,Customer 090,West,Corporate,Furniture,Bookshelf,7,0.0,2295.82,803.97,2024,Feb,2,0.35018860363617355
+ORD-11051,2024-02-08,Customer 050,South,Corporate,Technology,Monitor,7,0.1,2802.73,601.99,2024,Feb,2,0.21478701123547397
+ORD-10637,2024-02-08,Customer 125,North,Consumer,Furniture,Table,2,0.0,783.68,215.54,2024,Feb,2,0.2750357288689261
+ORD-10585,2024-02-08,Customer 279,North,Consumer,Technology,Headphones,4,0.0,1776.8,396.99,2024,Feb,2,0.22342976136875284
+ORD-10382,2024-02-08,Customer 089,Central,Consumer,Furniture,Office Chair,1,0.0,593.66,192.26,2024,Feb,2,0.3238554054509315
+ORD-10896,2024-02-08,Customer 015,North,Corporate,Office Supplies,Pen Set,1,0.2,41.56,17.73,2024,Feb,2,0.42661212704523577
+ORD-10948,2024-02-09,Customer 152,South,Consumer,Furniture,Bookshelf,6,0.1,951.11,261.43,2024,Feb,2,0.27486831176204646
+ORD-10704,2024-02-10,Customer 035,South,Corporate,Technology,Laptop,2,0.05,273.39,75.88,2024,Feb,2,0.27755221478473974
+ORD-10096,2024-02-10,Customer 151,North,Home Office,Office Supplies,Stapler,5,0.25,158.84,58.67,2024,Feb,2,0.3693653991437925
+ORD-10116,2024-02-10,Customer 095,West,Consumer,Technology,Headphones,1,0.0,697.22,152.66,2024,Feb,2,0.21895527953873956
+ORD-10588,2024-02-11,Customer 088,Central,Consumer,Technology,Printer,3,0.1,1644.21,403.96,2024,Feb,2,0.24568637826068446
+ORD-11032,2024-02-11,Customer 115,West,Consumer,Furniture,Bookshelf,6,0.0,1010.28,370.06,2024,Feb,2,0.36629449261590846
+ORD-10509,2024-02-12,Customer 059,North,Consumer,Technology,Keyboard,6,0.05,229.41,59.07,2024,Feb,2,0.25748659605073887
+ORD-10815,2024-02-12,Customer 102,Central,Corporate,Office Supplies,Stapler,7,0.0,146.86,58.16,2024,Feb,2,0.39602342366880017
+ORD-10845,2024-02-15,Customer 300,South,Consumer,Office Supplies,Notebook,3,0.15,38.04,16.32,2024,Feb,2,0.42902208201892744
+ORD-10346,2024-02-15,Customer 300,North,Consumer,Furniture,Office Chair,2,0.1,1008.08,299.39,2024,Feb,2,0.29699031822871197
+ORD-10425,2024-02-16,Customer 029,West,Consumer,Office Supplies,Notebook,7,0.2,299.69,98.98,2024,Feb,2,0.3302746171043412
+ORD-10851,2024-02-16,Customer 040,North,Consumer,Technology,Monitor,6,0.0,2510.25,681.74,2024,Feb,2,0.2715825117020217
+ORD-10676,2024-02-16,Customer 279,West,Corporate,Technology,Mouse,4,0.0,144.22,35.08,2024,Feb,2,0.24323949521564275
+ORD-10468,2024-02-16,Customer 197,Central,Consumer,Office Supplies,Notebook,2,0.2,18.87,5.86,2024,Feb,2,0.31054583995760465
+ORD-11089,2024-02-16,Customer 111,East,Consumer,Furniture,Table,2,0.0,329.56,111.87,2024,Feb,2,0.3394526034712951
+ORD-10121,2024-02-17,Customer 258,North,Consumer,Office Supplies,Paper,5,0.2,9.43,3.19,2024,Feb,2,0.33828207847295866
+ORD-10858,2024-02-17,Customer 143,North,Corporate,Technology,Headphones,5,0.0,2701.28,713.66,2024,Feb,2,0.26419327133803233
+ORD-11177,2024-02-18,Customer 250,Central,Home Office,Technology,Printer,7,0.15,3483.71,892.67,2024,Feb,2,0.25624119114392413
+ORD-10339,2024-02-18,Customer 246,Central,Corporate,Furniture,Office Chair,5,0.1,1542.6,432.7,2024,Feb,2,0.2805004537793336
+ORD-10401,2024-02-20,Customer 291,East,Consumer,Office Supplies,Paper,5,0.15,84.82,27.49,2024,Feb,2,0.324098090073096
+ORD-10832,2024-02-20,Customer 045,East,Home Office,Office Supplies,Stapler,7,0.1,185.17,73.87,2024,Feb,2,0.39893071231841015
+ORD-10757,2024-02-20,Customer 241,South,Consumer,Technology,Mouse,7,0.2,4998.2,1278.9,2024,Feb,2,0.255872113961026
+ORD-11125,2024-02-20,Customer 165,West,Consumer,Technology,Printer,5,0.15,4076.64,604.78,2024,Feb,2,0.1483525648573335
+ORD-10418,2024-02-22,Customer 128,East,Corporate,Furniture,Filing Cabinet,1,0.1,295.63,93.13,2024,Feb,2,0.3150221560734702
+ORD-10222,2024-02-22,Customer 103,North,Consumer,Office Supplies,Stapler,1,0.05,3.07,1.15,2024,Feb,2,0.3745928338762215
+ORD-10811,2024-02-22,Customer 260,Central,Home Office,Office Supplies,Paper,4,0.05,72.16,30.7,2024,Feb,2,0.4254434589800444
+ORD-10091,2024-02-22,Customer 182,Central,Consumer,Furniture,Bookshelf,6,0.0,537.34,175.39,2024,Feb,2,0.32640413890646514
+ORD-10414,2024-02-23,Customer 141,West,Consumer,Technology,Keyboard,2,0.1,807.11,171.2,2024,Feb,2,0.21211482945323437
+ORD-10284,2024-02-23,Customer 145,Central,Consumer,Office Supplies,Paper,2,0.0,68.26,25.97,2024,Feb,2,0.380457075886317
+ORD-10775,2024-02-23,Customer 248,South,Consumer,Office Supplies,Envelope,3,0.1,92.08,27.76,2024,Feb,2,0.3014769765421373
+ORD-10870,2024-02-25,Customer 210,East,Corporate,Office Supplies,Paper,6,0.1,44.67,17.84,2024,Feb,2,0.3993731811058876
+ORD-10855,2024-02-25,Customer 238,North,Consumer,Technology,Headphones,2,0.0,1482.43,358.71,2024,Feb,2,0.24197432593781829
+ORD-10644,2024-02-27,Customer 067,East,Consumer,Furniture,Filing Cabinet,6,0.0,2224.45,617.73,2024,Feb,2,0.2777001056440918
+ORD-10436,2024-02-27,Customer 143,East,Corporate,Office Supplies,Notebook,5,0.1,75.99,29.15,2024,Feb,2,0.38360310567179895
+ORD-10660,2024-02-27,Customer 146,West,Corporate,Office Supplies,Stapler,5,0.05,270.55,125.52,2024,Feb,2,0.46394381814821656
+ORD-10443,2024-02-27,Customer 137,West,Consumer,Furniture,Bookshelf,2,0.05,267.16,71.9,2024,Feb,2,0.26912711483755053
+ORD-10034,2024-02-28,Customer 128,West,Consumer,Office Supplies,Stapler,5,0.2,215.65,88.33,2024,Feb,2,0.40959888708555525
+ORD-10830,2024-03-01,Customer 142,Central,Consumer,Furniture,Office Chair,4,0.1,1144.79,316.51,2024,Mar,3,0.2764786554739297
+ORD-10554,2024-03-02,Customer 105,North,Corporate,Office Supplies,Pen Set,4,0.0,74.86,36.12,2024,Mar,3,0.4825006679134384
+ORD-10105,2024-03-03,Customer 090,East,Consumer,Office Supplies,Notebook,7,0.2,321.04,132.55,2024,Mar,3,0.412876900074757
+ORD-11185,2024-03-03,Customer 257,East,Home Office,Furniture,Filing Cabinet,7,0.0,1806.09,762.34,2024,Mar,3,0.4220941370585076
+ORD-10731,2024-03-03,Customer 076,South,Consumer,Technology,Headphones,5,0.2,4287.49,1056.45,2024,Mar,3,0.24640290706217394
+ORD-11172,2024-03-03,Customer 102,South,Consumer,Technology,Mouse,6,0.2,4452.72,863.61,2024,Mar,3,0.1939511130275427
+ORD-10099,2024-03-05,Customer 058,South,Consumer,Technology,Laptop,4,0.0,2018.13,520.73,2024,Mar,3,0.25802599436111645
+ORD-10725,2024-03-05,Customer 201,South,Corporate,Office Supplies,Stapler,5,0.15,128.82,43.56,2024,Mar,3,0.33814625058220776
+ORD-10909,2024-03-07,Customer 176,South,Consumer,Office Supplies,Stapler,3,0.05,143.24,63.95,2024,Mar,3,0.4464535046076515
+ORD-11098,2024-03-09,Customer 286,Central,Corporate,Furniture,Bookshelf,2,0.15,514.31,144.71,2024,Mar,3,0.2813672687678638
+ORD-10467,2024-03-09,Customer 067,North,Consumer,Furniture,Table,4,0.0,1277.86,357.74,2024,Mar,3,0.2799524204529448
+ORD-10809,2024-03-09,Customer 045,Central,Consumer,Furniture,Filing Cabinet,6,0.1,779.28,197.04,2024,Mar,3,0.2528487834924546
+ORD-10575,2024-03-09,Customer 033,East,Corporate,Office Supplies,Envelope,6,0.15,159.9,61.66,2024,Mar,3,0.3856160100062539
+ORD-10628,2024-03-10,Customer 021,South,Home Office,Furniture,Desk,5,0.0,1471.76,452.28,2024,Mar,3,0.30730553894656737
+ORD-10005,2024-03-12,Customer 077,South,Consumer,Furniture,Desk,4,0.05,942.89,287.23,2024,Mar,3,0.3046272629893201
+ORD-10766,2024-03-12,Customer 273,East,Corporate,Office Supplies,Stapler,4,0.1,87.13,31.42,2024,Mar,3,0.3606105818891312
+ORD-10849,2024-03-13,Customer 230,North,Corporate,Technology,Laptop,7,0.05,736.36,181.3,2024,Mar,3,0.2462110924004563
+ORD-10600,2024-03-14,Customer 230,West,Consumer,Office Supplies,Storage Box,2,0.05,64.02,24.52,2024,Mar,3,0.3830053108403624
+ORD-10530,2024-03-15,Customer 179,West,Corporate,Technology,Headphones,7,0.1,3827.97,956.4,2024,Mar,3,0.24984521822271336
+ORD-11154,2024-03-15,Customer 022,North,Consumer,Technology,Headphones,7,0.1,5582.49,1468.46,2024,Mar,3,0.26304749314374054
+ORD-10955,2024-03-15,Customer 030,West,Corporate,Technology,Printer,4,0.05,2269.2,614.19,2024,Mar,3,0.27066367001586467
+ORD-10784,2024-03-15,Customer 251,East,Home Office,Furniture,Table,5,0.15,159.2,39.14,2024,Mar,3,0.24585427135678395
+ORD-10566,2024-03-16,Customer 224,North,Corporate,Furniture,Bookshelf,2,0.05,1185.21,333.34,2024,Mar,3,0.2812497363336455
+ORD-10459,2024-03-16,Customer 135,West,Consumer,Office Supplies,Pen Set,7,0.05,255.23,91.44,2024,Mar,3,0.35826509422873487
+ORD-10875,2024-03-18,Customer 180,West,Consumer,Office Supplies,Notebook,1,0.05,8.94,4.41,2024,Mar,3,0.4932885906040269
+ORD-10754,2024-03-18,Customer 102,Central,Consumer,Technology,Mouse,2,0.2,384.35,88.45,2024,Mar,3,0.23012878886431637
+ORD-11027,2024-03-18,Customer 114,West,Consumer,Furniture,Table,5,0.0,1846.72,686.98,2024,Mar,3,0.37200008664009704
+ORD-10847,2024-03-18,Customer 268,East,Consumer,Furniture,Office Chair,5,0.0,946.14,307.98,2024,Mar,3,0.32551208066459514
+ORD-10666,2024-03-20,Customer 176,South,Corporate,Office Supplies,Stapler,3,0.1,43.81,16.34,2024,Mar,3,0.3729742068021
+ORD-10066,2024-03-21,Customer 154,Central,Corporate,Office Supplies,Stapler,1,0.15,37.45,13.43,2024,Mar,3,0.3586114819759679
+ORD-10210,2024-03-21,Customer 169,North,Consumer,Furniture,Table,6,0.0,658.61,259.45,2024,Mar,3,0.39393571309272557
+ORD-10802,2024-03-21,Customer 120,South,Home Office,Technology,Keyboard,5,0.1,4279.06,931.81,2024,Mar,3,0.21776044271405398
+ORD-10751,2024-03-23,Customer 147,West,Consumer,Technology,Monitor,5,0.1,2216.27,487.99,2024,Mar,3,0.2201852662356121
+ORD-11178,2024-03-24,Customer 017,East,Consumer,Furniture,Office Chair,7,0.05,4316.41,1768.17,2024,Mar,3,0.4096390287298936
+ORD-10753,2024-03-25,Customer 295,East,Consumer,Office Supplies,Pen Set,7,0.2,289.77,100.08,2024,Mar,3,0.34537736825758364
+ORD-10899,2024-03-26,Customer 036,West,Consumer,Office Supplies,Envelope,5,0.05,100.29,45.53,2024,Mar,3,0.45398344800079765
+ORD-10158,2024-03-26,Customer 174,West,Corporate,Office Supplies,Paper,5,0.1,139.77,55.11,2024,Mar,3,0.3942906203047864
+ORD-10463,2024-03-26,Customer 021,North,Consumer,Office Supplies,Notebook,3,0.2,73.09,25.36,2024,Mar,3,0.3469694896702695
+ORD-10014,2024-03-28,Customer 109,South,Consumer,Office Supplies,Storage Box,4,0.0,197.33,69.56,2024,Mar,3,0.3525059544924745
+ORD-11033,2024-03-29,Customer 115,Central,Corporate,Technology,Keyboard,1,0.2,427.22,83.67,2024,Mar,3,0.19584757267918168
+ORD-10981,2024-03-30,Customer 172,South,Corporate,Office Supplies,Notebook,5,0.0,155.73,65.12,2024,Mar,3,0.41815963526616584
+ORD-10520,2024-03-30,Customer 058,South,Home Office,Office Supplies,Pen Set,2,0.0,48.24,19.96,2024,Mar,3,0.41376451077943616
+ORD-10698,2024-03-30,Customer 107,North,Consumer,Office Supplies,Envelope,2,0.1,42.8,18.25,2024,Mar,3,0.4264018691588785
+ORD-10634,2024-03-31,Customer 174,North,Corporate,Furniture,Filing Cabinet,1,0.0,528.64,178.32,2024,Mar,3,0.337318401937046
+ORD-10059,2024-04-01,Customer 176,South,Corporate,Technology,Printer,7,0.1,1683.6,439.04,2024,Apr,4,0.2607745307674032
+ORD-10398,2024-04-01,Customer 145,West,Consumer,Furniture,Table,3,0.0,1430.96,546.59,2024,Apr,4,0.38197433890535026
+ORD-10828,2024-04-02,Customer 087,North,Consumer,Technology,Printer,7,0.1,3850.54,968.78,2024,Apr,4,0.2515958800583814
+ORD-10469,2024-04-03,Customer 280,South,Home Office,Technology,Printer,4,0.1,1540.23,280.14,2024,Apr,4,0.18188192672522935
+ORD-11094,2024-04-04,Customer 173,North,Corporate,Office Supplies,Storage Box,2,0.0,49.96,20.08,2024,Apr,4,0.4019215372297838
+ORD-10819,2024-04-04,Customer 186,South,Corporate,Furniture,Bookshelf,4,0.05,2012.95,622.33,2024,Apr,4,0.30916316848406566
+ORD-11005,2024-04-04,Customer 148,West,Home Office,Technology,Printer,1,0.0,954.54,314.84,2024,Apr,4,0.3298342657196136
+ORD-10765,2024-04-04,Customer 288,North,Consumer,Technology,Headphones,6,0.15,3816.55,773.2,2024,Apr,4,0.20259134558698302
+ORD-10146,2024-04-05,Customer 293,Central,Home Office,Furniture,Filing Cabinet,1,0.1,343.69,91.12,2024,Apr,4,0.2651226395880008
+ORD-10446,2024-04-05,Customer 029,North,Consumer,Furniture,Desk,6,0.1,510.24,168.13,2024,Apr,4,0.3295116023831922
+ORD-10543,2024-04-05,Customer 009,West,Corporate,Technology,Keyboard,5,0.0,4119.14,1120.53,2024,Apr,4,0.27203008394956224
+ORD-11070,2024-04-06,Customer 288,East,Consumer,Office Supplies,Paper,6,0.05,175.61,63.97,2024,Apr,4,0.3642731051762428
+ORD-10790,2024-04-07,Customer 133,North,Consumer,Office Supplies,Pen Set,2,0.15,63.7,22.11,2024,Apr,4,0.34709576138147563
+ORD-10541,2024-04-08,Customer 115,South,Consumer,Furniture,Table,7,0.1,3384.67,1072.33,2024,Apr,4,0.3168196604100252
+ORD-10576,2024-04-08,Customer 287,East,Home Office,Technology,Mouse,5,0.15,1428.65,360.57,2024,Apr,4,0.252385118818465
+ORD-10737,2024-04-08,Customer 296,North,Consumer,Technology,Monitor,3,0.1,2361.35,626.22,2024,Apr,4,0.26519575666461986
+ORD-10298,2024-04-08,Customer 278,East,Consumer,Office Supplies,Pen Set,1,0.05,45.76,17.78,2024,Apr,4,0.3885489510489511
+ORD-10357,2024-04-08,Customer 158,West,Corporate,Technology,Printer,6,0.0,6913.58,1884.05,2024,Apr,4,0.2725143847326566
+ORD-10278,2024-04-08,Customer 159,West,Consumer,Technology,Keyboard,2,0.0,2220.98,629.48,2024,Apr,4,0.28342443425875063
+ORD-10349,2024-04-08,Customer 105,West,Consumer,Office Supplies,Paper,1,0.15,20.58,8.32,2024,Apr,4,0.40427599611273085
+ORD-10126,2024-04-08,Customer 010,North,Consumer,Technology,Keyboard,3,0.15,1093.31,245.73,2024,Apr,4,0.22475784544182345
+ORD-10483,2024-04-09,Customer 192,North,Corporate,Office Supplies,Notebook,7,0.2,98.59,32.24,2024,Apr,4,0.32701085302769045
+ORD-10016,2024-04-09,Customer 073,West,Corporate,Technology,Printer,5,0.05,302.48,84.17,2024,Apr,4,0.27826633165829145
+ORD-10422,2024-04-12,Customer 080,North,Corporate,Technology,Monitor,5,0.2,2571.88,446.81,2024,Apr,4,0.17372894536292516
+ORD-10786,2024-04-12,Customer 300,East,Consumer,Office Supplies,Storage Box,2,0.0,46.34,22.8,2024,Apr,4,0.4920155373327579
+ORD-10001,2024-04-12,Customer 046,East,Consumer,Furniture,Desk,7,0.1,2490.37,625.59,2024,Apr,4,0.2512036364074415
+ORD-10292,2024-04-13,Customer 246,Central,Consumer,Furniture,Office Chair,5,0.1,722.66,256.94,2024,Apr,4,0.35554756040184876
+ORD-10378,2024-04-13,Customer 056,West,Consumer,Office Supplies,Paper,2,0.0,49.81,21.48,2024,Apr,4,0.43123870708693035
+ORD-11050,2024-04-13,Customer 137,Central,Consumer,Office Supplies,Notebook,5,0.0,29.82,12.48,2024,Apr,4,0.41851106639839036
+ORD-10736,2024-04-14,Customer 220,North,Corporate,Furniture,Office Chair,3,0.1,380.71,98.33,2024,Apr,4,0.25828058101967377
+ORD-10430,2024-04-15,Customer 258,North,Home Office,Furniture,Table,5,0.1,2057.09,449.09,2024,Apr,4,0.21831324832651947
+ORD-10800,2024-04-15,Customer 098,East,Corporate,Technology,Headphones,2,0.2,1110.36,269.79,2024,Apr,4,0.24297525126985847
+ORD-10072,2024-04-15,Customer 183,West,Consumer,Office Supplies,Notebook,6,0.25,232.67,76.53,2024,Apr,4,0.3289207891004427
+ORD-11122,2024-04-15,Customer 235,Central,Consumer,Office Supplies,Paper,2,0.25,54.21,15.23,2024,Apr,4,0.2809444751890795
+ORD-10004,2024-04-16,Customer 135,West,Consumer,Technology,Keyboard,5,0.0,1483.31,429.01,2024,Apr,4,0.2892247743222927
+ORD-10857,2024-04-16,Customer 249,South,Consumer,Office Supplies,Storage Box,1,0.05,34.27,16.8,2024,Apr,4,0.49022468631456084
+ORD-10586,2024-04-18,Customer 273,West,Consumer,Office Supplies,Storage Box,2,0.2,65.21,17.86,2024,Apr,4,0.2738843735623371
+ORD-10911,2024-04-18,Customer 244,East,Consumer,Furniture,Bookshelf,7,0.25,3119.81,764.69,2024,Apr,4,0.2451078751590642
+ORD-10816,2024-04-20,Customer 167,Central,Corporate,Office Supplies,Notebook,5,0.25,121.74,38.59,2024,Apr,4,0.3169870215212749
+ORD-10915,2024-04-20,Customer 016,West,Home Office,Technology,Monitor,4,0.25,2275.27,436.16,2024,Apr,4,0.19169593059285273
+ORD-10913,2024-04-20,Customer 132,South,Consumer,Furniture,Desk,3,0.1,1283.55,317.23,2024,Apr,4,0.24715048108760862
+ORD-10295,2024-04-21,Customer 203,Central,Consumer,Office Supplies,Storage Box,1,0.1,13.64,4.99,2024,Apr,4,0.3658357771260997
+ORD-10212,2024-04-22,Customer 104,South,Home Office,Technology,Printer,1,0.1,874.17,215.21,2024,Apr,4,0.24618781243922808
+ORD-10977,2024-04-22,Customer 233,West,Home Office,Technology,Printer,7,0.0,8001.6,2193.62,2024,Apr,4,0.27414767046590677
+ORD-10199,2024-04-22,Customer 247,South,Consumer,Furniture,Table,1,0.1,206.21,56.43,2024,Apr,4,0.27365307211095485
+ORD-10207,2024-04-22,Customer 161,South,Corporate,Furniture,Filing Cabinet,2,0.0,1136.91,368.84,2024,Apr,4,0.3244232173171139
+ORD-10524,2024-04-24,Customer 047,North,Consumer,Technology,Mouse,5,0.15,1038.97,229.33,2024,Apr,4,0.220728221219092
+ORD-10359,2024-04-25,Customer 218,North,Consumer,Office Supplies,Notebook,7,0.0,382.43,174.52,2024,Apr,4,0.4563449520173627
+ORD-10439,2024-04-26,Customer 189,North,Consumer,Furniture,Office Chair,5,0.1,1440.41,370.52,2024,Apr,4,0.2572323157989739
+ORD-11148,2024-04-26,Customer 047,South,Home Office,Office Supplies,Envelope,5,0.05,108.23,43.63,2024,Apr,4,0.4031229788413564
+ORD-10658,2024-04-26,Customer 282,North,Home Office,Technology,Laptop,7,0.0,2354.29,684.04,2024,Apr,4,0.2905504419591469
+ORD-10973,2024-04-27,Customer 164,South,Consumer,Office Supplies,Notebook,7,0.1,232.52,75.29,2024,Apr,4,0.3238001032169276
+ORD-10448,2024-04-27,Customer 040,West,Home Office,Technology,Printer,2,0.0,1131.32,344.57,2024,Apr,4,0.3045734186613867
+ORD-10958,2024-04-27,Customer 071,North,Corporate,Office Supplies,Pen Set,2,0.1,80.86,27.65,2024,Apr,4,0.34194904773682905
+ORD-10772,2024-04-27,Customer 136,North,Corporate,Furniture,Office Chair,6,0.05,2753.6,1045.94,2024,Apr,4,0.37984456711214415
+ORD-11079,2024-04-27,Customer 165,West,Consumer,Office Supplies,Storage Box,5,0.1,48.27,20.16,2024,Apr,4,0.4176507147296457
+ORD-10723,2024-04-28,Customer 050,East,Consumer,Technology,Mouse,5,0.0,2564.82,662.35,2024,Apr,4,0.25824424326073564
+ORD-10285,2024-04-29,Customer 089,South,Corporate,Technology,Headphones,5,0.05,1183.42,333.42,2024,Apr,4,0.28174274560173057
+ORD-10434,2024-04-29,Customer 261,South,Home Office,Technology,Headphones,3,0.1,3197.0,705.84,2024,Apr,4,0.22078198310916486
+ORD-10852,2024-04-30,Customer 299,East,Home Office,Technology,Laptop,7,0.1,7419.86,1883.47,2024,Apr,4,0.2538417166900723
+ORD-10009,2024-05-01,Customer 221,East,Consumer,Office Supplies,Paper,6,0.0,184.09,66.31,2024,May,5,0.36020424792221195
+ORD-10695,2024-05-01,Customer 286,East,Home Office,Office Supplies,Notebook,3,0.05,119.32,44.74,2024,May,5,0.3749580958766343
+ORD-10232,2024-05-02,Customer 069,Central,Consumer,Furniture,Bookshelf,6,0.15,3305.53,793.29,2024,May,5,0.23998874613148266
+ORD-10242,2024-05-03,Customer 263,West,Consumer,Technology,Monitor,2,0.2,1627.62,390.6,2024,May,5,0.2399823054521326
+ORD-10406,2024-05-04,Customer 161,South,Consumer,Office Supplies,Stapler,1,0.1,35.77,15.12,2024,May,5,0.42270058708414865
+ORD-10814,2024-05-05,Customer 146,South,Consumer,Office Supplies,Envelope,3,0.0,170.44,78.68,2024,May,5,0.4616287256512556
+ORD-10901,2024-05-05,Customer 063,East,Home Office,Office Supplies,Storage Box,6,0.15,103.23,39.91,2024,May,5,0.38661241887048337
+ORD-10638,2024-05-05,Customer 275,East,Corporate,Office Supplies,Pen Set,7,0.2,141.7,49.52,2024,May,5,0.34947071277346514
+ORD-11121,2024-05-06,Customer 105,South,Home Office,Office Supplies,Paper,2,0.0,39.5,18.1,2024,May,5,0.4582278481012659
+ORD-10440,2024-05-06,Customer 040,North,Home Office,Furniture,Table,3,0.15,1665.95,470.88,2024,May,5,0.2826495393018998
+ORD-10365,2024-05-07,Customer 186,North,Consumer,Technology,Monitor,4,0.1,2221.18,573.52,2024,May,5,0.25820509819105164
+ORD-10102,2024-05-08,Customer 061,North,Home Office,Furniture,Desk,4,0.05,1062.52,292.45,2024,May,5,0.2752418777999473
+ORD-10221,2024-05-09,Customer 283,West,Corporate,Furniture,Desk,6,0.05,1863.5,507.59,2024,May,5,0.2723852964851087
+ORD-11092,2024-05-09,Customer 111,South,Home Office,Office Supplies,Paper,6,0.1,284.04,101.66,2024,May,5,0.35790733699478944
+ORD-10281,2024-05-10,Customer 157,East,Consumer,Furniture,Table,5,0.0,3168.01,999.98,2024,May,5,0.315649256157651
+ORD-10045,2024-05-10,Customer 031,North,Home Office,Furniture,Filing Cabinet,3,0.2,770.61,199.77,2024,May,5,0.2592361895122046
+ORD-10018,2024-05-10,Customer 183,North,Home Office,Office Supplies,Pen Set,3,0.05,30.81,12.6,2024,May,5,0.4089581304771178
+ORD-10627,2024-05-11,Customer 193,North,Consumer,Furniture,Desk,4,0.05,1948.5,450.66,2024,May,5,0.23128560431100847
+ORD-11030,2024-05-11,Customer 296,North,Home Office,Furniture,Bookshelf,6,0.2,1403.12,330.45,2024,May,5,0.2355108615086379
+ORD-10593,2024-05-12,Customer 141,West,Consumer,Furniture,Desk,7,0.15,1388.91,341.46,2024,May,5,0.24584746311856057
+ORD-11120,2024-05-12,Customer 117,South,Consumer,Office Supplies,Notebook,5,0.15,232.1,93.4,2024,May,5,0.40241275312365365
+ORD-10803,2024-05-12,Customer 124,South,Home Office,Technology,Keyboard,7,0.05,6255.82,1357.19,2024,May,5,0.21694837767071304
+ORD-10659,2024-05-13,Customer 298,North,Consumer,Technology,Monitor,4,0.05,4031.72,1122.37,2024,May,5,0.2783849076820811
+ORD-11103,2024-05-13,Customer 004,West,Consumer,Technology,Laptop,7,0.1,5324.94,1268.64,2024,May,5,0.2382449379711321
+ORD-10118,2024-05-14,Customer 019,North,Corporate,Technology,Laptop,4,0.25,1023.21,217.06,2024,May,5,0.2121363161032437
+ORD-10311,2024-05-14,Customer 048,East,Corporate,Furniture,Bookshelf,4,0.2,696.0,165.54,2024,May,5,0.2378448275862069
+ORD-11144,2024-05-16,Customer 021,South,Consumer,Furniture,Filing Cabinet,3,0.2,859.95,249.33,2024,May,5,0.2899354613640328
+ORD-11012,2024-05-16,Customer 087,North,Corporate,Technology,Keyboard,5,0.2,4789.68,1056.45,2024,May,5,0.22056797113794657
+ORD-10945,2024-05-16,Customer 189,West,Consumer,Office Supplies,Storage Box,3,0.1,152.9,56.53,2024,May,5,0.3697187704381949
+ORD-10804,2024-05-17,Customer 299,East,Consumer,Office Supplies,Storage Box,4,0.0,50.44,19.0,2024,May,5,0.3766851704996035
+ORD-10985,2024-05-18,Customer 055,South,Consumer,Office Supplies,Pen Set,2,0.05,79.79,30.9,2024,May,5,0.38726657475874166
+ORD-10106,2024-05-18,Customer 199,South,Corporate,Furniture,Office Chair,6,0.05,1755.89,580.14,2024,May,5,0.3303965510367961
+ORD-10978,2024-05-19,Customer 282,West,Consumer,Technology,Mouse,4,0.0,2649.39,625.23,2024,May,5,0.23599017132245537
+ORD-11190,2024-05-20,Customer 145,North,Consumer,Furniture,Table,2,0.05,979.2,258.78,2024,May,5,0.2642769607843137
+ORD-11111,2024-05-20,Customer 150,South,Consumer,Technology,Laptop,5,0.15,2650.4,586.56,2024,May,5,0.22130999094476303
+ORD-10680,2024-05-22,Customer 016,North,Consumer,Office Supplies,Notebook,1,0.2,14.7,6.04,2024,May,5,0.4108843537414966
+ORD-11044,2024-05-22,Customer 246,East,Consumer,Technology,Laptop,1,0.0,328.19,90.02,2024,May,5,0.27429233066211645
+ORD-10397,2024-05-22,Customer 254,North,Consumer,Furniture,Filing Cabinet,5,0.15,572.42,166.6,2024,May,5,0.2910450368610461
+ORD-10583,2024-05-23,Customer 054,West,Corporate,Office Supplies,Envelope,5,0.0,125.58,48.97,2024,May,5,0.38995062908106387
+ORD-10239,2024-05-23,Customer 103,North,Consumer,Technology,Monitor,6,0.15,911.2,193.52,2024,May,5,0.21237928007023704
+ORD-10574,2024-05-23,Customer 091,South,Consumer,Office Supplies,Pen Set,6,0.1,93.06,28.23,2024,May,5,0.3033526756931012
+ORD-10265,2024-05-23,Customer 176,Central,Consumer,Office Supplies,Envelope,5,0.0,70.4,28.94,2024,May,5,0.41107954545454545
+ORD-10707,2024-05-24,Customer 093,South,Corporate,Furniture,Office Chair,2,0.0,534.87,168.85,2024,May,5,0.31568418494213546
+ORD-10903,2024-05-24,Customer 140,East,Corporate,Office Supplies,Storage Box,3,0.1,145.99,61.98,2024,May,5,0.42454962668675933
+ORD-10752,2024-05-24,Customer 145,North,Corporate,Furniture,Bookshelf,7,0.1,299.61,105.48,2024,May,5,0.3520576749774707
+ORD-11046,2024-05-24,Customer 244,West,Corporate,Office Supplies,Envelope,4,0.0,95.44,45.18,2024,May,5,0.4733864207879296
+ORD-10726,2024-05-25,Customer 135,East,Consumer,Office Supplies,Envelope,4,0.05,102.19,39.71,2024,May,5,0.38858988159311086
+ORD-10912,2024-05-25,Customer 246,South,Consumer,Office Supplies,Storage Box,7,0.05,80.68,32.92,2024,May,5,0.4080317302925136
+ORD-10251,2024-05-26,Customer 079,West,Consumer,Office Supplies,Paper,7,0.05,160.78,56.43,2024,May,5,0.35097648961313593
+ORD-11181,2024-05-27,Customer 133,North,Corporate,Office Supplies,Pen Set,5,0.15,213.93,73.55,2024,May,5,0.34380404805310144
+ORD-10252,2024-05-27,Customer 009,West,Home Office,Technology,Mouse,7,0.0,3195.22,741.02,2024,May,5,0.2319151732901021
+ORD-10665,2024-05-28,Customer 252,Central,Consumer,Office Supplies,Stapler,6,0.2,154.39,46.97,2024,May,5,0.3042295485458903
+ORD-10407,2024-05-29,Customer 074,South,Consumer,Furniture,Table,5,0.05,2910.74,1093.58,2024,May,5,0.37570514714471237
+ORD-10260,2024-05-30,Customer 153,North,Consumer,Technology,Mouse,2,0.2,1293.72,251.75,2024,May,5,0.19459388430263116
+ORD-10582,2024-05-30,Customer 235,North,Home Office,Office Supplies,Notebook,6,0.1,221.07,80.58,2024,May,5,0.3644999321481884
+ORD-10283,2024-05-31,Customer 052,East,Consumer,Furniture,Filing Cabinet,6,0.1,448.89,125.04,2024,May,5,0.2785537659560249
+ORD-10299,2024-06-01,Customer 205,West,Corporate,Technology,Mouse,2,0.2,1533.58,426.16,2024,Jun,6,0.27788573142581413
+ORD-10460,2024-06-02,Customer 221,East,Consumer,Technology,Monitor,3,0.2,2178.65,353.01,2024,Jun,6,0.16203153328896333
+ORD-10768,2024-06-02,Customer 147,North,Corporate,Furniture,Filing Cabinet,7,0.0,1685.2,513.92,2024,Jun,6,0.30496083550913833
+ORD-10375,2024-06-03,Customer 270,North,Consumer,Office Supplies,Paper,1,0.05,31.87,15.45,2024,Jun,6,0.48478192657671787
+ORD-11175,2024-06-04,Customer 254,East,Corporate,Office Supplies,Notebook,7,0.1,75.27,26.49,2024,Jun,6,0.351933041052212
+ORD-10097,2024-06-05,Customer 189,Central,Consumer,Office Supplies,Storage Box,5,0.0,295.55,121.13,2024,Jun,6,0.409846049737777
+ORD-11085,2024-06-05,Customer 212,South,Consumer,Office Supplies,Storage Box,3,0.0,57.49,23.23,2024,Jun,6,0.4040702730909723
+ORD-11088,2024-06-05,Customer 253,West,Corporate,Technology,Mouse,4,0.0,3582.94,818.39,2024,Jun,6,0.22841297928516804
+ORD-11067,2024-06-05,Customer 248,South,Consumer,Furniture,Filing Cabinet,6,0.0,2987.49,1050.84,2024,Jun,6,0.3517467840896539
+ORD-10344,2024-06-06,Customer 122,West,Consumer,Furniture,Bookshelf,7,0.0,1314.88,374.78,2024,Jun,6,0.28502981260647353
+ORD-11080,2024-06-07,Customer 021,South,Corporate,Office Supplies,Stapler,1,0.0,39.8,17.42,2024,Jun,6,0.43768844221105535
+ORD-10155,2024-06-08,Customer 177,Central,Consumer,Office Supplies,Notebook,2,0.0,113.84,50.5,2024,Jun,6,0.44360505973295855
+ORD-10275,2024-06-08,Customer 129,East,Corporate,Technology,Monitor,4,0.1,1734.86,380.42,2024,Jun,6,0.2192799418973289
+ORD-10495,2024-06-08,Customer 258,East,Home Office,Technology,Keyboard,7,0.0,5586.04,1708.31,2024,Jun,6,0.3058177170231506
+ORD-11169,2024-06-09,Customer 254,South,Consumer,Office Supplies,Storage Box,7,0.0,295.24,112.39,2024,Jun,6,0.38067335049451295
+ORD-10027,2024-06-09,Customer 178,North,Home Office,Office Supplies,Envelope,4,0.2,63.41,23.39,2024,Jun,6,0.3688692635231036
+ORD-10305,2024-06-09,Customer 272,North,Home Office,Furniture,Table,4,0.0,1284.4,365.52,2024,Jun,6,0.2845842416692619
+ORD-10362,2024-06-09,Customer 163,West,Corporate,Technology,Monitor,3,0.0,2398.43,764.88,2024,Jun,6,0.31890861938851667
+ORD-10078,2024-06-10,Customer 223,North,Home Office,Office Supplies,Stapler,7,0.0,308.79,118.07,2024,Jun,6,0.3823634185044852
+ORD-10594,2024-06-11,Customer 019,East,Consumer,Technology,Monitor,4,0.15,1077.28,289.83,2024,Jun,6,0.2690386900341601
+ORD-10302,2024-06-11,Customer 026,Central,Consumer,Furniture,Desk,6,0.1,1168.53,336.26,2024,Jun,6,0.2877632581106176
+ORD-10614,2024-06-13,Customer 096,East,Consumer,Office Supplies,Pen Set,3,0.2,102.51,33.01,2024,Jun,6,0.32201736415959414
+ORD-11024,2024-06-13,Customer 095,West,Consumer,Office Supplies,Pen Set,3,0.1,147.03,49.85,2024,Jun,6,0.3390464531048086
+ORD-10796,2024-06-14,Customer 040,South,Home Office,Technology,Monitor,4,0.0,4690.09,1359.39,2024,Jun,6,0.28984305205230604
+ORD-10633,2024-06-15,Customer 248,South,Consumer,Furniture,Desk,5,0.05,2226.68,666.54,2024,Jun,6,0.2993425189070724
+ORD-10049,2024-06-15,Customer 162,Central,Consumer,Technology,Headphones,2,0.2,1009.96,189.5,2024,Jun,6,0.18763119331458672
+ORD-10607,2024-06-16,Customer 254,West,Consumer,Office Supplies,Envelope,1,0.0,24.84,10.87,2024,Jun,6,0.4376006441223832
+ORD-10995,2024-06-16,Customer 196,West,Consumer,Furniture,Office Chair,4,0.2,475.05,116.61,2024,Jun,6,0.2454688980107357
+ORD-10508,2024-06-16,Customer 086,West,Consumer,Furniture,Table,3,0.25,311.8,74.28,2024,Jun,6,0.23822963438101347
+ORD-10608,2024-06-18,Customer 022,Central,Consumer,Office Supplies,Stapler,5,0.25,171.88,51.24,2024,Jun,6,0.2981149639283221
+ORD-10151,2024-06-19,Customer 011,Central,Home Office,Office Supplies,Notebook,5,0.1,122.99,49.37,2024,Jun,6,0.4014147491665989
+ORD-10342,2024-06-20,Customer 067,West,Consumer,Office Supplies,Storage Box,7,0.2,63.05,24.66,2024,Jun,6,0.39111816019032514
+ORD-10993,2024-06-20,Customer 229,West,Home Office,Technology,Printer,2,0.25,723.74,165.85,2024,Jun,6,0.2291568795423771
+ORD-10640,2024-06-21,Customer 136,East,Consumer,Office Supplies,Stapler,6,0.0,81.56,32.47,2024,Jun,6,0.3981118195193722
+ORD-10664,2024-06-21,Customer 187,North,Home Office,Office Supplies,Paper,3,0.0,41.09,18.55,2024,Jun,6,0.45144804088586027
+ORD-10968,2024-06-21,Customer 091,West,Corporate,Technology,Printer,3,0.2,1510.15,292.67,2024,Jun,6,0.19380194020461544
+ORD-10605,2024-06-22,Customer 095,West,Corporate,Office Supplies,Pen Set,6,0.05,285.53,124.72,2024,Jun,6,0.43680173712044273
+ORD-10381,2024-06-24,Customer 057,East,Consumer,Furniture,Office Chair,7,0.2,330.72,97.77,2024,Jun,6,0.2956277213352685
+ORD-10729,2024-06-25,Customer 016,North,Home Office,Technology,Printer,2,0.25,1560.35,310.87,2024,Jun,6,0.19923094177588363
+ORD-11170,2024-06-25,Customer 220,West,Consumer,Technology,Headphones,5,0.15,169.06,35.37,2024,Jun,6,0.20921566307819708
+ORD-10561,2024-06-25,Customer 148,North,Home Office,Technology,Monitor,7,0.1,6262.88,1529.22,2024,Jun,6,0.24417201032113023
+ORD-10702,2024-06-26,Customer 173,Central,Consumer,Office Supplies,Paper,1,0.1,19.04,7.85,2024,Jun,6,0.41228991596638653
+ORD-11162,2024-06-27,Customer 074,North,Consumer,Office Supplies,Envelope,3,0.0,38.37,17.36,2024,Jun,6,0.4524367995830076
+ORD-11056,2024-06-27,Customer 065,Central,Consumer,Office Supplies,Envelope,1,0.15,49.52,18.88,2024,Jun,6,0.3812600969305331
+ORD-10484,2024-06-28,Customer 095,South,Home Office,Office Supplies,Pen Set,2,0.2,72.25,25.41,2024,Jun,6,0.35169550173010383
+ORD-11166,2024-06-28,Customer 292,Central,Corporate,Technology,Headphones,6,0.0,505.46,155.31,2024,Jun,6,0.30726466980572154
+ORD-10355,2024-06-29,Customer 138,South,Consumer,Technology,Keyboard,6,0.25,1781.87,296.0,2024,Jun,6,0.16611761800804772
+ORD-11163,2024-06-30,Customer 146,West,Consumer,Office Supplies,Storage Box,1,0.0,20.75,8.21,2024,Jun,6,0.3956626506024097
+ORD-11137,2024-06-30,Customer 268,North,Consumer,Furniture,Bookshelf,1,0.25,416.81,95.81,2024,Jun,6,0.22986492646529594
+ORD-10632,2024-06-30,Customer 108,South,Corporate,Furniture,Office Chair,3,0.25,971.76,285.1,2024,Jun,6,0.2933851979912736
+ORD-10818,2024-07-01,Customer 275,West,Corporate,Office Supplies,Notebook,3,0.05,156.18,57.16,2024,Jul,7,0.36598796260724803
+ORD-10805,2024-07-02,Customer 214,East,Consumer,Technology,Keyboard,6,0.0,580.65,170.88,2024,Jul,7,0.29429088090932576
+ORD-10231,2024-07-02,Customer 015,North,Consumer,Furniture,Filing Cabinet,4,0.15,1748.39,507.46,2024,Jul,7,0.2902441674912348
+ORD-10589,2024-07-04,Customer 078,North,Corporate,Furniture,Filing Cabinet,6,0.15,1924.26,462.56,2024,Jul,7,0.24038331618388367
+ORD-10243,2024-07-05,Customer 234,South,Corporate,Furniture,Table,7,0.15,2334.1,531.4,2024,Jul,7,0.2276680519257958
+ORD-10093,2024-07-06,Customer 151,East,Consumer,Office Supplies,Pen Set,3,0.15,132.39,46.73,2024,Jul,7,0.3529722788730267
+ORD-10454,2024-07-07,Customer 121,North,Consumer,Technology,Monitor,6,0.05,3198.61,939.27,2024,Jul,7,0.2936494289707091
+ORD-10405,2024-07-08,Customer 142,West,Consumer,Office Supplies,Paper,1,0.25,44.29,15.26,2024,Jul,7,0.34454730187401217
+ORD-10652,2024-07-08,Customer 215,East,Corporate,Technology,Keyboard,2,0.0,634.32,154.1,2024,Jul,7,0.24293731870349347
+ORD-10546,2024-07-08,Customer 246,North,Corporate,Office Supplies,Notebook,7,0.1,215.08,73.52,2024,Jul,7,0.34182629719174257
+ORD-10039,2024-07-08,Customer 113,North,Consumer,Office Supplies,Pen Set,1,0.0,8.27,3.23,2024,Jul,7,0.3905683192261185
+ORD-10174,2024-07-08,Customer 181,North,Corporate,Office Supplies,Pen Set,3,0.1,25.81,9.69,2024,Jul,7,0.37543587756683455
+ORD-10654,2024-07-09,Customer 056,West,Consumer,Office Supplies,Pen Set,2,0.0,30.09,14.13,2024,Jul,7,0.4695912263210369
+ORD-10360,2024-07-09,Customer 090,North,Corporate,Furniture,Office Chair,6,0.0,1464.25,473.33,2024,Jul,7,0.3232576404302544
+ORD-10891,2024-07-10,Customer 097,South,Consumer,Furniture,Table,7,0.0,413.71,130.64,2024,Jul,7,0.3157767518309927
+ORD-10025,2024-07-10,Customer 222,West,Consumer,Technology,Headphones,2,0.05,207.47,56.27,2024,Jul,7,0.2712199354123488
+ORD-10338,2024-07-10,Customer 206,North,Consumer,Office Supplies,Notebook,6,0.0,115.76,39.11,2024,Jul,7,0.3378541810642709
+ORD-10539,2024-07-10,Customer 055,Central,Corporate,Office Supplies,Envelope,6,0.15,242.6,92.1,2024,Jul,7,0.37963726298433637
+ORD-10611,2024-07-12,Customer 166,South,Corporate,Office Supplies,Pen Set,7,0.15,232.19,86.51,2024,Jul,7,0.37258279857013654
+ORD-10963,2024-07-12,Customer 015,South,Consumer,Office Supplies,Envelope,2,0.2,70.4,27.0,2024,Jul,7,0.38352272727272724
+ORD-10825,2024-07-13,Customer 143,Central,Consumer,Office Supplies,Pen Set,3,0.0,161.23,72.41,2024,Jul,7,0.4491099671277058
+ORD-10312,2024-07-13,Customer 230,North,Corporate,Furniture,Table,4,0.2,187.71,51.99,2024,Jul,7,0.27696979383090936
+ORD-10826,2024-07-13,Customer 146,West,Corporate,Technology,Monitor,4,0.0,1549.11,477.02,2024,Jul,7,0.30793165107707005
+ORD-10423,2024-07-14,Customer 095,East,Consumer,Office Supplies,Pen Set,1,0.0,14.15,5.45,2024,Jul,7,0.38515901060070673
+ORD-11074,2024-07-14,Customer 218,East,Consumer,Office Supplies,Notebook,4,0.0,230.38,93.54,2024,Jul,7,0.4060248285441445
+ORD-10526,2024-07-14,Customer 249,Central,Consumer,Furniture,Filing Cabinet,6,0.1,3386.9,1115.62,2024,Jul,7,0.32939265995453065
+ORD-10237,2024-07-16,Customer 163,East,Home Office,Furniture,Filing Cabinet,4,0.05,281.02,87.25,2024,Jul,7,0.31047612269589353
+ORD-11052,2024-07-16,Customer 190,South,Home Office,Furniture,Desk,7,0.0,2773.32,1085.49,2024,Jul,7,0.391404525983298
+ORD-10119,2024-07-19,Customer 055,South,Corporate,Office Supplies,Notebook,1,0.05,23.51,8.78,2024,Jul,7,0.37345810293492127
+ORD-10241,2024-07-19,Customer 223,North,Home Office,Technology,Monitor,6,0.1,6391.51,1591.12,2024,Jul,7,0.2489427381010121
+ORD-10708,2024-07-19,Customer 228,Central,Consumer,Technology,Keyboard,3,0.05,1809.96,435.79,2024,Jul,7,0.2407732767574974
+ORD-10079,2024-07-20,Customer 197,South,Corporate,Office Supplies,Paper,1,0.05,11.06,4.59,2024,Jul,7,0.41500904159132
+ORD-11145,2024-07-20,Customer 121,South,Consumer,Furniture,Table,7,0.2,287.32,86.46,2024,Jul,7,0.3009188361408882
+ORD-10230,2024-07-21,Customer 191,East,Consumer,Office Supplies,Storage Box,3,0.1,85.62,32.9,2024,Jul,7,0.38425601494977807
+ORD-10668,2024-07-21,Customer 071,East,Home Office,Furniture,Filing Cabinet,7,0.05,1515.82,470.35,2024,Jul,7,0.31029409824385484
+ORD-10471,2024-07-22,Customer 038,West,Consumer,Office Supplies,Stapler,6,0.0,132.31,56.64,2024,Jul,7,0.4280855566472678
+ORD-10813,2024-07-23,Customer 136,West,Home Office,Furniture,Bookshelf,7,0.25,642.03,115.43,2024,Jul,7,0.17978910642804855
+ORD-10065,2024-07-24,Customer 273,East,Consumer,Furniture,Office Chair,2,0.1,1213.28,375.44,2024,Jul,7,0.3094421732823421
+ORD-10138,2024-07-25,Customer 141,South,Home Office,Technology,Headphones,3,0.2,829.96,159.35,2024,Jul,7,0.1919972046845631
+ORD-10781,2024-07-25,Customer 139,North,Corporate,Technology,Keyboard,2,0.05,1220.33,302.24,2024,Jul,7,0.24767071202051907
+ORD-10280,2024-07-26,Customer 102,Central,Consumer,Furniture,Table,7,0.2,3914.56,888.35,2024,Jul,7,0.22693482792446662
+ORD-11156,2024-07-28,Customer 271,Central,Corporate,Technology,Headphones,7,0.25,1307.54,258.52,2024,Jul,7,0.19771479266408676
+ORD-11113,2024-07-28,Customer 245,North,Consumer,Furniture,Desk,7,0.15,356.24,107.77,2024,Jul,7,0.30252077251291265
+ORD-10905,2024-07-30,Customer 078,Central,Consumer,Furniture,Filing Cabinet,3,0.1,130.83,40.71,2024,Jul,7,0.3111671634946113
+ORD-10667,2024-07-31,Customer 237,North,Consumer,Furniture,Desk,7,0.1,3465.88,1061.94,2024,Jul,7,0.306398375015869
+ORD-10853,2024-08-01,Customer 264,West,Corporate,Technology,Monitor,1,0.0,1032.9,199.51,2024,Aug,8,0.19315519411366053
+ORD-10595,2024-08-02,Customer 088,East,Consumer,Furniture,Desk,2,0.1,837.93,204.6,2024,Aug,8,0.24417314095449502
+ORD-11191,2024-08-02,Customer 261,West,Corporate,Furniture,Table,4,0.0,2698.15,906.44,2024,Aug,8,0.33594870559457407
+ORD-10011,2024-08-02,Customer 287,North,Corporate,Technology,Monitor,2,0.0,1085.87,289.27,2024,Aug,8,0.266394688130255
+ORD-11082,2024-08-03,Customer 220,East,Consumer,Furniture,Desk,4,0.0,2565.76,773.0,2024,Aug,8,0.30127525567473185
+ORD-10876,2024-08-03,Customer 013,East,Corporate,Technology,Mouse,4,0.05,2827.97,783.82,2024,Aug,8,0.2771670137943472
+ORD-10552,2024-08-04,Customer 143,East,Consumer,Office Supplies,Envelope,6,0.2,102.96,40.49,2024,Aug,8,0.3932595182595183
+ORD-10732,2024-08-04,Customer 220,South,Consumer,Office Supplies,Stapler,1,0.0,38.13,14.65,2024,Aug,8,0.3842119066351954
+ORD-10625,2024-08-04,Customer 141,North,Corporate,Office Supplies,Paper,7,0.15,267.91,102.44,2024,Aug,8,0.3823672128699936
+ORD-10092,2024-08-04,Customer 076,Central,Consumer,Furniture,Table,3,0.1,1620.36,389.83,2024,Aug,8,0.24058233972697426
+ORD-10472,2024-08-05,Customer 250,West,Consumer,Technology,Keyboard,6,0.0,3913.37,1026.98,2024,Aug,8,0.26242854624019707
+ORD-10134,2024-08-05,Customer 178,West,Consumer,Technology,Monitor,6,0.15,6039.71,1245.1,2024,Aug,8,0.20615228214599707
+ORD-11110,2024-08-05,Customer 179,North,Consumer,Office Supplies,Stapler,1,0.2,45.3,15.06,2024,Aug,8,0.33245033112582784
+ORD-10466,2024-08-07,Customer 235,Central,Home Office,Technology,Laptop,7,0.0,264.14,82.92,2024,Aug,8,0.3139244340122662
+ORD-10642,2024-08-07,Customer 180,South,Corporate,Office Supplies,Storage Box,5,0.1,226.09,94.7,2024,Aug,8,0.4188597461188023
+ORD-10215,2024-08-07,Customer 016,North,Corporate,Furniture,Filing Cabinet,1,0.2,147.27,31.69,2024,Aug,8,0.21518299721599782
+ORD-10343,2024-08-07,Customer 271,North,Corporate,Office Supplies,Pen Set,1,0.05,38.34,17.37,2024,Aug,8,0.45305164319248825
+ORD-10591,2024-08-10,Customer 203,Central,Corporate,Furniture,Bookshelf,7,0.0,4866.0,1494.48,2024,Aug,8,0.30712700369913687
+ORD-10951,2024-08-10,Customer 010,North,Corporate,Technology,Laptop,4,0.0,2734.31,784.62,2024,Aug,8,0.2869535641532964
+ORD-10485,2024-08-10,Customer 092,East,Corporate,Office Supplies,Paper,1,0.0,9.38,3.95,2024,Aug,8,0.4211087420042644
+ORD-10727,2024-08-11,Customer 106,East,Consumer,Office Supplies,Pen Set,5,0.2,34.24,12.95,2024,Aug,8,0.37821261682242985
+ORD-10975,2024-08-12,Customer 216,East,Corporate,Furniture,Table,5,0.05,2118.25,764.15,2024,Aug,8,0.3607458987371651
+ORD-10217,2024-08-12,Customer 077,North,Corporate,Office Supplies,Storage Box,1,0.1,20.53,8.86,2024,Aug,8,0.4315635655138821
+ORD-10189,2024-08-12,Customer 044,East,Corporate,Furniture,Filing Cabinet,1,0.0,192.94,59.7,2024,Aug,8,0.3094226184306002
+ORD-10175,2024-08-12,Customer 100,East,Home Office,Technology,Mouse,4,0.0,544.41,128.19,2024,Aug,8,0.23546591723149832
+ORD-11047,2024-08-12,Customer 055,North,Corporate,Furniture,Office Chair,6,0.0,1628.46,511.89,2024,Aug,8,0.3143399285214251
+ORD-10329,2024-08-13,Customer 236,Central,Consumer,Furniture,Desk,2,0.0,619.4,200.53,2024,Aug,8,0.3237487891507911
+ORD-10294,2024-08-14,Customer 201,West,Corporate,Office Supplies,Stapler,4,0.0,227.9,89.37,2024,Aug,8,0.3921456779289162
+ORD-10671,2024-08-14,Customer 230,South,Corporate,Technology,Keyboard,3,0.05,1958.74,528.04,2024,Aug,8,0.26958146563607216
+ORD-10914,2024-08-15,Customer 024,South,Consumer,Furniture,Table,1,0.15,347.74,97.11,2024,Aug,8,0.27926036694081785
+ORD-11081,2024-08-15,Customer 229,Central,Home Office,Office Supplies,Stapler,5,0.1,258.23,90.27,2024,Aug,8,0.3495720868992758
+ORD-10669,2024-08-16,Customer 214,South,Consumer,Technology,Mouse,7,0.1,6917.68,1884.18,2024,Aug,8,0.27237166217575837
+ORD-10949,2024-08-16,Customer 101,West,Consumer,Office Supplies,Paper,5,0.2,99.23,31.55,2024,Aug,8,0.3179482011488461
+ORD-10782,2024-08-16,Customer 222,Central,Corporate,Office Supplies,Storage Box,5,0.2,165.98,55.25,2024,Aug,8,0.33287143029280636
+ORD-11020,2024-08-16,Customer 157,East,Consumer,Office Supplies,Stapler,3,0.2,67.1,24.37,2024,Aug,8,0.36318926974664684
+ORD-10603,2024-08-17,Customer 136,West,Home Office,Office Supplies,Notebook,2,0.1,82.47,35.96,2024,Aug,8,0.43603734691402934
+ORD-10323,2024-08-17,Customer 128,East,Consumer,Office Supplies,Notebook,3,0.1,56.61,22.7,2024,Aug,8,0.4009892245186363
+ORD-10149,2024-08-18,Customer 038,West,Corporate,Office Supplies,Storage Box,7,0.0,44.56,18.08,2024,Aug,8,0.4057450628366247
+ORD-10115,2024-08-18,Customer 141,Central,Corporate,Technology,Monitor,1,0.1,229.45,60.35,2024,Aug,8,0.26302026585312704
+ORD-11065,2024-08-18,Customer 067,North,Home Office,Technology,Printer,2,0.05,1426.65,322.22,2024,Aug,8,0.22585777871236815
+ORD-10898,2024-08-18,Customer 199,Central,Consumer,Office Supplies,Pen Set,2,0.1,4.99,1.88,2024,Aug,8,0.37675350701402804
+ORD-10173,2024-08-18,Customer 217,Central,Corporate,Technology,Monitor,5,0.0,5683.79,1477.41,2024,Aug,8,0.25993395252111706
+ORD-10842,2024-08-20,Customer 207,Central,Consumer,Furniture,Desk,7,0.0,2522.02,823.12,2024,Aug,8,0.3263733039389061
+ORD-10565,2024-08-20,Customer 195,East,Consumer,Office Supplies,Paper,6,0.05,22.9,9.93,2024,Aug,8,0.4336244541484716
+ORD-10277,2024-08-20,Customer 023,North,Consumer,Office Supplies,Notebook,5,0.0,147.59,62.76,2024,Aug,8,0.42523206179280437
+ORD-10197,2024-08-20,Customer 140,West,Consumer,Office Supplies,Stapler,2,0.2,26.43,8.26,2024,Aug,8,0.3125236473704124
+ORD-10910,2024-08-20,Customer 213,West,Consumer,Office Supplies,Envelope,4,0.1,80.28,34.25,2024,Aug,8,0.42663178873941204
+ORD-10677,2024-08-20,Customer 264,South,Consumer,Office Supplies,Envelope,4,0.0,138.53,60.08,2024,Aug,8,0.4336966722009673
+ORD-10190,2024-08-21,Customer 264,North,Corporate,Technology,Headphones,5,0.05,1474.84,391.33,2024,Aug,8,0.26533725692278487
+ORD-10596,2024-08-22,Customer 233,Central,Corporate,Furniture,Filing Cabinet,6,0.1,916.02,260.71,2024,Aug,8,0.28461168970109824
+ORD-10776,2024-08-23,Customer 256,West,Consumer,Technology,Laptop,4,0.1,1822.92,410.55,2024,Aug,8,0.22521558817721019
+ORD-11008,2024-08-23,Customer 273,Central,Corporate,Office Supplies,Pen Set,3,0.1,24.81,9.17,2024,Aug,8,0.36960902861749295
+ORD-10452,2024-08-24,Customer 225,South,Consumer,Office Supplies,Pen Set,4,0.1,93.9,34.29,2024,Aug,8,0.36517571884984024
+ORD-10728,2024-08-26,Customer 079,Central,Corporate,Office Supplies,Storage Box,7,0.0,217.7,85.91,2024,Aug,8,0.3946256316031236
+ORD-10854,2024-08-26,Customer 256,North,Corporate,Technology,Printer,3,0.1,152.56,36.39,2024,Aug,8,0.23852910330361826
+ORD-10144,2024-08-28,Customer 091,North,Consumer,Office Supplies,Notebook,2,0.25,14.6,4.76,2024,Aug,8,0.32602739726027397
+ORD-10055,2024-08-29,Customer 006,South,Corporate,Technology,Laptop,1,0.15,555.68,163.18,2024,Aug,8,0.2936582205585949
+ORD-10720,2024-08-29,Customer 041,North,Consumer,Technology,Laptop,1,0.25,529.11,102.62,2024,Aug,8,0.19394832832492298
+ORD-10157,2024-08-30,Customer 013,North,Consumer,Office Supplies,Stapler,2,0.0,80.04,36.42,2024,Aug,8,0.4550224887556222
+ORD-10946,2024-08-30,Customer 215,South,Consumer,Technology,Mouse,3,0.1,118.91,33.59,2024,Aug,8,0.28248254982760074
+ORD-10043,2024-08-31,Customer 065,North,Corporate,Furniture,Table,2,0.0,59.43,17.92,2024,Aug,8,0.3015312131919906
+ORD-11151,2024-08-31,Customer 123,West,Consumer,Office Supplies,Stapler,1,0.2,6.73,2.51,2024,Aug,8,0.3729569093610698
+ORD-10380,2024-09-02,Customer 257,Central,Home Office,Furniture,Desk,7,0.05,488.24,106.59,2024,Sep,9,0.21831476323119778
+ORD-10458,2024-09-03,Customer 107,South,Home Office,Office Supplies,Paper,3,0.15,65.43,25.75,2024,Sep,9,0.39355035916246367
+ORD-10228,2024-09-03,Customer 084,Central,Corporate,Technology,Keyboard,5,0.05,1276.94,350.41,2024,Sep,9,0.2744138330696822
+ORD-10795,2024-09-05,Customer 013,South,Corporate,Technology,Keyboard,7,0.15,1095.17,242.17,2024,Sep,9,0.22112548736725804
+ORD-10850,2024-09-05,Customer 239,West,Home Office,Office Supplies,Pen Set,2,0.25,33.72,11.52,2024,Sep,9,0.3416370106761566
+ORD-10769,2024-09-06,Customer 277,West,Home Office,Office Supplies,Envelope,7,0.15,99.06,37.49,2024,Sep,9,0.37845750050474464
+ORD-10721,2024-09-07,Customer 107,West,Corporate,Technology,Monitor,3,0.25,641.16,135.75,2024,Sep,9,0.21172562230956393
+ORD-10629,2024-09-08,Customer 150,South,Home Office,Technology,Mouse,2,0.0,307.83,95.5,2024,Sep,9,0.3102361693142319
+ORD-10085,2024-09-08,Customer 018,East,Corporate,Furniture,Bookshelf,2,0.0,505.31,134.65,2024,Sep,9,0.2664700876689557
+ORD-10602,2024-09-09,Customer 076,North,Consumer,Technology,Mouse,1,0.1,558.73,131.1,2024,Sep,9,0.2346392712043384
+ORD-10865,2024-09-09,Customer 270,North,Corporate,Office Supplies,Pen Set,1,0.25,2.62,0.88,2024,Sep,9,0.33587786259541985
+ORD-10361,2024-09-09,Customer 269,West,Home Office,Technology,Headphones,6,0.2,1074.93,281.73,2024,Sep,9,0.26209148502693197
+ORD-10031,2024-09-09,Customer 079,North,Corporate,Office Supplies,Paper,6,0.05,267.78,111.76,2024,Sep,9,0.41735753230263656
+ORD-10516,2024-09-09,Customer 020,Central,Consumer,Furniture,Table,4,0.05,1819.4,588.89,2024,Sep,9,0.32367263933164775
+ORD-10713,2024-09-09,Customer 128,South,Consumer,Office Supplies,Envelope,6,0.0,185.99,82.17,2024,Sep,9,0.4417979461261358
+ORD-10293,2024-09-10,Customer 139,Central,Corporate,Technology,Keyboard,2,0.0,1857.51,601.62,2024,Sep,9,0.3238852011563868
+ORD-10479,2024-09-10,Customer 163,West,Consumer,Office Supplies,Notebook,7,0.15,100.72,44.33,2024,Sep,9,0.44013105639396344
+ORD-10271,2024-09-10,Customer 045,South,Corporate,Technology,Headphones,7,0.15,641.34,188.47,2024,Sep,9,0.2938690865999314
+ORD-11073,2024-09-10,Customer 216,North,Corporate,Office Supplies,Stapler,3,0.15,7.28,2.62,2024,Sep,9,0.3598901098901099
+ORD-11101,2024-09-10,Customer 269,South,Corporate,Technology,Printer,1,0.0,479.23,158.18,2024,Sep,9,0.3300711558124491
+ORD-10716,2024-09-12,Customer 275,West,Consumer,Office Supplies,Stapler,4,0.15,99.42,38.43,2024,Sep,9,0.38654194327097163
+ORD-10363,2024-09-12,Customer 078,South,Consumer,Furniture,Table,5,0.25,2042.75,452.1,2024,Sep,9,0.2213192999632848
+ORD-10862,2024-09-13,Customer 194,Central,Consumer,Furniture,Bookshelf,2,0.0,938.14,358.27,2024,Sep,9,0.3818939603897073
+ORD-10493,2024-09-14,Customer 019,North,Home Office,Technology,Monitor,2,0.25,1398.79,221.76,2024,Sep,9,0.15853702128268002
+ORD-10685,2024-09-15,Customer 300,North,Home Office,Technology,Headphones,4,0.0,2681.83,759.8,2024,Sep,9,0.28331400573488996
+ORD-10987,2024-09-15,Customer 181,East,Consumer,Furniture,Desk,4,0.15,1027.08,241.2,2024,Sep,9,0.23484051875219067
+ORD-10181,2024-09-15,Customer 020,West,Corporate,Technology,Monitor,5,0.0,4139.27,1277.62,2024,Sep,9,0.3086582899883312
+ORD-10991,2024-09-17,Customer 143,North,Consumer,Furniture,Bookshelf,5,0.15,1940.6,560.52,2024,Sep,9,0.28883850355560137
+ORD-11087,2024-09-17,Customer 130,West,Home Office,Furniture,Office Chair,1,0.15,54.2,11.59,2024,Sep,9,0.21383763837638375
+ORD-10264,2024-09-19,Customer 166,Central,Consumer,Office Supplies,Paper,6,0.2,26.24,7.43,2024,Sep,9,0.28315548780487804
+ORD-10417,2024-09-20,Customer 154,North,Consumer,Office Supplies,Pen Set,1,0.0,47.21,20.71,2024,Sep,9,0.43867824613429357
+ORD-10567,2024-09-21,Customer 140,North,Consumer,Office Supplies,Storage Box,4,0.05,106.59,43.87,2024,Sep,9,0.41157707101979546
+ORD-10203,2024-09-24,Customer 215,West,Corporate,Furniture,Filing Cabinet,7,0.25,200.89,37.77,2024,Sep,9,0.18801334063417793
+ORD-10774,2024-09-24,Customer 252,West,Corporate,Furniture,Desk,7,0.15,1274.17,347.31,2024,Sep,9,0.27257744257045763
+ORD-10505,2024-09-24,Customer 001,North,Corporate,Office Supplies,Storage Box,3,0.0,167.98,78.84,2024,Sep,9,0.4693415882843196
+ORD-10427,2024-09-25,Customer 039,North,Consumer,Technology,Laptop,3,0.2,2014.98,486.97,2024,Sep,9,0.2416748553335517
+ORD-10080,2024-09-26,Customer 267,North,Home Office,Technology,Keyboard,2,0.05,335.25,89.02,2024,Sep,9,0.2655331841909023
+ORD-11021,2024-09-26,Customer 259,East,Consumer,Technology,Printer,1,0.1,727.24,142.78,2024,Sep,9,0.19633133491007096
+ORD-10003,2024-09-27,Customer 103,North,Home Office,Furniture,Bookshelf,7,0.1,1936.7,471.95,2024,Sep,9,0.24368771621830948
+ORD-10081,2024-09-27,Customer 112,Central,Corporate,Office Supplies,Notebook,7,0.0,127.53,57.21,2024,Sep,9,0.4486003293342743
+ORD-10453,2024-09-28,Customer 226,West,Home Office,Office Supplies,Notebook,7,0.2,316.69,89.34,2024,Sep,9,0.28210552906627934
+ORD-10553,2024-09-29,Customer 014,Central,Consumer,Technology,Headphones,7,0.0,3410.13,830.13,2024,Sep,9,0.243430602352403
+ORD-10897,2024-09-29,Customer 083,South,Consumer,Furniture,Desk,2,0.1,451.71,135.27,2024,Sep,9,0.29946204423191874
+ORD-10888,2024-09-30,Customer 127,South,Home Office,Office Supplies,Paper,7,0.2,202.22,62.32,2024,Sep,9,0.3081792107605578
+ORD-10050,2024-09-30,Customer 010,West,Consumer,Office Supplies,Envelope,5,0.15,47.91,16.11,2024,Sep,9,0.33625547902316844
+ORD-10308,2024-10-03,Customer 176,North,Consumer,Furniture,Table,4,0.05,551.26,177.18,2024,Oct,10,0.32140913543518485
+ORD-10934,2024-10-03,Customer 165,North,Corporate,Technology,Mouse,3,0.0,3430.85,970.6,2024,Oct,10,0.28290365361353603
+ORD-10535,2024-10-03,Customer 168,North,Consumer,Office Supplies,Notebook,3,0.2,92.55,36.92,2024,Oct,10,0.39891950297136686
+ORD-10026,2024-10-03,Customer 157,North,Home Office,Furniture,Bookshelf,3,0.0,708.66,212.68,2024,Oct,10,0.30011571134253384
+ORD-10330,2024-10-03,Customer 165,West,Consumer,Furniture,Office Chair,4,0.05,2279.07,661.89,2024,Oct,10,0.29042109281417416
+ORD-10551,2024-10-05,Customer 197,West,Consumer,Technology,Keyboard,1,0.0,508.7,157.63,2024,Oct,10,0.3098682917240024
+ORD-10235,2024-10-06,Customer 229,West,Corporate,Technology,Printer,1,0.0,616.46,167.82,2024,Oct,10,0.27223177497323425
+ORD-10351,2024-10-06,Customer 111,South,Consumer,Technology,Headphones,1,0.0,505.63,176.86,2024,Oct,10,0.3497814607519333
+ORD-10824,2024-10-07,Customer 030,South,Corporate,Furniture,Desk,4,0.05,1836.39,696.29,2024,Oct,10,0.37916237836189476
+ORD-10926,2024-10-08,Customer 154,East,Corporate,Office Supplies,Envelope,2,0.2,3.96,1.44,2024,Oct,10,0.36363636363636365
+ORD-10730,2024-10-08,Customer 100,West,Consumer,Office Supplies,Notebook,2,0.25,17.14,6.29,2024,Oct,10,0.366977829638273
+ORD-10327,2024-10-09,Customer 169,Central,Home Office,Furniture,Table,1,0.2,60.57,19.64,2024,Oct,10,0.32425293049364373
+ORD-10178,2024-10-09,Customer 270,North,Corporate,Office Supplies,Paper,1,0.1,21.78,8.12,2024,Oct,10,0.3728191000918273
+ORD-11097,2024-10-09,Customer 027,West,Home Office,Furniture,Table,3,0.1,1874.9,625.61,2024,Oct,10,0.3336764627446797
+ORD-10332,2024-10-10,Customer 139,South,Consumer,Office Supplies,Envelope,4,0.2,164.25,61.89,2024,Oct,10,0.37680365296803653
+ORD-10465,2024-10-11,Customer 195,North,Home Office,Technology,Keyboard,5,0.1,840.87,199.49,2024,Oct,10,0.23724237991603936
+ORD-11197,2024-10-11,Customer 242,Central,Corporate,Technology,Monitor,4,0.2,989.29,152.16,2024,Oct,10,0.15380727592515844
+ORD-11171,2024-10-11,Customer 194,Central,Consumer,Furniture,Filing Cabinet,5,0.15,2429.36,636.98,2024,Oct,10,0.2622007442289327
+ORD-10511,2024-10-11,Customer 222,Central,Consumer,Technology,Monitor,5,0.15,2392.96,535.13,2024,Oct,10,0.22362680529553355
+ORD-10372,2024-10-14,Customer 283,Central,Corporate,Technology,Monitor,1,0.15,893.41,249.88,2024,Oct,10,0.27969241445696824
+ORD-11063,2024-10-15,Customer 015,South,Consumer,Technology,Monitor,7,0.05,4037.18,1077.27,2024,Oct,10,0.26683724778186757
+ORD-10478,2024-10-15,Customer 154,Central,Consumer,Office Supplies,Notebook,2,0.0,83.72,33.45,2024,Oct,10,0.39954610606784524
+ORD-10931,2024-10-15,Customer 017,East,Corporate,Furniture,Bookshelf,1,0.15,515.02,119.89,2024,Oct,10,0.23278707623004932
+ORD-10112,2024-10-15,Customer 042,East,Consumer,Office Supplies,Notebook,4,0.0,198.37,78.37,2024,Oct,10,0.3950698190250542
+ORD-11072,2024-10-15,Customer 190,West,Consumer,Office Supplies,Pen Set,1,0.0,50.77,20.92,2024,Oct,10,0.41205436281268465
+ORD-11022,2024-10-17,Customer 013,South,Consumer,Technology,Printer,1,0.0,937.55,199.14,2024,Oct,10,0.21240467175083996
+ORD-11096,2024-10-18,Customer 201,East,Consumer,Office Supplies,Storage Box,5,0.1,233.75,76.33,2024,Oct,10,0.3265454545454545
+ORD-10234,2024-10-20,Customer 258,Central,Consumer,Office Supplies,Pen Set,6,0.0,71.44,30.38,2024,Oct,10,0.4252519596864502
+ORD-11036,2024-10-21,Customer 197,West,Corporate,Furniture,Table,1,0.15,464.49,112.17,2024,Oct,10,0.2414906671833624
+ORD-11035,2024-10-22,Customer 053,South,Consumer,Office Supplies,Envelope,2,0.0,44.21,18.41,2024,Oct,10,0.41642162406695316
+ORD-11016,2024-10-22,Customer 093,East,Consumer,Technology,Mouse,7,0.0,1658.99,441.02,2024,Oct,10,0.26583644265486833
+ORD-10087,2024-10-22,Customer 213,Central,Consumer,Technology,Monitor,2,0.0,1413.96,392.0,2024,Oct,10,0.2772355653625279
+ORD-11128,2024-10-22,Customer 276,North,Home Office,Furniture,Desk,5,0.0,821.39,197.88,2024,Oct,10,0.2409087035391227
+ORD-11129,2024-10-23,Customer 262,North,Corporate,Furniture,Filing Cabinet,5,0.25,2116.25,336.29,2024,Oct,10,0.1589084465445954
+ORD-10262,2024-10-24,Customer 052,South,Consumer,Furniture,Bookshelf,6,0.0,1283.06,518.1,2024,Oct,10,0.4038002899318816
+ORD-10969,2024-10-26,Customer 241,East,Corporate,Furniture,Table,5,0.2,1007.63,254.47,2024,Oct,10,0.25254309617617576
+ORD-10626,2024-10-27,Customer 152,East,Home Office,Technology,Mouse,7,0.1,2896.78,667.03,2024,Oct,10,0.23026601951131945
+ORD-11107,2024-10-28,Customer 222,South,Corporate,Furniture,Office Chair,6,0.1,2231.29,774.57,2024,Oct,10,0.34713999524938494
+ORD-10354,2024-10-28,Customer 011,South,Corporate,Office Supplies,Stapler,7,0.1,24.64,11.24,2024,Oct,10,0.45616883116883117
+ORD-10515,2024-10-28,Customer 139,North,Home Office,Office Supplies,Pen Set,3,0.0,111.93,50.31,2024,Oct,10,0.4494773519163763
+ORD-10868,2024-10-29,Customer 189,West,Corporate,Furniture,Filing Cabinet,7,0.15,2859.91,836.05,2024,Oct,10,0.29233437415862734
+ORD-10780,2024-10-29,Customer 275,South,Home Office,Office Supplies,Pen Set,4,0.15,148.28,59.4,2024,Oct,10,0.40059347181008903
+ORD-10270,2024-10-30,Customer 023,North,Home Office,Office Supplies,Notebook,7,0.0,34.13,17.11,2024,Oct,10,0.5013184881336067
+ORD-10678,2024-10-31,Customer 031,South,Consumer,Office Supplies,Envelope,6,0.15,31.66,11.12,2024,Oct,10,0.3512318382817435
+ORD-11198,2024-10-31,Customer 120,Central,Home Office,Furniture,Bookshelf,3,0.0,77.7,22.86,2024,Oct,10,0.2942084942084942
+ORD-10411,2024-10-31,Customer 054,East,Consumer,Technology,Mouse,4,0.1,3619.16,872.04,2024,Oct,10,0.24095093889189756
+ORD-10789,2024-11-01,Customer 105,West,Consumer,Furniture,Bookshelf,7,0.15,2885.93,768.26,2024,Nov,11,0.2662088131035749
+ORD-10773,2024-11-01,Customer 277,South,Consumer,Technology,Printer,4,0.2,1491.91,320.67,2024,Nov,11,0.2149392389621358
+ORD-10794,2024-11-03,Customer 224,North,Home Office,Office Supplies,Paper,7,0.2,25.97,9.98,2024,Nov,11,0.38428956488255683
+ORD-10020,2024-11-04,Customer 144,West,Home Office,Technology,Keyboard,6,0.0,2399.73,675.87,2024,Nov,11,0.28164418497080923
+ORD-11143,2024-11-04,Customer 230,South,Consumer,Furniture,Desk,1,0.25,190.65,48.62,2024,Nov,11,0.25502229215840544
+ORD-10882,2024-11-07,Customer 129,South,Corporate,Office Supplies,Paper,3,0.0,101.16,43.07,2024,Nov,11,0.42576117042309214
+ORD-11147,2024-11-08,Customer 133,South,Consumer,Office Supplies,Envelope,2,0.0,75.12,34.42,2024,Nov,11,0.45820021299254526
+ORD-10408,2024-11-09,Customer 087,North,Corporate,Office Supplies,Notebook,7,0.15,30.61,11.21,2024,Nov,11,0.36622018948056195
+ORD-10029,2024-11-09,Customer 050,North,Consumer,Furniture,Bookshelf,4,0.15,1008.1,242.11,2024,Nov,11,0.24016466620374963
+ORD-10929,2024-11-10,Customer 008,Central,Corporate,Office Supplies,Notebook,2,0.0,67.62,27.53,2024,Nov,11,0.40712806861875184
+ORD-10701,2024-11-11,Customer 094,South,Consumer,Office Supplies,Paper,1,0.0,18.85,7.82,2024,Nov,11,0.4148541114058355
+ORD-10053,2024-11-11,Customer 097,South,Consumer,Office Supplies,Paper,2,0.0,102.94,43.36,2024,Nov,11,0.42121624247134254
+ORD-11007,2024-11-13,Customer 106,East,Consumer,Office Supplies,Notebook,2,0.0,29.14,11.94,2024,Nov,11,0.40974605353466026
+ORD-11194,2024-11-13,Customer 266,South,Consumer,Furniture,Desk,1,0.0,192.67,58.55,2024,Nov,11,0.303887475995225
+ORD-10187,2024-11-13,Customer 003,West,Home Office,Office Supplies,Pen Set,3,0.0,93.01,33.55,2024,Nov,11,0.3607139017309966
+ORD-10999,2024-11-14,Customer 238,South,Corporate,Office Supplies,Storage Box,4,0.2,153.01,48.35,2024,Nov,11,0.31599241879615714
+ORD-11017,2024-11-15,Customer 066,Central,Consumer,Technology,Keyboard,6,0.15,4304.02,981.43,2024,Nov,11,0.22802635675484775
+ORD-10983,2024-11-15,Customer 150,North,Consumer,Furniture,Desk,4,0.25,753.09,174.74,2024,Nov,11,0.23203070018191718
+ORD-10927,2024-11-15,Customer 299,West,Consumer,Office Supplies,Pen Set,7,0.0,262.77,109.85,2024,Nov,11,0.41804620009894583
+ORD-10392,2024-11-16,Customer 168,Central,Corporate,Technology,Printer,2,0.1,476.33,107.85,2024,Nov,11,0.2264186593328155
+ORD-10998,2024-11-16,Customer 100,Central,Consumer,Office Supplies,Stapler,7,0.15,88.37,29.98,2024,Nov,11,0.33925540341744936
+ORD-10953,2024-11-17,Customer 015,North,Consumer,Technology,Monitor,4,0.1,1833.55,436.1,2024,Nov,11,0.23784461836328435
+ORD-10369,2024-11-18,Customer 196,West,Consumer,Office Supplies,Notebook,6,0.1,163.14,65.38,2024,Nov,11,0.4007600833639819
+ORD-10364,2024-11-18,Customer 026,Central,Corporate,Technology,Keyboard,3,0.15,1035.29,255.2,2024,Nov,11,0.2465009804016266
+ORD-11090,2024-11-19,Customer 016,South,Corporate,Office Supplies,Stapler,3,0.15,32.73,14.38,2024,Nov,11,0.4393522761992057
+ORD-11119,2024-11-19,Customer 204,Central,Consumer,Technology,Monitor,7,0.0,4733.76,1469.16,2024,Nov,11,0.31035793956601093
+ORD-10489,2024-11-20,Customer 097,South,Consumer,Furniture,Desk,5,0.15,1143.2,300.74,2024,Nov,11,0.2630685794261721
+ORD-10244,2024-11-21,Customer 027,North,Consumer,Office Supplies,Notebook,4,0.0,214.91,93.0,2024,Nov,11,0.4327392862128333
+ORD-10971,2024-11-21,Customer 190,Central,Corporate,Office Supplies,Paper,5,0.0,281.95,120.7,2024,Nov,11,0.4280900868948395
+ORD-10624,2024-11-22,Customer 046,West,Consumer,Technology,Headphones,7,0.15,2236.54,482.55,2024,Nov,11,0.2157573752313842
+ORD-11189,2024-11-22,Customer 084,West,Home Office,Technology,Monitor,2,0.1,75.33,16.28,2024,Nov,11,0.21611575733439534
+ORD-11001,2024-11-24,Customer 145,East,Consumer,Technology,Headphones,2,0.0,2098.79,604.8,2024,Nov,11,0.28816603852696077
+ORD-10689,2024-11-25,Customer 078,East,Consumer,Office Supplies,Pen Set,7,0.0,106.32,44.88,2024,Nov,11,0.42212189616252827
+ORD-10807,2024-11-25,Customer 152,East,Consumer,Furniture,Filing Cabinet,7,0.1,2461.02,891.45,2024,Nov,11,0.3622278567423264
+ORD-10012,2024-11-26,Customer 015,Central,Corporate,Technology,Monitor,2,0.05,1213.26,335.44,2024,Nov,11,0.2764782486853601
+ORD-10168,2024-11-26,Customer 024,Central,Home Office,Technology,Headphones,4,0.25,273.04,46.51,2024,Nov,11,0.17034134192792263
+ORD-11009,2024-11-29,Customer 229,Central,Consumer,Technology,Printer,4,0.2,1828.85,452.72,2024,Nov,11,0.2475435382890888
+ORD-10798,2024-11-30,Customer 146,North,Corporate,Technology,Mouse,7,0.1,658.12,179.14,2024,Nov,11,0.27219959885735123
+ORD-10791,2024-11-30,Customer 058,Central,Corporate,Technology,Laptop,3,0.1,224.15,57.85,2024,Nov,11,0.2580861030559893
+ORD-10492,2024-12-01,Customer 228,Central,Consumer,Furniture,Filing Cabinet,6,0.25,3011.48,650.32,2024,Dec,12,0.21594697623759748
+ORD-10860,2024-12-02,Customer 061,North,Home Office,Office Supplies,Pen Set,6,0.1,281.03,112.91,2024,Dec,12,0.4017720528057503
+ORD-10300,2024-12-03,Customer 163,North,Consumer,Office Supplies,Envelope,2,0.15,89.75,37.03,2024,Dec,12,0.4125905292479109
+ORD-10257,2024-12-03,Customer 055,East,Corporate,Office Supplies,Stapler,4,0.1,211.83,77.44,2024,Dec,12,0.3655761695699381
+ORD-10090,2024-12-03,Customer 279,North,Consumer,Furniture,Table,1,0.1,405.69,130.68,2024,Dec,12,0.3221178732529764
+ORD-10616,2024-12-04,Customer 121,Central,Consumer,Office Supplies,Notebook,5,0.0,21.96,9.06,2024,Dec,12,0.412568306010929
+ORD-10167,2024-12-05,Customer 216,Central,Consumer,Technology,Mouse,1,0.25,43.0,9.23,2024,Dec,12,0.21465116279069768
+ORD-10058,2024-12-05,Customer 114,East,Consumer,Office Supplies,Stapler,1,0.05,27.94,12.62,2024,Dec,12,0.45168217609162487
+ORD-10475,2024-12-06,Customer 091,West,Home Office,Office Supplies,Storage Box,1,0.15,37.77,13.09,2024,Dec,12,0.3465713529256023
+ORD-11183,2024-12-07,Customer 235,South,Consumer,Furniture,Office Chair,2,0.05,478.47,146.9,2024,Dec,12,0.30702029385332413
+ORD-10620,2024-12-07,Customer 199,West,Consumer,Furniture,Bookshelf,1,0.0,570.38,179.54,2024,Dec,12,0.31477260773519405
+ORD-10410,2024-12-07,Customer 125,South,Home Office,Furniture,Filing Cabinet,2,0.2,691.87,175.24,2024,Dec,12,0.2532845765823059
+ORD-10557,2024-12-07,Customer 026,North,Corporate,Office Supplies,Pen Set,6,0.0,247.81,99.69,2024,Dec,12,0.4022840079092853
+ORD-10021,2024-12-09,Customer 030,West,Consumer,Furniture,Office Chair,4,0.0,974.07,353.9,2024,Dec,12,0.3633209112281458
+ORD-10101,2024-12-09,Customer 004,North,Consumer,Furniture,Table,3,0.0,1690.95,452.32,2024,Dec,12,0.2674946036251811
+ORD-11106,2024-12-11,Customer 036,Central,Corporate,Technology,Laptop,4,0.0,3567.03,1009.72,2024,Dec,12,0.28307022929439896
+ORD-10056,2024-12-11,Customer 097,West,Corporate,Technology,Monitor,7,0.0,6971.3,2118.4,2024,Dec,12,0.30387445670104574
+ORD-10437,2024-12-11,Customer 078,West,Consumer,Furniture,Office Chair,1,0.0,595.23,178.82,2024,Dec,12,0.30042168573492595
+ORD-10249,2024-12-11,Customer 084,North,Corporate,Furniture,Table,1,0.0,677.45,229.19,2024,Dec,12,0.33831279061185326
+ORD-11134,2024-12-11,Customer 052,West,Consumer,Technology,Laptop,6,0.15,3810.03,799.75,2024,Dec,12,0.20990648367598155
+ORD-10266,2024-12-11,Customer 116,Central,Consumer,Office Supplies,Stapler,1,0.2,14.1,4.83,2024,Dec,12,0.3425531914893617
+ORD-10844,2024-12-11,Customer 240,Central,Corporate,Technology,Laptop,7,0.0,272.63,77.37,2024,Dec,12,0.28379121886806297
+ORD-11159,2024-12-12,Customer 143,South,Consumer,Technology,Monitor,1,0.05,1111.58,277.51,2024,Dec,12,0.24965364616131994
+ORD-10651,2024-12-13,Customer 030,East,Consumer,Technology,Headphones,5,0.1,1202.75,259.96,2024,Dec,12,0.21613801704427352
+ORD-10171,2024-12-13,Customer 026,Central,Corporate,Furniture,Desk,2,0.0,528.64,165.2,2024,Dec,12,0.3125
+ORD-10696,2024-12-13,Customer 213,West,Home Office,Technology,Monitor,3,0.0,877.83,260.86,2024,Dec,12,0.29716459906815673
+ORD-10764,2024-12-13,Customer 024,East,Consumer,Office Supplies,Stapler,2,0.1,105.75,39.35,2024,Dec,12,0.3721040189125296
+ORD-11019,2024-12-14,Customer 025,East,Corporate,Office Supplies,Stapler,7,0.0,194.19,86.88,2024,Dec,12,0.4473968793449714
+ORD-10352,2024-12-14,Customer 023,South,Home Office,Office Supplies,Paper,2,0.0,64.52,24.96,2024,Dec,12,0.38685678859268446
+ORD-10246,2024-12-14,Customer 221,Central,Home Office,Furniture,Desk,3,0.05,169.08,35.41,2024,Dec,12,0.20942748994558785
+ORD-10940,2024-12-15,Customer 095,West,Consumer,Technology,Laptop,4,0.1,1955.63,355.01,2024,Dec,12,0.18153229394108292
+ORD-10424,2024-12-15,Customer 038,East,Corporate,Technology,Laptop,7,0.1,2570.47,676.44,2024,Dec,12,0.26315809949153274
+ORD-10942,2024-12-15,Customer 037,North,Consumer,Technology,Laptop,7,0.2,3148.53,475.02,2024,Dec,12,0.1508704061895551
+ORD-10856,2024-12-15,Customer 192,West,Consumer,Office Supplies,Paper,5,0.25,210.76,73.78,2024,Dec,12,0.3500664262668438
+ORD-10399,2024-12-19,Customer 113,South,Consumer,Technology,Monitor,4,0.1,1999.41,359.08,2024,Dec,12,0.17959297992907905
+ORD-11118,2024-12-21,Customer 142,South,Consumer,Technology,Monitor,3,0.0,2891.42,853.37,2024,Dec,12,0.2951387207669588
+ORD-10480,2024-12-22,Customer 021,North,Corporate,Office Supplies,Stapler,6,0.0,291.54,114.42,2024,Dec,12,0.3924675859230294
+ORD-10690,2024-12-23,Customer 220,West,Corporate,Furniture,Office Chair,7,0.0,502.11,155.86,2024,Dec,12,0.3104100695066818
+ORD-10182,2024-12-24,Customer 052,North,Home Office,Technology,Monitor,1,0.15,827.39,192.81,2024,Dec,12,0.23303399847713896
+ORD-10822,2024-12-25,Customer 281,North,Corporate,Furniture,Office Chair,5,0.0,1855.98,667.68,2024,Dec,12,0.3597452558756021
+ORD-11187,2024-12-25,Customer 297,North,Consumer,Office Supplies,Stapler,2,0.0,77.26,28.47,2024,Dec,12,0.368495987574424
+ORD-10648,2024-12-26,Customer 176,South,Home Office,Office Supplies,Stapler,3,0.25,20.5,6.99,2024,Dec,12,0.3409756097560976
+ORD-11179,2024-12-26,Customer 184,South,Consumer,Technology,Headphones,2,0.0,308.06,101.01,2024,Dec,12,0.32789067064857497
+ORD-10886,2024-12-28,Customer 155,West,Consumer,Technology,Printer,4,0.0,1803.1,608.86,2024,Dec,12,0.3376740058787644
+ORD-11108,2024-12-28,Customer 042,East,Consumer,Technology,Monitor,7,0.1,6405.46,1638.33,2024,Dec,12,0.25577085798678
+ORD-10878,2024-12-30,Customer 035,North,Corporate,Office Supplies,Pen Set,6,0.05,170.42,67.94,2024,Dec,12,0.39866212885811525
+ORD-10324,2024-12-30,Customer 047,Central,Consumer,Office Supplies,Pen Set,6,0.0,93.41,38.41,2024,Dec,12,0.41119794454555186
+ORD-10619,2024-12-30,Customer 042,West,Consumer,Technology,Laptop,6,0.2,385.38,54.83,2024,Dec,12,0.14227515698790805
+ORD-10573,2025-01-01,Customer 233,Central,Consumer,Furniture,Bookshelf,4,0.1,841.92,206.91,2025,Jan,1,0.24575969213226911
+ORD-10060,2025-01-01,Customer 145,South,Consumer,Furniture,Bookshelf,5,0.0,396.96,136.86,2025,Jan,1,0.34477025392986704
+ORD-10656,2025-01-03,Customer 255,Central,Consumer,Furniture,Office Chair,2,0.1,827.07,232.31,2025,Jan,1,0.28088311751121425
+ORD-10548,2025-01-03,Customer 099,West,Consumer,Technology,Keyboard,7,0.25,4391.92,755.09,2025,Jan,1,0.17192708428204523
+ORD-10919,2025-01-03,Customer 082,South,Home Office,Technology,Laptop,1,0.1,147.45,41.59,2025,Jan,1,0.28206171583587664
+ORD-10428,2025-01-04,Customer 023,South,Corporate,Furniture,Bookshelf,4,0.2,1219.01,299.02,2025,Jan,1,0.24529741347486894
+ORD-11140,2025-01-05,Customer 027,Central,Consumer,Office Supplies,Stapler,5,0.05,237.78,99.88,2025,Jan,1,0.420052149045336
+ORD-10015,2025-01-07,Customer 099,South,Consumer,Furniture,Desk,5,0.0,3094.16,960.17,2025,Jan,1,0.31031685497841094
+ORD-10347,2025-01-07,Customer 140,South,Consumer,Technology,Headphones,4,0.0,1927.02,653.49,2025,Jan,1,0.33911946943986054
+ORD-10683,2025-01-07,Customer 295,East,Consumer,Technology,Mouse,5,0.05,2176.8,608.89,2025,Jan,1,0.2797179345828739
+ORD-10693,2025-01-07,Customer 091,West,Consumer,Office Supplies,Pen Set,5,0.1,227.9,93.93,2025,Jan,1,0.4121544537077666
+ORD-10820,2025-01-08,Customer 212,North,Consumer,Furniture,Desk,4,0.0,968.99,284.75,2025,Jan,1,0.29386268176142166
+ORD-10724,2025-01-08,Customer 137,North,Home Office,Technology,Mouse,1,0.0,138.93,38.44,2025,Jan,1,0.2766861009141294
+ORD-10193,2025-01-08,Customer 220,North,Consumer,Technology,Keyboard,5,0.1,3996.16,885.74,2025,Jan,1,0.22164778187059578
+ORD-10319,2025-01-09,Customer 245,East,Consumer,Technology,Keyboard,2,0.0,2320.25,703.24,2025,Jan,1,0.30308802930718676
+ORD-11010,2025-01-10,Customer 214,North,Corporate,Technology,Printer,5,0.15,2215.68,601.95,2025,Jan,1,0.2716773180242635
+ORD-10532,2025-01-10,Customer 045,Central,Consumer,Technology,Keyboard,5,0.25,3881.27,653.51,2025,Jan,1,0.16837529983742436
+ORD-10930,2025-01-11,Customer 053,West,Consumer,Technology,Printer,2,0.15,341.83,79.88,2025,Jan,1,0.23368340988210515
+ORD-10177,2025-01-11,Customer 002,North,Consumer,Office Supplies,Paper,1,0.0,12.64,6.17,2025,Jan,1,0.48813291139240506
+ORD-11124,2025-01-12,Customer 119,North,Consumer,Technology,Headphones,4,0.0,1873.04,510.52,2025,Jan,1,0.27256225174048604
+ORD-10113,2025-01-13,Customer 193,East,Corporate,Furniture,Office Chair,5,0.05,1562.32,483.32,2025,Jan,1,0.30936043832249477
+ORD-11026,2025-01-13,Customer 127,West,Consumer,Technology,Keyboard,5,0.1,1072.56,215.87,2025,Jan,1,0.2012661296337734
+ORD-10500,2025-01-14,Customer 297,Central,Consumer,Furniture,Bookshelf,6,0.05,3846.81,1047.79,2025,Jan,1,0.27237893215417447
+ORD-10094,2025-01-14,Customer 169,East,Consumer,Furniture,Filing Cabinet,1,0.2,495.11,140.14,2025,Jan,1,0.28304821150855364
+ORD-10570,2025-01-18,Customer 087,North,Consumer,Technology,Printer,4,0.0,4479.02,1021.93,2025,Jan,1,0.2281592848435595
+ORD-10176,2025-01-19,Customer 188,North,Corporate,Office Supplies,Stapler,7,0.05,79.72,30.33,2025,Jan,1,0.3804565980933266
+ORD-10739,2025-01-19,Customer 282,East,Consumer,Furniture,Filing Cabinet,6,0.15,2887.52,779.54,2025,Jan,1,0.26996869285753866
+ORD-10218,2025-01-19,Customer 189,Central,Home Office,Office Supplies,Pen Set,7,0.1,215.1,85.67,2025,Jan,1,0.398279869827987
+ORD-10024,2025-01-20,Customer 115,North,Consumer,Technology,Headphones,5,0.0,2086.53,615.13,2025,Jan,1,0.2948100434693007
+ORD-10377,2025-01-20,Customer 257,North,Consumer,Technology,Keyboard,5,0.0,449.13,131.44,2025,Jan,1,0.29265468795226324
+ORD-10205,2025-01-20,Customer 044,Central,Consumer,Office Supplies,Notebook,1,0.1,48.73,18.63,2025,Jan,1,0.3823106915657706
+ORD-10877,2025-01-20,Customer 142,South,Corporate,Furniture,Filing Cabinet,1,0.0,604.86,245.71,2025,Jan,1,0.40622623416989057
+ORD-11155,2025-01-20,Customer 113,North,Consumer,Office Supplies,Storage Box,6,0.0,262.59,105.67,2025,Jan,1,0.40241441029742187
+ORD-10206,2025-01-21,Customer 076,West,Corporate,Office Supplies,Stapler,4,0.25,21.21,7.11,2025,Jan,1,0.33521923620933525
+ORD-10650,2025-01-21,Customer 125,East,Consumer,Technology,Headphones,3,0.05,1804.69,410.21,2025,Jan,1,0.22730219594500992
+ORD-10051,2025-01-22,Customer 058,South,Consumer,Office Supplies,Pen Set,5,0.05,189.88,71.16,2025,Jan,1,0.3747630082157152
+ORD-10068,2025-01-22,Customer 299,South,Corporate,Office Supplies,Pen Set,5,0.15,126.89,46.45,2025,Jan,1,0.36606509575222634
+ORD-10777,2025-01-23,Customer 104,West,Home Office,Technology,Keyboard,1,0.0,632.81,168.0,2025,Jan,1,0.2654825303013543
+ORD-10714,2025-01-24,Customer 281,East,Home Office,Technology,Monitor,5,0.0,2965.14,706.71,2025,Jan,1,0.23833950504866552
+ORD-10070,2025-01-24,Customer 216,South,Corporate,Office Supplies,Envelope,4,0.15,110.34,36.81,2025,Jan,1,0.333605220228385
+ORD-11055,2025-01-25,Customer 127,Central,Home Office,Technology,Printer,1,0.0,923.06,231.79,2025,Jan,1,0.2511104370246788
+ORD-10310,2025-01-26,Customer 225,Central,Corporate,Technology,Mouse,1,0.1,215.6,47.56,2025,Jan,1,0.22059369202226348
+ORD-10109,2025-01-26,Customer 044,South,Corporate,Office Supplies,Envelope,1,0.0,29.87,10.25,2025,Jan,1,0.34315366588550383
+ORD-10965,2025-01-26,Customer 271,North,Corporate,Furniture,Bookshelf,5,0.0,1583.08,506.5,2025,Jan,1,0.3199459281906158
+ORD-10137,2025-01-27,Customer 176,East,Consumer,Furniture,Table,3,0.05,1737.65,414.94,2025,Jan,1,0.238793773199436
+ORD-10441,2025-01-27,Customer 059,North,Corporate,Office Supplies,Envelope,7,0.1,210.79,86.36,2025,Jan,1,0.4096968546895014
+ORD-10379,2025-01-27,Customer 292,South,Consumer,Furniture,Desk,5,0.15,841.49,215.67,2025,Jan,1,0.25629538081260617
+ORD-10609,2025-01-27,Customer 280,North,Consumer,Technology,Printer,7,0.1,1799.38,396.51,2025,Jan,1,0.2203592348475586
+ORD-10908,2025-01-28,Customer 272,North,Corporate,Office Supplies,Notebook,2,0.2,75.78,24.64,2025,Jan,1,0.32515175508049615
+ORD-10537,2025-01-28,Customer 239,East,Corporate,Furniture,Table,1,0.1,606.61,173.61,2025,Jan,1,0.286197062362968
+ORD-11109,2025-01-30,Customer 160,East,Corporate,Furniture,Desk,4,0.05,2639.29,757.2,2025,Jan,1,0.286895339276851
+ORD-10577,2025-01-30,Customer 013,West,Consumer,Technology,Mouse,1,0.15,963.16,240.31,2025,Jan,1,0.24950164043357284
+ORD-10563,2025-01-30,Customer 259,Central,Consumer,Technology,Headphones,4,0.0,3677.07,1064.71,2025,Jan,1,0.2895539111303293
+ORD-10512,2025-01-31,Customer 135,North,Consumer,Office Supplies,Pen Set,2,0.0,103.74,41.88,2025,Jan,1,0.4037015615962985
+ORD-10558,2025-01-31,Customer 290,East,Consumer,Technology,Monitor,3,0.2,958.26,195.21,2025,Jan,1,0.20371297977584374
+ORD-10136,2025-02-01,Customer 219,South,Home Office,Office Supplies,Storage Box,2,0.0,31.7,12.46,2025,Feb,2,0.39305993690851737
+ORD-10590,2025-02-01,Customer 160,West,Home Office,Office Supplies,Envelope,4,0.05,136.79,56.0,2025,Feb,2,0.40938665107098476
+ORD-10307,2025-02-01,Customer 132,West,Consumer,Furniture,Table,5,0.0,2849.51,892.52,2025,Feb,2,0.31321876392783315
+ORD-10394,2025-02-03,Customer 275,West,Corporate,Technology,Monitor,5,0.05,835.62,224.6,2025,Feb,2,0.2687824609272157
+ORD-10233,2025-02-04,Customer 043,North,Consumer,Technology,Mouse,4,0.0,2418.51,631.96,2025,Feb,2,0.26130137977515083
+ORD-10313,2025-02-04,Customer 188,South,Home Office,Office Supplies,Pen Set,5,0.05,24.58,10.43,2025,Feb,2,0.42432872253864934
+ORD-10806,2025-02-04,Customer 188,Central,Corporate,Office Supplies,Notebook,3,0.25,21.52,7.85,2025,Feb,2,0.36477695167286245
+ORD-10778,2025-02-04,Customer 039,Central,Consumer,Furniture,Desk,3,0.2,932.51,282.15,2025,Feb,2,0.3025704818178893
+ORD-10675,2025-02-05,Customer 293,East,Consumer,Furniture,Desk,5,0.0,762.44,215.8,2025,Feb,2,0.2830386653376003
+ORD-10075,2025-02-05,Customer 069,Central,Corporate,Technology,Keyboard,6,0.05,1574.04,349.45,2025,Feb,2,0.22200833523925695
+ORD-11034,2025-02-05,Customer 040,North,Corporate,Furniture,Bookshelf,1,0.1,554.26,119.61,2025,Feb,2,0.21580124851152888
+ORD-10219,2025-02-06,Customer 011,South,Corporate,Office Supplies,Envelope,1,0.1,33.36,13.29,2025,Feb,2,0.39838129496402874
+ORD-10833,2025-02-06,Customer 186,West,Consumer,Office Supplies,Storage Box,2,0.2,24.08,10.74,2025,Feb,2,0.4460132890365449
+ORD-10248,2025-02-06,Customer 289,Central,Home Office,Office Supplies,Stapler,7,0.15,274.93,116.4,2025,Feb,2,0.4233804968537446
+ORD-10282,2025-02-07,Customer 061,East,Corporate,Technology,Keyboard,7,0.1,5465.03,1298.5,2025,Feb,2,0.23760162341286326
+ORD-11133,2025-02-08,Customer 224,West,Consumer,Office Supplies,Storage Box,2,0.25,47.13,13.66,2025,Feb,2,0.28983662210906
+ORD-10839,2025-02-08,Customer 249,North,Consumer,Office Supplies,Stapler,2,0.05,48.45,20.98,2025,Feb,2,0.4330237358101135
+ORD-10740,2025-02-08,Customer 245,South,Consumer,Technology,Mouse,1,0.0,83.46,24.69,2025,Feb,2,0.29583033788641266
+ORD-10148,2025-02-10,Customer 092,West,Corporate,Office Supplies,Pen Set,4,0.2,55.98,20.45,2025,Feb,2,0.36530903894247946
+ORD-11131,2025-02-10,Customer 186,East,Consumer,Furniture,Table,3,0.05,792.33,286.16,2025,Feb,2,0.3611626468769326
+ORD-10123,2025-02-10,Customer 152,East,Corporate,Furniture,Filing Cabinet,5,0.2,448.9,111.02,2025,Feb,2,0.24731566050345288
+ORD-10691,2025-02-11,Customer 047,East,Corporate,Technology,Mouse,6,0.0,2545.61,767.11,2025,Feb,2,0.3013462392118196
+ORD-10386,2025-02-11,Customer 201,West,Consumer,Office Supplies,Envelope,5,0.05,42.54,18.41,2025,Feb,2,0.4327691584391161
+ORD-10657,2025-02-12,Customer 036,North,Home Office,Furniture,Filing Cabinet,2,0.1,711.84,208.9,2025,Feb,2,0.29346482355585524
+ORD-11028,2025-02-13,Customer 027,North,Corporate,Office Supplies,Notebook,6,0.0,87.43,33.86,2025,Feb,2,0.38728125357428794
+ORD-10972,2025-02-13,Customer 087,West,Consumer,Office Supplies,Notebook,3,0.05,56.45,23.21,2025,Feb,2,0.4111603188662533
+ORD-10185,2025-02-14,Customer 031,West,Corporate,Technology,Keyboard,6,0.0,3806.79,1119.77,2025,Feb,2,0.29415071490678496
+ORD-11071,2025-02-14,Customer 252,East,Home Office,Technology,Monitor,1,0.0,591.03,153.94,2025,Feb,2,0.26046055191783835
+ORD-11093,2025-02-14,Customer 041,South,Corporate,Furniture,Bookshelf,3,0.0,107.74,32.54,2025,Feb,2,0.3020233896417301
+ORD-10531,2025-02-16,Customer 168,North,Consumer,Office Supplies,Envelope,7,0.0,316.98,134.5,2025,Feb,2,0.42431699160830333
+ORD-10023,2025-02-17,Customer 215,North,Corporate,Office Supplies,Stapler,3,0.2,124.33,41.06,2025,Feb,2,0.33025014075444387
+ORD-10630,2025-02-18,Customer 002,South,Home Office,Technology,Mouse,2,0.15,1201.07,268.92,2025,Feb,2,0.2239003555163313
+ORD-10261,2025-02-18,Customer 099,Central,Consumer,Furniture,Table,7,0.2,3268.37,898.97,2025,Feb,2,0.27505147825980536
+ORD-10681,2025-02-18,Customer 175,West,Consumer,Furniture,Table,6,0.1,1286.08,333.82,2025,Feb,2,0.2595639462552874
+ORD-10227,2025-02-19,Customer 015,Central,Home Office,Technology,Mouse,3,0.1,1300.45,292.4,2025,Feb,2,0.22484524587642737
+ORD-10507,2025-02-20,Customer 034,West,Consumer,Technology,Mouse,1,0.25,346.91,70.54,2025,Feb,2,0.20333804156697702
+ORD-10523,2025-02-21,Customer 107,East,Home Office,Office Supplies,Storage Box,2,0.1,101.84,44.47,2025,Feb,2,0.43666535742340923
+ORD-11158,2025-02-21,Customer 077,East,Consumer,Technology,Keyboard,1,0.2,385.43,93.01,2025,Feb,2,0.2413148950522793
+ORD-11003,2025-02-22,Customer 013,West,Consumer,Office Supplies,Envelope,1,0.2,42.86,15.57,2025,Feb,2,0.36327578161455903
+ORD-10111,2025-02-22,Customer 300,South,Consumer,Technology,Monitor,5,0.0,5172.02,1626.72,2025,Feb,2,0.3145231456954923
+ORD-10290,2025-02-23,Customer 216,West,Consumer,Office Supplies,Stapler,3,0.2,40.77,15.56,2025,Feb,2,0.3816531763551631
+ORD-11066,2025-02-23,Customer 002,East,Corporate,Technology,Printer,2,0.25,67.01,14.49,2025,Feb,2,0.21623638262945827
+ORD-10533,2025-02-23,Customer 300,South,Home Office,Office Supplies,Storage Box,2,0.05,97.56,32.01,2025,Feb,2,0.3281057810578106
+ORD-11136,2025-02-23,Customer 049,East,Corporate,Office Supplies,Stapler,3,0.1,77.19,27.83,2025,Feb,2,0.3605389299132012
+ORD-10787,2025-02-25,Customer 280,West,Corporate,Office Supplies,Paper,4,0.15,32.39,11.68,2025,Feb,2,0.36060512503859216
+ORD-10615,2025-02-25,Customer 109,West,Consumer,Furniture,Desk,5,0.05,927.31,219.67,2025,Feb,2,0.2368894975790189
+ORD-10291,2025-02-25,Customer 088,West,Consumer,Furniture,Filing Cabinet,3,0.0,250.67,83.33,2025,Feb,2,0.3324290900386963
+ORD-11041,2025-02-25,Customer 066,North,Consumer,Technology,Mouse,6,0.15,3620.22,639.94,2025,Feb,2,0.17676826270226673
+ORD-10922,2025-02-28,Customer 249,South,Consumer,Office Supplies,Notebook,7,0.05,22.89,9.56,2025,Feb,2,0.417649628658803
+ORD-10503,2025-03-02,Customer 273,East,Home Office,Furniture,Office Chair,3,0.0,2091.5,504.37,2025,Mar,3,0.24115228305044226
+ORD-10062,2025-03-03,Customer 082,West,Corporate,Technology,Printer,2,0.2,1052.42,281.92,2025,Mar,3,0.26787784344653276
+ORD-11199,2025-03-04,Customer 004,West,Consumer,Technology,Monitor,5,0.2,2796.68,511.26,2025,Mar,3,0.18280961711743926
+ORD-11142,2025-03-06,Customer 201,North,Consumer,Technology,Monitor,2,0.15,645.92,172.23,2025,Mar,3,0.26664292791676986
+ORD-10474,2025-03-07,Customer 299,East,Consumer,Office Supplies,Pen Set,5,0.2,45.5,18.48,2025,Mar,3,0.40615384615384614
+ORD-10462,2025-03-10,Customer 241,North,Consumer,Office Supplies,Storage Box,6,0.1,306.76,108.33,2025,Mar,3,0.3531425218411788
+ORD-10792,2025-03-10,Customer 023,West,Home Office,Furniture,Office Chair,2,0.05,187.29,65.31,2025,Mar,3,0.34871055582252125
+ORD-10967,2025-03-10,Customer 167,West,Corporate,Furniture,Bookshelf,2,0.2,1030.82,247.06,2025,Mar,3,0.23967326982402362
+ORD-11192,2025-03-10,Customer 215,East,Consumer,Office Supplies,Paper,7,0.1,224.81,80.31,2025,Mar,3,0.3572349984431298
+ORD-10785,2025-03-10,Customer 083,Central,Consumer,Office Supplies,Pen Set,5,0.1,108.91,39.37,2025,Mar,3,0.3614911394729593
+ORD-10002,2025-03-11,Customer 065,East,Consumer,Office Supplies,Stapler,7,0.25,286.69,111.67,2025,Mar,3,0.38951480693431934
+ORD-11146,2025-03-11,Customer 201,Central,Consumer,Technology,Monitor,6,0.05,2363.27,775.92,2025,Mar,3,0.32832473648800176
+ORD-10932,2025-03-12,Customer 145,North,Corporate,Office Supplies,Envelope,6,0.2,48.66,17.68,2025,Mar,3,0.363337443485409
+ORD-10745,2025-03-12,Customer 080,South,Corporate,Office Supplies,Notebook,1,0.05,54.39,22.9,2025,Mar,3,0.4210332781761353
+ORD-10771,2025-03-13,Customer 260,East,Consumer,Technology,Printer,6,0.15,3107.87,630.09,2025,Mar,3,0.202740140353361
+ORD-10326,2025-03-13,Customer 156,West,Consumer,Office Supplies,Pen Set,3,0.15,33.36,11.42,2025,Mar,3,0.342326139088729
+ORD-10229,2025-03-14,Customer 136,East,Corporate,Technology,Mouse,4,0.1,3059.22,790.5,2025,Mar,3,0.25839919979602644
+ORD-10962,2025-03-16,Customer 196,West,Corporate,Technology,Monitor,2,0.1,1072.24,282.28,2025,Mar,3,0.2632619562784451
+ORD-11069,2025-03-16,Customer 097,North,Home Office,Office Supplies,Paper,2,0.0,95.63,42.03,2025,Mar,3,0.4395064310362857
+ORD-10674,2025-03-16,Customer 276,South,Home Office,Office Supplies,Notebook,5,0.2,74.21,28.02,2025,Mar,3,0.37757714593720526
+ORD-10487,2025-03-17,Customer 075,West,Consumer,Office Supplies,Stapler,4,0.0,225.63,90.72,2025,Mar,3,0.40207419226166735
+ORD-10201,2025-03-17,Customer 293,South,Corporate,Furniture,Office Chair,6,0.05,3885.52,1178.32,2025,Mar,3,0.30325928061108937
+ORD-10928,2025-03-18,Customer 054,West,Consumer,Furniture,Desk,7,0.05,1542.5,515.96,2025,Mar,3,0.33449594813614264
+ORD-10415,2025-03-19,Customer 085,Central,Consumer,Office Supplies,Pen Set,7,0.0,353.39,141.82,2025,Mar,3,0.4013129969721837
+ORD-10631,2025-03-20,Customer 112,West,Corporate,Furniture,Office Chair,5,0.25,657.33,210.52,2025,Mar,3,0.32026531574703726
+ORD-10564,2025-03-20,Customer 231,South,Consumer,Office Supplies,Paper,2,0.2,28.91,11.27,2025,Mar,3,0.38983050847457623
+ORD-10941,2025-03-21,Customer 040,North,Consumer,Technology,Printer,5,0.15,2352.61,504.25,2025,Mar,3,0.21433641785081248
+ORD-10760,2025-03-21,Customer 077,Central,Home Office,Furniture,Bookshelf,6,0.25,115.36,20.85,2025,Mar,3,0.1807385575589459
+ORD-10456,2025-03-22,Customer 111,East,Corporate,Furniture,Office Chair,6,0.0,2451.69,815.64,2025,Mar,3,0.33268480109638654
+ORD-10793,2025-03-22,Customer 053,West,Consumer,Furniture,Filing Cabinet,6,0.2,312.26,57.71,2025,Mar,3,0.18481393710369565
+ORD-11058,2025-03-23,Customer 065,South,Home Office,Technology,Mouse,1,0.15,436.78,100.69,2025,Mar,3,0.23052795457667477
+ORD-10761,2025-03-24,Customer 146,West,Home Office,Technology,Mouse,3,0.1,2937.3,873.38,2025,Mar,3,0.2973410955639533
+ORD-10718,2025-03-25,Customer 205,North,Consumer,Furniture,Office Chair,5,0.05,2324.53,515.54,2025,Mar,3,0.22178246785371664
+ORD-10812,2025-03-25,Customer 162,North,Corporate,Technology,Printer,4,0.1,766.64,200.3,2025,Mar,3,0.2612699572159032
+ORD-10639,2025-03-26,Customer 024,West,Home Office,Furniture,Office Chair,4,0.05,805.5,232.47,2025,Mar,3,0.2886033519553073
+ORD-10470,2025-03-28,Customer 158,North,Consumer,Technology,Monitor,6,0.0,6509.8,2071.8,2025,Mar,3,0.3182586254570033
+ORD-10334,2025-03-28,Customer 205,North,Home Office,Furniture,Bookshelf,1,0.1,215.23,59.25,2025,Mar,3,0.27528690238349673
+ORD-10273,2025-03-28,Customer 213,South,Consumer,Technology,Headphones,6,0.1,6284.63,1556.32,2025,Mar,3,0.2476390813779013
+ORD-10568,2025-03-30,Customer 281,Central,Consumer,Furniture,Table,3,0.0,2020.47,612.28,2025,Mar,3,0.30303840195598053
+ORD-10061,2025-03-30,Customer 183,Central,Consumer,Office Supplies,Storage Box,1,0.05,8.69,3.59,2025,Mar,3,0.4131185270425777
+ORD-10647,2025-03-31,Customer 256,South,Consumer,Technology,Monitor,3,0.1,1329.19,491.06,2025,Mar,3,0.36944304426003804
+ORD-10184,2025-03-31,Customer 062,East,Consumer,Office Supplies,Envelope,2,0.0,47.88,19.88,2025,Mar,3,0.4152046783625731
+ORD-10082,2025-03-31,Customer 149,North,Corporate,Technology,Mouse,5,0.15,2057.72,510.97,2025,Mar,3,0.24831852730206252
+ORD-10538,2025-04-01,Customer 225,South,Consumer,Technology,Headphones,3,0.0,827.9,228.43,2025,Apr,4,0.2759149655755526
+ORD-10755,2025-04-01,Customer 267,West,Consumer,Office Supplies,Notebook,3,0.15,136.15,49.02,2025,Apr,4,0.3600440690414984
+ORD-10750,2025-04-02,Customer 035,North,Consumer,Office Supplies,Paper,2,0.05,10.46,3.88,2025,Apr,4,0.37093690248565964
+ORD-11011,2025-04-03,Customer 187,North,Consumer,Office Supplies,Storage Box,6,0.2,210.57,66.59,2025,Apr,4,0.31623688084722423
+ORD-10013,2025-04-03,Customer 069,Central,Corporate,Furniture,Filing Cabinet,7,0.0,1634.09,560.78,2025,Apr,4,0.343175712476057
+ORD-10028,2025-04-04,Customer 224,West,Consumer,Furniture,Filing Cabinet,5,0.2,1731.65,492.21,2025,Apr,4,0.2842433517165709
+ORD-11117,2025-04-04,Customer 043,East,Consumer,Technology,Monitor,4,0.15,661.52,134.27,2025,Apr,4,0.20297194340307173
+ORD-10317,2025-04-04,Customer 293,South,Home Office,Furniture,Table,5,0.0,2737.23,865.23,2025,Apr,4,0.3160969301081751
+ORD-10734,2025-04-05,Customer 244,West,Consumer,Office Supplies,Storage Box,7,0.25,169.33,62.81,2025,Apr,4,0.3709324986712337
+ORD-10141,2025-04-05,Customer 057,North,Home Office,Office Supplies,Storage Box,4,0.1,29.0,8.73,2025,Apr,4,0.3010344827586207
+ORD-10710,2025-04-05,Customer 090,West,Consumer,Furniture,Filing Cabinet,5,0.0,1685.45,550.46,2025,Apr,4,0.3265952712925332
+ORD-11127,2025-04-06,Customer 246,East,Corporate,Technology,Laptop,7,0.0,3173.98,823.52,2025,Apr,4,0.25945973194538086
+ORD-10131,2025-04-06,Customer 133,South,Corporate,Office Supplies,Stapler,5,0.05,115.92,46.26,2025,Apr,4,0.39906832298136646
+ORD-10083,2025-04-06,Customer 189,East,Corporate,Office Supplies,Stapler,2,0.0,48.99,21.89,2025,Apr,4,0.44682588283323127
+ORD-10245,2025-04-08,Customer 105,Central,Corporate,Furniture,Desk,7,0.15,298.24,100.0,2025,Apr,4,0.33530042918454933
+ORD-10835,2025-04-10,Customer 043,East,Consumer,Office Supplies,Pen Set,4,0.05,216.73,91.39,2025,Apr,4,0.42167674064504224
+ORD-10010,2025-04-11,Customer 236,North,Consumer,Technology,Keyboard,7,0.1,3374.09,923.27,2025,Apr,4,0.2736352616557353
+ORD-10954,2025-04-12,Customer 222,West,Consumer,Furniture,Table,3,0.0,1875.6,537.36,2025,Apr,4,0.2865003198976328
+ORD-10579,2025-04-13,Customer 061,North,Consumer,Office Supplies,Pen Set,1,0.0,18.68,7.23,2025,Apr,4,0.3870449678800857
+ORD-11176,2025-04-13,Customer 107,East,Consumer,Technology,Monitor,6,0.15,339.95,85.02,2025,Apr,4,0.25009560229445504
+ORD-10916,2025-04-14,Customer 113,Central,Consumer,Office Supplies,Envelope,5,0.2,71.81,24.68,2025,Apr,4,0.3436847235761036
+ORD-10318,2025-04-14,Customer 290,West,Home Office,Office Supplies,Notebook,4,0.2,117.32,46.98,2025,Apr,4,0.4004432321854756
+ORD-10687,2025-04-15,Customer 091,South,Consumer,Technology,Monitor,5,0.05,4152.34,1178.78,2025,Apr,4,0.2838833043536897
+ORD-10396,2025-04-15,Customer 047,North,Home Office,Furniture,Bookshelf,1,0.0,512.22,185.37,2025,Apr,4,0.3618952793721448
+ORD-10104,2025-04-16,Customer 234,North,Corporate,Office Supplies,Storage Box,2,0.0,10.78,5.5,2025,Apr,4,0.5102040816326531
+ORD-10196,2025-04-16,Customer 072,Central,Corporate,Office Supplies,Envelope,2,0.15,47.88,18.21,2025,Apr,4,0.38032581453634084
+ORD-10297,2025-04-17,Customer 065,West,Consumer,Office Supplies,Stapler,1,0.0,26.24,10.27,2025,Apr,4,0.39138719512195125
+ORD-10259,2025-04-17,Customer 033,East,Home Office,Technology,Laptop,4,0.1,1133.59,236.79,2025,Apr,4,0.2088850466217945
+ORD-10172,2025-04-17,Customer 276,South,Home Office,Technology,Laptop,5,0.0,5693.02,1669.64,2025,Apr,4,0.2932784356984518
+ORD-10473,2025-04-18,Customer 211,East,Corporate,Office Supplies,Envelope,7,0.2,330.12,125.81,2025,Apr,4,0.38110384102750516
+ORD-10900,2025-04-18,Customer 204,Central,Corporate,Office Supplies,Storage Box,3,0.25,88.89,32.03,2025,Apr,4,0.360332995837552
+ORD-10873,2025-04-18,Customer 066,East,Consumer,Furniture,Table,3,0.15,1096.85,289.72,2025,Apr,4,0.264138213976387
+ORD-10438,2025-04-18,Customer 211,West,Consumer,Furniture,Bookshelf,7,0.1,366.56,108.26,2025,Apr,4,0.2953404626800524
+ORD-10496,2025-04-19,Customer 253,South,Consumer,Office Supplies,Envelope,5,0.05,46.29,17.49,2025,Apr,4,0.3778353856124433
+ORD-10033,2025-04-19,Customer 093,South,Consumer,Furniture,Table,1,0.0,688.35,244.26,2025,Apr,4,0.3548485508825452
+ORD-11157,2025-04-19,Customer 014,North,Corporate,Office Supplies,Envelope,7,0.0,202.44,85.31,2025,Apr,4,0.42140881248765066
+ORD-10742,2025-04-20,Customer 108,North,Corporate,Office Supplies,Notebook,6,0.0,64.14,29.5,2025,Apr,4,0.45993140006236355
+ORD-11184,2025-04-20,Customer 272,Central,Home Office,Furniture,Bookshelf,1,0.0,292.93,93.45,2025,Apr,4,0.3190181954733213
+ORD-10646,2025-04-20,Customer 190,North,Home Office,Technology,Keyboard,6,0.0,3962.71,1018.49,2025,Apr,4,0.2570185554834949
+ORD-10037,2025-04-20,Customer 097,South,Corporate,Furniture,Bookshelf,4,0.15,730.8,210.7,2025,Apr,4,0.2883141762452107
+ORD-10073,2025-04-21,Customer 278,South,Corporate,Furniture,Filing Cabinet,2,0.25,461.02,96.85,2025,Apr,4,0.2100776538978786
+ORD-11200,2025-04-21,Customer 213,East,Corporate,Office Supplies,Envelope,2,0.15,17.3,5.83,2025,Apr,4,0.33699421965317916
+ORD-10345,2025-04-21,Customer 100,North,Corporate,Technology,Laptop,7,0.0,5192.32,1410.93,2025,Apr,4,0.271734022556391
+ORD-10383,2025-04-21,Customer 145,North,Consumer,Technology,Laptop,1,0.15,666.26,157.86,2025,Apr,4,0.23693453006333867
+ORD-11064,2025-04-22,Customer 261,West,Corporate,Technology,Keyboard,6,0.25,4930.33,1055.21,2025,Apr,4,0.21402421338936745
+ORD-10797,2025-04-25,Customer 122,South,Corporate,Office Supplies,Paper,2,0.05,90.88,34.55,2025,Apr,4,0.38017165492957744
+ORD-10333,2025-04-25,Customer 275,West,Consumer,Office Supplies,Storage Box,5,0.1,191.2,69.41,2025,Apr,4,0.36302301255230124
+ORD-10580,2025-04-28,Customer 175,South,Home Office,Office Supplies,Paper,4,0.0,32.09,12.61,2025,Apr,4,0.3929573075724524
+ORD-10046,2025-04-29,Customer 110,North,Corporate,Technology,Headphones,2,0.0,763.53,258.99,2025,Apr,4,0.3392008172566893
+ORD-10147,2025-04-29,Customer 163,West,Consumer,Technology,Headphones,3,0.15,958.66,201.31,2025,Apr,4,0.20999102914484802
+ORD-10893,2025-04-29,Customer 189,North,Corporate,Office Supplies,Envelope,6,0.25,27.01,8.68,2025,Apr,4,0.3213624583487597
+ORD-10451,2025-05-02,Customer 286,West,Consumer,Furniture,Office Chair,7,0.0,4835.5,1600.85,2025,May,5,0.3310619377520422
+ORD-10762,2025-05-02,Customer 214,East,Consumer,Technology,Mouse,7,0.15,4250.81,924.71,2025,May,5,0.217537363467198
+ORD-10254,2025-05-03,Customer 195,West,Consumer,Furniture,Office Chair,4,0.25,239.98,64.35,2025,May,5,0.2681473456121343
+ORD-10114,2025-05-04,Customer 069,West,Consumer,Office Supplies,Stapler,1,0.0,4.28,2.08,2025,May,5,0.48598130841121495
+ORD-10376,2025-05-04,Customer 114,North,Consumer,Office Supplies,Pen Set,1,0.0,54.52,21.84,2025,May,5,0.400586940572267
+ORD-10022,2025-05-06,Customer 220,North,Consumer,Office Supplies,Paper,1,0.0,8.32,3.9,2025,May,5,0.46875
+ORD-10601,2025-05-06,Customer 231,West,Corporate,Office Supplies,Envelope,4,0.05,48.31,19.98,2025,May,5,0.4135789691575243
+ORD-10095,2025-05-07,Customer 240,West,Consumer,Technology,Printer,6,0.15,2018.53,375.2,2025,May,5,0.18587784179576225
+ORD-10529,2025-05-07,Customer 177,South,Consumer,Office Supplies,Paper,3,0.05,62.02,23.47,2025,May,5,0.37842631409222827
+ORD-10618,2025-05-10,Customer 006,South,Consumer,Office Supplies,Notebook,1,0.15,6.14,2.39,2025,May,5,0.3892508143322476
+ORD-10200,2025-05-11,Customer 139,West,Consumer,Furniture,Office Chair,3,0.1,1827.74,515.73,2025,May,5,0.28216814207710067
+ORD-10353,2025-05-11,Customer 103,Central,Home Office,Furniture,Filing Cabinet,6,0.1,1970.96,619.69,2025,May,5,0.3144102366359541
+ORD-10494,2025-05-11,Customer 085,Central,Home Office,Furniture,Desk,7,0.15,3469.41,1137.84,2025,May,5,0.3279635442337458
+ORD-10107,2025-05-13,Customer 098,South,Consumer,Office Supplies,Pen Set,1,0.05,4.02,1.61,2025,May,5,0.400497512437811
+ORD-10517,2025-05-13,Customer 178,East,Corporate,Furniture,Desk,4,0.2,489.02,148.62,2025,May,5,0.303913950349679
+ORD-10621,2025-05-14,Customer 081,West,Home Office,Technology,Monitor,4,0.1,3104.62,698.92,2025,May,5,0.2251225592826175
+ORD-11059,2025-05-14,Customer 248,West,Consumer,Office Supplies,Notebook,2,0.25,13.37,3.98,2025,May,5,0.29768137621540763
+ORD-10527,2025-05-15,Customer 221,South,Home Office,Furniture,Office Chair,4,0.15,1522.07,369.36,2025,May,5,0.24266952242669523
+ORD-11168,2025-05-15,Customer 228,South,Consumer,Technology,Printer,5,0.1,2274.07,566.26,2025,May,5,0.24900728649513865
+ORD-10706,2025-05-16,Customer 021,West,Consumer,Office Supplies,Pen Set,7,0.2,219.62,71.24,2025,May,5,0.3243784719060195
+ORD-10135,2025-05-17,Customer 145,West,Home Office,Office Supplies,Storage Box,2,0.0,82.55,34.59,2025,May,5,0.4190187764990915
+ORD-10122,2025-05-17,Customer 081,East,Consumer,Office Supplies,Envelope,4,0.25,156.89,52.3,2025,May,5,0.3333545796417873
+ORD-11048,2025-05-17,Customer 049,West,Home Office,Technology,Laptop,7,0.05,2385.88,631.59,2025,May,5,0.2647199356212383
+ORD-10937,2025-05-17,Customer 154,West,Corporate,Furniture,Office Chair,6,0.25,1174.06,303.23,2025,May,5,0.2582747048702792
+ORD-10960,2025-05-18,Customer 034,South,Consumer,Office Supplies,Paper,7,0.0,52.67,22.9,2025,May,5,0.4347826086956521
+ORD-10309,2025-05-18,Customer 041,West,Corporate,Technology,Laptop,2,0.1,300.47,56.69,2025,May,5,0.18867108197157784
+ORD-10044,2025-05-19,Customer 185,North,Consumer,Office Supplies,Envelope,1,0.05,12.09,5.3,2025,May,5,0.43837882547559964
+ORD-10653,2025-05-19,Customer 014,West,Consumer,Technology,Printer,7,0.15,3221.19,770.03,2025,May,5,0.23905140646779605
+ORD-10572,2025-05-20,Customer 028,West,Home Office,Furniture,Bookshelf,5,0.2,2797.03,698.46,2025,May,5,0.24971487613647333
+ORD-10170,2025-05-20,Customer 075,Central,Corporate,Technology,Laptop,7,0.0,4268.73,1063.32,2025,May,5,0.24909516413546887
+ORD-10889,2025-05-20,Customer 178,East,Corporate,Technology,Keyboard,7,0.25,1043.6,193.68,2025,May,5,0.18558834802606364
+ORD-10388,2025-05-20,Customer 181,West,Corporate,Furniture,Bookshelf,4,0.25,510.87,107.75,2025,May,5,0.21091471411513693
+ORD-10808,2025-05-22,Customer 210,Central,Home Office,Furniture,Office Chair,6,0.25,595.02,140.0,2025,May,5,0.23528620886692886
+ORD-10887,2025-05-22,Customer 263,North,Home Office,Office Supplies,Pen Set,1,0.15,5.16,1.96,2025,May,5,0.3798449612403101
+ORD-10655,2025-05-22,Customer 240,West,Consumer,Furniture,Office Chair,4,0.0,1561.21,534.3,2025,May,5,0.34223454884352517
+ORD-10063,2025-05-23,Customer 108,North,Corporate,Office Supplies,Notebook,1,0.1,2.0,0.89,2025,May,5,0.445
+ORD-10296,2025-05-24,Customer 082,West,Corporate,Office Supplies,Storage Box,4,0.05,204.25,84.13,2025,May,5,0.4118971848225214
+ORD-10204,2025-05-24,Customer 256,Central,Consumer,Office Supplies,Pen Set,6,0.15,300.16,97.21,2025,May,5,0.32386060767590613
+ORD-10238,2025-05-25,Customer 136,North,Corporate,Technology,Mouse,5,0.15,4736.9,1183.08,2025,May,5,0.2497582807321244
+ORD-10986,2025-05-25,Customer 084,South,Corporate,Technology,Monitor,2,0.15,1086.62,197.2,2025,May,5,0.18148018626566786
+ORD-10623,2025-05-25,Customer 054,South,Consumer,Furniture,Desk,4,0.05,1351.41,376.75,2025,May,5,0.27878290082210433
+ORD-10035,2025-05-25,Customer 069,Central,Home Office,Office Supplies,Notebook,3,0.1,123.18,51.29,2025,May,5,0.41638252963143363
+ORD-10738,2025-05-25,Customer 061,West,Consumer,Furniture,Bookshelf,5,0.0,2838.11,890.51,2025,May,5,0.31376866999517283
+ORD-10250,2025-05-25,Customer 278,South,Home Office,Technology,Monitor,1,0.05,358.41,92.48,2025,May,5,0.2580285148293853
+ORD-10393,2025-05-26,Customer 126,East,Home Office,Furniture,Table,5,0.15,1582.71,318.62,2025,May,5,0.2013129379355662
+ORD-10340,2025-05-26,Customer 066,Central,Consumer,Technology,Mouse,3,0.0,690.31,177.54,2025,May,5,0.2571887992351263
+ORD-10840,2025-05-27,Customer 221,North,Consumer,Furniture,Office Chair,6,0.1,2871.71,864.4,2025,May,5,0.30100532435378224
+ORD-10445,2025-05-27,Customer 017,Central,Corporate,Office Supplies,Envelope,2,0.05,13.47,5.87,2025,May,5,0.4357832219747587
+ORD-11015,2025-05-27,Customer 052,North,Home Office,Office Supplies,Pen Set,5,0.0,36.34,15.97,2025,May,5,0.43946064942212437
+ORD-10682,2025-05-27,Customer 238,North,Consumer,Office Supplies,Paper,4,0.1,194.96,73.84,2025,May,5,0.3787443578169881
+ORD-10939,2025-05-30,Customer 228,North,Consumer,Office Supplies,Stapler,2,0.15,63.06,22.83,2025,May,5,0.36203615604186484
+ORD-10336,2025-05-30,Customer 003,South,Corporate,Furniture,Bookshelf,7,0.05,3545.05,1120.21,2025,May,5,0.31599272224651276
+ORD-10490,2025-05-30,Customer 221,South,Corporate,Technology,Headphones,2,0.0,605.21,189.7,2025,May,5,0.31344491994514295
+ORD-11077,2025-05-31,Customer 126,East,Corporate,Furniture,Bookshelf,3,0.0,1463.08,383.54,2025,May,5,0.26214561062963065
+ORD-10612,2025-05-31,Customer 020,Central,Corporate,Office Supplies,Envelope,3,0.05,106.15,47.92,2025,May,5,0.4514366462552991
+ORD-10924,2025-06-01,Customer 144,North,Consumer,Furniture,Table,6,0.15,3162.22,879.59,2025,Jun,6,0.27815585253397934
+ORD-10348,2025-06-01,Customer 281,East,Consumer,Office Supplies,Envelope,2,0.0,104.1,49.81,2025,Jun,6,0.4784822286263209
+ORD-10741,2025-06-01,Customer 279,North,Consumer,Office Supplies,Pen Set,1,0.1,49.32,15.78,2025,Jun,6,0.3199513381995134
+ORD-10604,2025-06-02,Customer 134,South,Corporate,Furniture,Filing Cabinet,1,0.0,313.98,115.2,2025,Jun,6,0.36690235046818265
+ORD-10821,2025-06-03,Customer 060,South,Consumer,Technology,Printer,3,0.1,2020.07,433.81,2025,Jun,6,0.21474998391144862
+ORD-10100,2025-06-04,Customer 200,East,Corporate,Technology,Headphones,3,0.15,2876.35,363.24,2025,Jun,6,0.12628504875971283
+ORD-11076,2025-06-05,Customer 252,East,Consumer,Office Supplies,Pen Set,5,0.1,88.31,35.73,2025,Jun,6,0.40459744083342764
+ORD-10482,2025-06-05,Customer 221,North,Corporate,Office Supplies,Storage Box,7,0.0,274.74,122.04,2025,Jun,6,0.444201790784014
+ORD-10843,2025-06-07,Customer 027,East,Consumer,Technology,Monitor,2,0.15,1506.53,440.12,2025,Jun,6,0.2921415438126025
+ORD-10904,2025-06-08,Customer 149,South,Consumer,Technology,Laptop,4,0.15,3591.23,803.93,2025,Jun,6,0.2238592348582519
+ORD-10550,2025-06-08,Customer 245,Central,Consumer,Technology,Laptop,3,0.2,2268.67,286.44,2025,Jun,6,0.1262589975624485
+ORD-10154,2025-06-08,Customer 069,North,Consumer,Office Supplies,Paper,6,0.0,45.76,19.64,2025,Jun,6,0.4291958041958042
+ORD-10387,2025-06-08,Customer 186,Central,Consumer,Office Supplies,Envelope,4,0.0,171.07,68.41,2025,Jun,6,0.39989477991465483
+ORD-10880,2025-06-09,Customer 045,South,Corporate,Office Supplies,Storage Box,7,0.1,326.23,117.78,2025,Jun,6,0.36103362658247246
+ORD-11038,2025-06-09,Customer 100,East,Consumer,Technology,Headphones,1,0.15,463.1,120.99,2025,Jun,6,0.2612610667242496
+ORD-10679,2025-06-09,Customer 132,North,Corporate,Office Supplies,Storage Box,3,0.0,124.96,52.07,2025,Jun,6,0.4166933418693982
+ORD-10872,2025-06-09,Customer 018,West,Consumer,Office Supplies,Storage Box,5,0.25,95.61,37.83,2025,Jun,6,0.39566990900533416
+ORD-11160,2025-06-12,Customer 275,South,Consumer,Technology,Printer,3,0.1,2420.34,559.91,2025,Jun,6,0.23133526694596623
+ORD-10636,2025-06-14,Customer 229,North,Corporate,Technology,Monitor,2,0.1,420.05,113.39,2025,Jun,6,0.26994405427925244
+ORD-10976,2025-06-15,Customer 238,East,Consumer,Office Supplies,Pen Set,7,0.0,289.41,116.73,2025,Jun,6,0.40333782523064166
+ORD-10673,2025-06-15,Customer 032,East,Consumer,Furniture,Table,5,0.1,915.63,263.88,2025,Jun,6,0.2881950132695521
+ORD-10838,2025-06-17,Customer 064,South,Consumer,Technology,Monitor,4,0.1,4161.85,1130.03,2025,Jun,6,0.27152107836659173
+ORD-11152,2025-06-20,Customer 135,North,Consumer,Furniture,Table,4,0.05,399.82,145.32,2025,Jun,6,0.3634635586013706
+ORD-10902,2025-06-20,Customer 207,North,Home Office,Technology,Mouse,6,0.25,534.68,117.35,2025,Jun,6,0.21947707039724695
+ORD-10385,2025-06-21,Customer 148,West,Home Office,Furniture,Bookshelf,1,0.05,281.78,77.78,2025,Jun,6,0.27603094612818513
+ORD-10703,2025-06-23,Customer 280,Central,Consumer,Technology,Keyboard,5,0.0,4184.78,1356.97,2025,Jun,6,0.3242631631770368
+ORD-10152,2025-06-24,Customer 046,South,Consumer,Technology,Laptop,6,0.25,3809.89,908.96,2025,Jun,6,0.23857906658722433
+ORD-10799,2025-06-25,Customer 286,Central,Consumer,Furniture,Filing Cabinet,2,0.0,500.38,147.58,2025,Jun,6,0.2949358487549463
+ORD-10947,2025-06-26,Customer 064,South,Home Office,Office Supplies,Storage Box,2,0.05,101.54,43.33,2025,Jun,6,0.4267283829032893
+ORD-10501,2025-06-28,Customer 119,South,Consumer,Technology,Laptop,7,0.0,989.16,238.05,2025,Jun,6,0.24065874074972707
+ORD-10810,2025-06-29,Customer 038,North,Consumer,Furniture,Desk,4,0.0,1229.31,366.98,2025,Jun,6,0.29852518892712177
+ORD-10846,2025-06-29,Customer 098,South,Corporate,Technology,Headphones,1,0.25,39.24,6.81,2025,Jun,6,0.17354740061162077
+ORD-10129,2025-06-30,Customer 158,East,Home Office,Office Supplies,Paper,7,0.1,58.06,23.98,2025,Jun,6,0.41302101274543573
+ORD-11014,2025-06-30,Customer 090,West,Corporate,Office Supplies,Paper,1,0.05,10.86,4.21,2025,Jun,6,0.3876611418047882
+ORD-10337,2025-06-30,Customer 246,West,Corporate,Technology,Printer,4,0.0,4275.95,1222.42,2025,Jun,6,0.28588266934833195
+ORD-10712,2025-06-30,Customer 142,West,Corporate,Furniture,Bookshelf,3,0.1,444.32,131.21,2025,Jun,6,0.2953051854519266
+ORD-10950,2025-07-01,Customer 223,West,Corporate,Office Supplies,Stapler,6,0.2,95.11,30.1,2025,Jul,7,0.3164756597623804
+ORD-10542,2025-07-01,Customer 232,East,Consumer,Technology,Headphones,7,0.0,2040.15,459.81,2025,Jul,7,0.22538048672891697
+ORD-10984,2025-07-03,Customer 097,South,Corporate,Technology,Monitor,7,0.1,5072.78,1046.33,2025,Jul,7,0.20626362665047568
+ORD-11002,2025-07-03,Customer 134,Central,Consumer,Technology,Headphones,7,0.2,4571.41,830.44,2025,Jul,7,0.18165948799166998
+ORD-11102,2025-07-03,Customer 082,West,Corporate,Office Supplies,Paper,5,0.05,116.3,51.06,2025,Jul,7,0.43903697334479796
+ORD-11068,2025-07-03,Customer 161,West,Corporate,Office Supplies,Pen Set,7,0.2,124.88,45.97,2025,Jul,7,0.3681133888532992
+ORD-10767,2025-07-04,Customer 148,Central,Home Office,Technology,Laptop,1,0.1,313.32,61.98,2025,Jul,7,0.19781692837993106
+ORD-10476,2025-07-04,Customer 264,North,Consumer,Technology,Keyboard,4,0.0,2389.9,617.63,2025,Jul,7,0.2584334072555337
+ORD-10256,2025-07-04,Customer 235,North,Home Office,Furniture,Office Chair,6,0.1,1178.49,269.97,2025,Jul,7,0.22908128197948224
+ORD-10140,2025-07-07,Customer 216,Central,Home Office,Furniture,Bookshelf,2,0.2,188.02,46.3,2025,Jul,7,0.24625039889373468
+ORD-10921,2025-07-07,Customer 245,South,Corporate,Technology,Printer,6,0.2,2820.69,763.93,2025,Jul,7,0.270830895986443
+ORD-11057,2025-07-07,Customer 217,South,Home Office,Technology,Laptop,7,0.05,3136.04,883.93,2025,Jul,7,0.28186183849695795
+ORD-10510,2025-07-09,Customer 184,West,Corporate,Technology,Headphones,5,0.05,729.33,166.68,2025,Jul,7,0.22853852165686314
+ORD-10661,2025-07-09,Customer 043,Central,Consumer,Office Supplies,Paper,6,0.0,172.9,65.57,2025,Jul,7,0.3792365529207634
+ORD-10166,2025-07-09,Customer 103,Central,Corporate,Technology,Monitor,2,0.15,1452.34,246.74,2025,Jul,7,0.1698913477560351
+ORD-10077,2025-07-09,Customer 294,East,Consumer,Furniture,Office Chair,3,0.05,1857.64,620.33,2025,Jul,7,0.33393445446911135
+ORD-10161,2025-07-10,Customer 232,East,Corporate,Technology,Monitor,2,0.0,1427.07,405.78,2025,Jul,7,0.2843448464336017
+ORD-10711,2025-07-11,Customer 164,North,Consumer,Technology,Laptop,3,0.05,1556.2,325.56,2025,Jul,7,0.20920190206914277
+ORD-10979,2025-07-12,Customer 185,West,Consumer,Technology,Headphones,3,0.0,2536.83,739.09,2025,Jul,7,0.29134392135066206
+ORD-10449,2025-07-13,Customer 260,Central,Home Office,Technology,Headphones,7,0.1,2730.13,527.69,2025,Jul,7,0.1932838363008355
+ORD-10032,2025-07-14,Customer 192,North,Home Office,Office Supplies,Stapler,6,0.2,132.28,46.48,2025,Jul,7,0.35137586936800724
+ORD-11188,2025-07-14,Customer 138,Central,Consumer,Office Supplies,Paper,6,0.25,120.42,39.75,2025,Jul,7,0.33009466865969106
+ORD-10067,2025-07-15,Customer 118,West,Corporate,Furniture,Bookshelf,4,0.1,1551.36,422.07,2025,Jul,7,0.27206451113861385
+ORD-10801,2025-07-16,Customer 025,South,Consumer,Technology,Headphones,2,0.0,88.71,27.81,2025,Jul,7,0.31349340547852556
+ORD-10041,2025-07-16,Customer 263,Central,Consumer,Office Supplies,Pen Set,7,0.0,231.2,92.37,2025,Jul,7,0.39952422145328725
+ORD-10325,2025-07-16,Customer 182,South,Home Office,Office Supplies,Storage Box,1,0.1,51.81,20.32,2025,Jul,7,0.392202277552596
+ORD-10145,2025-07-17,Customer 049,East,Consumer,Technology,Headphones,6,0.05,2203.6,578.4,2025,Jul,7,0.2624795788709385
+ORD-10202,2025-07-17,Customer 143,East,Corporate,Technology,Printer,3,0.2,1575.13,278.6,2025,Jul,7,0.17687428974116423
+ORD-10571,2025-07-17,Customer 156,Central,Consumer,Office Supplies,Pen Set,6,0.1,171.3,81.46,2025,Jul,7,0.4755399883245767
+ORD-10581,2025-07-18,Customer 102,West,Consumer,Office Supplies,Paper,2,0.2,75.33,23.18,2025,Jul,7,0.30771273065179877
+ORD-10747,2025-07-18,Customer 092,South,Consumer,Office Supplies,Stapler,6,0.25,157.55,40.52,2025,Jul,7,0.25718819422405587
+ORD-10057,2025-07-18,Customer 155,South,Consumer,Office Supplies,Pen Set,3,0.1,106.06,37.18,2025,Jul,7,0.3505562888930794
+ORD-10071,2025-07-19,Customer 205,East,Consumer,Technology,Headphones,2,0.0,1623.48,452.84,2025,Jul,7,0.2789316776307684
+ORD-10367,2025-07-19,Customer 061,Central,Home Office,Furniture,Desk,5,0.1,2452.7,657.16,2025,Jul,7,0.26793329799812454
+ORD-10216,2025-07-19,Customer 153,North,Corporate,Furniture,Bookshelf,2,0.1,967.02,284.05,2025,Jul,7,0.2937374614795971
+ORD-10684,2025-07-19,Customer 240,West,Corporate,Furniture,Desk,3,0.15,433.36,99.65,2025,Jul,7,0.2299473878530552
+ORD-11139,2025-07-20,Customer 040,West,Home Office,Furniture,Bookshelf,6,0.25,773.11,112.73,2025,Jul,7,0.1458136617040266
+ORD-10042,2025-07-20,Customer 285,North,Consumer,Office Supplies,Envelope,6,0.2,120.58,46.45,2025,Jul,7,0.3852214297561785
+ORD-10584,2025-07-22,Customer 174,Central,Corporate,Technology,Headphones,4,0.0,2634.28,655.49,2025,Jul,7,0.2488308000668114
+ORD-10409,2025-07-23,Customer 189,North,Consumer,Technology,Printer,5,0.1,3715.38,894.78,2025,Jul,7,0.24083135507000628
+ORD-10368,2025-07-23,Customer 089,South,Consumer,Technology,Keyboard,5,0.0,3003.02,689.89,2025,Jul,7,0.2297320697164854
+ORD-10419,2025-07-25,Customer 184,North,Consumer,Office Supplies,Pen Set,6,0.1,236.5,90.15,2025,Jul,7,0.38118393234672304
+ORD-10268,2025-07-25,Customer 133,West,Consumer,Office Supplies,Envelope,7,0.15,189.69,75.62,2025,Jul,7,0.3986504296483737
+ORD-11018,2025-07-25,Customer 213,West,Corporate,Furniture,Filing Cabinet,3,0.2,282.29,76.7,2025,Jul,7,0.27170640121860495
+ORD-10859,2025-07-26,Customer 298,Central,Consumer,Office Supplies,Storage Box,4,0.1,207.45,81.6,2025,Jul,7,0.3933477946493131
+ORD-10162,2025-07-27,Customer 073,Central,Consumer,Office Supplies,Storage Box,6,0.05,282.33,107.45,2025,Jul,7,0.3805830057025467
+ORD-11029,2025-07-27,Customer 206,East,Corporate,Office Supplies,Stapler,4,0.1,50.39,21.17,2025,Jul,7,0.420123040285771
+ORD-10124,2025-07-27,Customer 203,South,Consumer,Technology,Headphones,5,0.05,3017.06,776.4,2025,Jul,7,0.25733661246378925
+ORD-10961,2025-07-27,Customer 292,West,Consumer,Furniture,Table,3,0.1,1719.15,540.16,2025,Jul,7,0.31420178576622165
+ORD-11150,2025-07-28,Customer 047,South,Home Office,Office Supplies,Paper,5,0.0,92.74,34.81,2025,Jul,7,0.3753504420961829
+ORD-11043,2025-07-28,Customer 177,West,Corporate,Furniture,Office Chair,5,0.0,1651.12,459.13,2025,Jul,7,0.2780718542565047
+ORD-10404,2025-07-28,Customer 294,South,Consumer,Office Supplies,Stapler,5,0.1,241.97,97.02,2025,Jul,7,0.40095879654502625
+ORD-10143,2025-07-28,Customer 020,South,Corporate,Furniture,Desk,2,0.05,617.73,195.64,2025,Jul,7,0.3167079468376151
+ORD-10506,2025-07-30,Customer 252,West,Corporate,Technology,Laptop,2,0.25,1581.46,277.45,2025,Jul,7,0.17543915116411415
+ORD-10159,2025-07-31,Customer 248,Central,Corporate,Technology,Laptop,3,0.05,1268.24,364.87,2025,Jul,7,0.28769791206711665
+ORD-10783,2025-07-31,Customer 131,Central,Corporate,Furniture,Table,6,0.1,2404.07,707.93,2025,Jul,7,0.2944714588177548
+ORD-11054,2025-08-01,Customer 294,South,Consumer,Office Supplies,Stapler,5,0.15,247.26,78.21,2025,Aug,8,0.3163067216694977
+ORD-10306,2025-08-02,Customer 218,South,Consumer,Technology,Laptop,3,0.1,332.07,90.78,2025,Aug,8,0.273376095401572
+ORD-10907,2025-08-02,Customer 055,East,Consumer,Office Supplies,Stapler,5,0.25,157.18,56.0,2025,Aug,8,0.3562794248632141
+ORD-10457,2025-08-03,Customer 060,West,Corporate,Furniture,Table,3,0.0,142.48,39.22,2025,Aug,8,0.2752667040988209
+ORD-11006,2025-08-03,Customer 128,North,Consumer,Furniture,Bookshelf,1,0.25,334.87,94.43,2025,Aug,8,0.28199002598023115
+ORD-10936,2025-08-04,Customer 038,East,Consumer,Furniture,Desk,2,0.25,232.28,55.87,2025,Aug,8,0.2405286722920613
+ORD-10288,2025-08-09,Customer 152,South,Home Office,Office Supplies,Envelope,1,0.15,11.12,4.17,2025,Aug,8,0.375
+ORD-10598,2025-08-10,Customer 114,North,Corporate,Office Supplies,Stapler,5,0.0,217.74,95.45,2025,Aug,8,0.4383668595572701
+ORD-11013,2025-08-10,Customer 274,West,Home Office,Office Supplies,Storage Box,1,0.1,40.29,16.72,2025,Aug,8,0.41499131298088854
+ORD-10108,2025-08-15,Customer 195,South,Home Office,Furniture,Office Chair,4,0.05,1470.24,462.14,2025,Aug,8,0.3143296332571553
+ORD-10715,2025-08-16,Customer 262,North,Corporate,Technology,Keyboard,4,0.15,3169.32,665.57,2025,Aug,8,0.2100040387212399
+ORD-10920,2025-08-17,Customer 205,West,Corporate,Office Supplies,Paper,6,0.05,67.94,27.54,2025,Aug,8,0.4053576685310568
+ORD-10997,2025-08-18,Customer 172,Central,Consumer,Technology,Printer,3,0.25,499.16,114.17,2025,Aug,8,0.22872425675134225
+ORD-10555,2025-08-18,Customer 197,North,Consumer,Technology,Printer,4,0.1,3889.78,1065.24,2025,Aug,8,0.2738561049725177
+ORD-11075,2025-08-20,Customer 270,East,Consumer,Office Supplies,Paper,3,0.05,26.92,12.3,2025,Aug,8,0.45690936106983654
+ORD-10052,2025-08-23,Customer 044,South,Consumer,Technology,Headphones,3,0.0,1423.88,415.58,2025,Aug,8,0.2918644829620473
+ORD-10450,2025-08-23,Customer 254,West,Corporate,Office Supplies,Pen Set,3,0.2,25.25,9.07,2025,Aug,8,0.3592079207920792
+ORD-11031,2025-08-23,Customer 282,South,Corporate,Technology,Monitor,3,0.1,2140.22,504.3,2025,Aug,8,0.23562998196447096
+ORD-11153,2025-08-24,Customer 002,East,Corporate,Office Supplies,Pen Set,7,0.25,114.77,36.24,2025,Aug,8,0.3157619587000087
+ORD-10522,2025-08-24,Customer 245,South,Corporate,Furniture,Filing Cabinet,5,0.1,1523.67,429.09,2025,Aug,8,0.2816160979739707
+ORD-10836,2025-08-26,Customer 063,South,Consumer,Office Supplies,Storage Box,7,0.1,330.04,124.46,2025,Aug,8,0.3771058053569264
+ORD-11123,2025-08-26,Customer 174,Central,Consumer,Office Supplies,Paper,7,0.2,71.8,24.26,2025,Aug,8,0.337883008356546
+ORD-10435,2025-08-26,Customer 296,North,Corporate,Technology,Printer,1,0.1,87.53,18.66,2025,Aug,8,0.21318405118245173
+ORD-10521,2025-08-27,Customer 152,East,Corporate,Office Supplies,Stapler,7,0.0,296.67,117.17,2025,Aug,8,0.394950618532376
+ORD-10959,2025-08-28,Customer 232,Central,Home Office,Furniture,Filing Cabinet,5,0.0,3009.16,1124.32,2025,Aug,8,0.3736325087399806
+ORD-11004,2025-08-28,Customer 032,West,Consumer,Technology,Headphones,4,0.2,3067.98,810.25,2025,Aug,8,0.2640988533171663
+ORD-10356,2025-08-29,Customer 204,North,Consumer,Furniture,Table,6,0.25,2099.72,516.31,2025,Aug,8,0.24589469072066752
+ORD-10943,2025-08-29,Customer 078,North,Corporate,Office Supplies,Pen Set,5,0.0,255.15,105.77,2025,Aug,8,0.41454046639231823
+ORD-10514,2025-08-29,Customer 176,Central,Corporate,Furniture,Filing Cabinet,6,0.2,1723.0,516.66,2025,Aug,8,0.2998607080673244
+ORD-10195,2025-08-30,Customer 241,East,Corporate,Office Supplies,Notebook,3,0.15,139.94,37.22,2025,Aug,8,0.26597113048449333
+ORD-10488,2025-08-30,Customer 266,West,Consumer,Technology,Monitor,1,0.0,888.62,266.35,2025,Aug,8,0.29973441966194775
+ORD-10331,2025-08-31,Customer 047,North,Corporate,Office Supplies,Paper,4,0.05,45.68,18.73,2025,Aug,8,0.41002626970227674
+ORD-10240,2025-08-31,Customer 053,North,Home Office,Technology,Monitor,1,0.2,755.49,168.64,2025,Aug,8,0.2232193675627738
+ORD-10735,2025-09-01,Customer 018,Central,Consumer,Office Supplies,Pen Set,6,0.0,128.61,58.37,2025,Sep,9,0.4538527330689681
+ORD-10236,2025-09-01,Customer 274,East,Home Office,Technology,Headphones,2,0.0,2399.65,640.44,2025,Sep,9,0.2668889213010231
+ORD-10263,2025-09-02,Customer 064,North,Consumer,Furniture,Bookshelf,1,0.1,624.32,163.42,2025,Sep,9,0.26175679138903124
+ORD-10477,2025-09-03,Customer 196,Central,Consumer,Technology,Printer,7,0.05,5305.46,1328.29,2025,Sep,9,0.25036283375993784
+ORD-10562,2025-09-03,Customer 072,South,Home Office,Office Supplies,Notebook,7,0.2,196.87,63.18,2025,Sep,9,0.3209224361253619
+ORD-10208,2025-09-04,Customer 130,South,Consumer,Office Supplies,Envelope,6,0.0,27.52,10.42,2025,Sep,9,0.37863372093023256
+ORD-11000,2025-09-04,Customer 167,West,Home Office,Office Supplies,Envelope,7,0.25,151.12,43.53,2025,Sep,9,0.2880492323980942
+ORD-11132,2025-09-04,Customer 117,South,Consumer,Office Supplies,Envelope,7,0.1,52.35,19.82,2025,Sep,9,0.37860553963705823
+ORD-10504,2025-09-04,Customer 205,Central,Consumer,Office Supplies,Pen Set,5,0.15,94.96,36.01,2025,Sep,9,0.379212299915754
+ORD-10416,2025-09-04,Customer 020,West,Corporate,Office Supplies,Stapler,2,0.15,89.66,23.33,2025,Sep,9,0.2602052197189382
+ORD-10923,2025-09-04,Customer 155,Central,Consumer,Office Supplies,Storage Box,6,0.05,213.83,90.04,2025,Sep,9,0.4210821680774447
+ORD-10130,2025-09-04,Customer 150,West,Consumer,Office Supplies,Stapler,7,0.1,129.89,63.18,2025,Sep,9,0.4864115790284087
+ORD-10008,2025-09-06,Customer 237,South,Corporate,Technology,Printer,3,0.05,301.96,75.97,2025,Sep,9,0.2515896145184793
+ORD-11112,2025-09-07,Customer 181,South,Consumer,Office Supplies,Stapler,6,0.0,123.8,56.44,2025,Sep,9,0.45589660743134086
+ORD-11037,2025-09-07,Customer 292,North,Home Office,Office Supplies,Notebook,3,0.05,114.7,43.58,2025,Sep,9,0.37994768962510894
+ORD-11049,2025-09-07,Customer 235,North,Consumer,Furniture,Bookshelf,3,0.0,1369.27,476.88,2025,Sep,9,0.3482731674541909
+ORD-11115,2025-09-07,Customer 230,Central,Consumer,Technology,Laptop,4,0.0,4082.67,1008.43,2025,Sep,9,0.2470025742957427
+ORD-10525,2025-09-08,Customer 081,South,Consumer,Office Supplies,Envelope,4,0.25,81.92,27.13,2025,Sep,9,0.3311767578125
+ORD-10420,2025-09-11,Customer 125,South,Consumer,Technology,Headphones,1,0.1,814.01,188.66,2025,Sep,9,0.23176619451849487
+ORD-10165,2025-09-11,Customer 053,South,Corporate,Furniture,Office Chair,5,0.05,366.95,123.61,2025,Sep,9,0.3368578825453059
+ORD-11135,2025-09-13,Customer 067,North,Corporate,Office Supplies,Envelope,4,0.05,45.85,15.74,2025,Sep,9,0.3432933478735005
+ORD-10918,2025-09-14,Customer 091,West,Home Office,Furniture,Desk,5,0.05,151.98,40.9,2025,Sep,9,0.2691143571522569
+ORD-11061,2025-09-14,Customer 110,East,Consumer,Technology,Keyboard,4,0.1,2834.11,629.04,2025,Sep,9,0.22195327633719225
+ORD-11114,2025-09-14,Customer 239,North,Consumer,Office Supplies,Pen Set,6,0.0,150.31,59.02,2025,Sep,9,0.39265517929612137
+ORD-10885,2025-09-14,Customer 137,West,Consumer,Office Supplies,Pen Set,6,0.15,83.15,29.52,2025,Sep,9,0.3550210463018641
+ORD-10267,2025-09-15,Customer 244,West,Consumer,Technology,Keyboard,2,0.25,510.82,84.52,2025,Sep,9,0.16545945734309542
+ORD-10779,2025-09-15,Customer 228,North,Home Office,Office Supplies,Stapler,3,0.0,35.68,13.18,2025,Sep,9,0.3693946188340807
+ORD-10938,2025-09-15,Customer 082,North,Corporate,Technology,Mouse,4,0.15,1199.07,246.04,2025,Sep,9,0.20519235741032635
+ORD-10289,2025-09-16,Customer 057,Central,Consumer,Office Supplies,Paper,7,0.2,137.98,47.71,2025,Sep,9,0.3457747499637629
+ORD-10864,2025-09-16,Customer 020,North,Consumer,Furniture,Table,5,0.0,1575.39,530.9,2025,Sep,9,0.33699591847098176
+ORD-10209,2025-09-16,Customer 255,West,Corporate,Office Supplies,Notebook,3,0.0,149.14,52.03,2025,Sep,9,0.34886683652943545
+ORD-10371,2025-09-17,Customer 231,South,Home Office,Office Supplies,Envelope,6,0.05,173.62,67.11,2025,Sep,9,0.38653380946895516
+ORD-10528,2025-09-17,Customer 042,West,Corporate,Furniture,Filing Cabinet,7,0.05,3503.83,1049.73,2025,Sep,9,0.299595014598311
+ORD-11095,2025-09-18,Customer 269,North,Corporate,Technology,Mouse,4,0.1,3855.42,850.74,2025,Sep,9,0.220660784039093
+ORD-10287,2025-09-19,Customer 150,East,Consumer,Furniture,Filing Cabinet,5,0.25,1533.83,336.81,2025,Sep,9,0.21958756837459173
+ORD-10180,2025-09-19,Customer 120,South,Consumer,Office Supplies,Notebook,6,0.0,262.93,131.53,2025,Sep,9,0.5002472140873997
+ORD-11182,2025-09-21,Customer 073,North,Home Office,Office Supplies,Paper,3,0.05,36.58,15.92,2025,Sep,9,0.43521049753963914
+ORD-10892,2025-09-22,Customer 220,West,Corporate,Furniture,Bookshelf,4,0.15,90.63,28.1,2025,Sep,9,0.3100518592077679
+ORD-10179,2025-09-24,Customer 146,West,Consumer,Furniture,Filing Cabinet,3,0.25,205.61,44.36,2025,Sep,9,0.21574826127133892
+ORD-10592,2025-09-25,Customer 027,Central,Corporate,Furniture,Table,5,0.05,959.15,313.73,2025,Sep,9,0.3270916957722984
+ORD-10610,2025-09-25,Customer 178,Central,Consumer,Technology,Monitor,7,0.1,5897.41,1126.87,2025,Sep,9,0.19107879560688504
+ORD-10444,2025-09-25,Customer 018,North,Corporate,Office Supplies,Stapler,1,0.15,29.56,11.33,2025,Sep,9,0.38328822733423545
+ORD-10831,2025-09-25,Customer 198,East,Corporate,Furniture,Bookshelf,6,0.05,1007.71,337.55,2025,Sep,9,0.33496740133570174
+ORD-11078,2025-09-26,Customer 146,West,Consumer,Technology,Mouse,2,0.15,413.12,100.77,2025,Sep,9,0.24392428350116188
+ORD-10429,2025-09-27,Customer 128,East,Corporate,Office Supplies,Envelope,2,0.1,6.09,2.19,2025,Sep,9,0.35960591133004927
+ORD-11040,2025-09-28,Customer 099,East,Consumer,Office Supplies,Envelope,3,0.05,166.69,65.55,2025,Sep,9,0.39324494570760093
+ORD-10220,2025-09-29,Customer 227,South,Home Office,Office Supplies,Paper,2,0.15,24.15,8.91,2025,Sep,9,0.368944099378882
+ORD-10447,2025-09-29,Customer 173,East,Home Office,Office Supplies,Envelope,1,0.15,13.03,5.4,2025,Sep,9,0.4144282425172679
+ORD-10643,2025-09-29,Customer 074,Central,Home Office,Office Supplies,Pen Set,4,0.1,180.18,69.49,2025,Sep,9,0.38566988566988564
+ORD-10869,2025-09-30,Customer 079,North,Corporate,Office Supplies,Notebook,6,0.1,98.68,35.5,2025,Sep,9,0.359748682610458
+ORD-10374,2025-09-30,Customer 274,Central,Corporate,Office Supplies,Envelope,4,0.25,25.14,8.03,2025,Sep,9,0.3194112967382657
+ORD-10314,2025-10-01,Customer 231,East,Consumer,Office Supplies,Storage Box,4,0.2,155.83,35.0,2025,Oct,10,0.2246037348392479
+ORD-10255,2025-10-01,Customer 206,North,Consumer,Office Supplies,Paper,4,0.05,223.35,85.69,2025,Oct,10,0.38365793597492726
+ORD-10169,2025-10-01,Customer 267,East,Corporate,Furniture,Filing Cabinet,4,0.0,495.86,166.86,2025,Oct,10,0.3365062719315936
+ORD-11161,2025-10-01,Customer 139,Central,Consumer,Technology,Headphones,7,0.15,1917.04,572.17,2025,Oct,10,0.2984653424028711
+ORD-10442,2025-10-02,Customer 223,West,Home Office,Office Supplies,Paper,4,0.0,164.41,70.36,2025,Oct,10,0.4279545039839426
+ORD-10258,2025-10-02,Customer 292,East,Home Office,Office Supplies,Pen Set,6,0.25,128.59,42.85,2025,Oct,10,0.33322964460689014
+ORD-10214,2025-10-03,Customer 015,South,Consumer,Technology,Laptop,2,0.2,85.68,18.53,2025,Oct,10,0.21626984126984128
+ORD-10996,2025-10-03,Customer 063,Central,Consumer,Technology,Laptop,1,0.2,298.81,46.68,2025,Oct,10,0.15621967136307352
+ORD-10132,2025-10-04,Customer 108,South,Consumer,Office Supplies,Stapler,2,0.15,54.09,16.1,2025,Oct,10,0.2976520613791829
+ORD-10841,2025-10-06,Customer 123,North,Consumer,Technology,Laptop,1,0.2,908.85,204.96,2025,Oct,10,0.22551576167684437
+ORD-10970,2025-10-06,Customer 162,North,Consumer,Office Supplies,Envelope,7,0.05,63.15,28.6,2025,Oct,10,0.4528899445764054
+ORD-10744,2025-10-06,Customer 108,North,Corporate,Office Supplies,Paper,3,0.15,106.69,44.68,2025,Oct,10,0.41878339113318963
+ORD-11053,2025-10-07,Customer 115,North,Corporate,Office Supplies,Paper,1,0.1,6.1,2.51,2025,Oct,10,0.41147540983606556
+ORD-10163,2025-10-07,Customer 221,North,Consumer,Technology,Laptop,7,0.0,8357.39,2487.52,2025,Oct,10,0.2976431637149876
+ORD-10957,2025-10-07,Customer 171,North,Consumer,Furniture,Filing Cabinet,7,0.0,4146.53,1143.61,2025,Oct,10,0.2757992827737892
+ORD-10047,2025-10-08,Customer 198,East,Consumer,Office Supplies,Envelope,3,0.2,14.62,5.37,2025,Oct,10,0.36730506155950754
+ORD-10699,2025-10-09,Customer 051,North,Home Office,Technology,Printer,4,0.0,229.35,73.76,2025,Oct,10,0.32160453455417487
+ORD-10103,2025-10-09,Customer 255,West,Corporate,Office Supplies,Storage Box,2,0.0,79.82,32.69,2025,Oct,10,0.4095464795790529
+ORD-11086,2025-10-09,Customer 132,West,Home Office,Furniture,Office Chair,6,0.15,1133.86,289.26,2025,Oct,10,0.25511086024729684
+ORD-10617,2025-10-09,Customer 206,South,Home Office,Technology,Monitor,6,0.1,2331.56,435.6,2025,Oct,10,0.1868277033402529
+ORD-10186,2025-10-10,Customer 300,South,Consumer,Furniture,Filing Cabinet,7,0.05,2396.01,648.29,2025,Oct,10,0.27057065705068006
+ORD-10992,2025-10-11,Customer 176,Central,Corporate,Furniture,Desk,6,0.0,223.99,74.19,2025,Oct,10,0.3312201437564177
+ORD-10272,2025-10-13,Customer 267,South,Home Office,Office Supplies,Stapler,3,0.15,118.44,43.01,2025,Oct,10,0.3631374535629855
+ORD-10606,2025-10-14,Customer 142,North,Consumer,Technology,Keyboard,5,0.0,3978.68,1471.31,2025,Oct,10,0.3697985261443494
+ORD-10641,2025-10-14,Customer 115,East,Home Office,Technology,Printer,3,0.15,1364.66,360.93,2025,Oct,10,0.2644834610818812
+ORD-10395,2025-10-15,Customer 289,East,Consumer,Office Supplies,Notebook,3,0.1,159.98,55.35,2025,Oct,10,0.3459807475934492
+ORD-10982,2025-10-15,Customer 152,Central,Corporate,Technology,Laptop,1,0.1,376.29,100.8,2025,Oct,10,0.26787849796699353
+ORD-10150,2025-10-16,Customer 147,West,Home Office,Technology,Printer,7,0.1,6247.27,1395.71,2025,Oct,10,0.22341118600604742
+ORD-10686,2025-10-17,Customer 084,East,Consumer,Technology,Keyboard,5,0.0,1001.76,263.01,2025,Oct,10,0.26254791566842356
+ORD-10426,2025-10-17,Customer 268,East,Corporate,Office Supplies,Stapler,1,0.15,11.04,4.04,2025,Oct,10,0.36594202898550726
+ORD-10461,2025-10-17,Customer 031,West,Consumer,Furniture,Desk,4,0.15,976.91,262.29,2025,Oct,10,0.2684894207245294
+ORD-10622,2025-10-18,Customer 274,West,Corporate,Technology,Headphones,5,0.05,3675.16,1005.59,2025,Oct,10,0.27361801935153846
+ORD-10433,2025-10-18,Customer 047,North,Consumer,Furniture,Office Chair,6,0.2,2202.68,641.94,2025,Oct,10,0.29143588719196617
+ORD-10597,2025-10-19,Customer 003,East,Home Office,Technology,Headphones,7,0.2,1753.71,416.18,2025,Oct,10,0.23731403709849405
+ORD-10672,2025-10-20,Customer 048,West,Corporate,Technology,Mouse,1,0.05,809.87,168.46,2025,Oct,10,0.20800869275315792
+ORD-10486,2025-10-20,Customer 279,Central,Corporate,Office Supplies,Notebook,3,0.1,80.67,31.27,2025,Oct,10,0.3876286103880005
+ORD-10335,2025-10-20,Customer 141,East,Consumer,Technology,Monitor,1,0.1,940.71,212.95,2025,Oct,10,0.22637157040958422
+ORD-10279,2025-10-20,Customer 194,North,Consumer,Furniture,Table,6,0.0,3095.01,915.4,2025,Oct,10,0.29576641109398677
+ORD-10432,2025-10-20,Customer 081,North,Consumer,Furniture,Table,1,0.15,43.26,11.46,2025,Oct,10,0.2649098474341193
+ORD-10645,2025-10-21,Customer 288,East,Consumer,Office Supplies,Envelope,6,0.25,246.23,80.6,2025,Oct,10,0.3273362303537343
+ORD-11099,2025-10-21,Customer 288,Central,Corporate,Office Supplies,Pen Set,6,0.25,42.98,14.2,2025,Oct,10,0.3303862261516985
+ORD-10247,2025-10-21,Customer 006,Central,Consumer,Technology,Keyboard,6,0.2,3919.48,1014.94,2025,Oct,10,0.2589476155000153
+ORD-11141,2025-10-22,Customer 143,North,Consumer,Office Supplies,Notebook,1,0.05,54.71,24.91,2025,Oct,10,0.45530981539023946
+ORD-10019,2025-10-23,Customer 082,North,Home Office,Office Supplies,Notebook,5,0.0,176.77,62.0,2025,Oct,10,0.35073824744017645
+ORD-11173,2025-10-23,Customer 138,West,Corporate,Technology,Keyboard,3,0.1,3144.16,755.6,2025,Oct,10,0.24031855885196685
+ORD-10933,2025-10-23,Customer 075,East,Corporate,Office Supplies,Stapler,2,0.15,61.6,26.55,2025,Oct,10,0.4310064935064935
+ORD-10545,2025-10-24,Customer 277,North,Home Office,Technology,Mouse,4,0.2,3091.56,544.33,2025,Oct,10,0.17606968650131327
+ORD-10373,2025-10-24,Customer 090,South,Corporate,Office Supplies,Paper,5,0.25,205.92,64.55,2025,Oct,10,0.313471250971251
+ORD-10817,2025-10-24,Customer 184,West,Corporate,Furniture,Bookshelf,7,0.0,1021.34,398.66,2025,Oct,10,0.3903303503240841
+ORD-11164,2025-10-25,Customer 076,Central,Consumer,Furniture,Office Chair,4,0.2,1464.82,433.83,2025,Oct,10,0.2961660818394069
+ORD-10192,2025-10-25,Customer 289,Central,Corporate,Furniture,Bookshelf,6,0.15,814.72,221.94,2025,Oct,10,0.2724126080125687
+ORD-10544,2025-10-25,Customer 076,North,Consumer,Office Supplies,Stapler,5,0.0,231.57,77.31,2025,Oct,10,0.3338515351729499
+ORD-10944,2025-10-25,Customer 268,Central,Home Office,Office Supplies,Notebook,1,0.05,52.9,21.5,2025,Oct,10,0.4064272211720227
+ORD-10497,2025-10-25,Customer 113,West,Corporate,Office Supplies,Notebook,5,0.15,38.15,12.31,2025,Oct,10,0.32267365661861075
+ORD-10017,2025-10-25,Customer 206,South,Corporate,Office Supplies,Stapler,7,0.25,74.35,26.18,2025,Oct,10,0.35211835911230666
+ORD-11045,2025-10-26,Customer 131,North,Home Office,Office Supplies,Paper,1,0.2,37.92,10.93,2025,Oct,10,0.28823839662447254
+ORD-10402,2025-10-26,Customer 285,North,Corporate,Furniture,Table,2,0.0,81.11,28.68,2025,Oct,10,0.3535938848477376
+ORD-10879,2025-10-27,Customer 032,Central,Consumer,Technology,Monitor,1,0.05,671.93,191.6,2025,Oct,10,0.28514875061390327
+ORD-11174,2025-10-27,Customer 066,North,Corporate,Furniture,Table,4,0.0,1564.6,453.55,2025,Oct,10,0.2898823980570114
+ORD-11149,2025-10-27,Customer 056,West,Corporate,Office Supplies,Paper,4,0.1,177.89,76.25,2025,Oct,10,0.42863567373095735
+ORD-10827,2025-10-28,Customer 259,Central,Corporate,Technology,Laptop,7,0.15,3528.84,838.12,2025,Oct,10,0.2375058092744358
+ORD-10692,2025-10-29,Customer 094,North,Consumer,Office Supplies,Notebook,3,0.0,168.26,70.43,2025,Oct,10,0.41857839058599794
+ORD-11062,2025-10-30,Customer 067,South,Consumer,Technology,Keyboard,1,0.1,479.68,136.76,2025,Oct,10,0.2851067378252168
+ORD-10431,2025-10-31,Customer 095,South,Consumer,Office Supplies,Pen Set,5,0.2,196.36,68.07,2025,Oct,10,0.34665919739254425
+ORD-10321,2025-10-31,Customer 201,North,Consumer,Office Supplies,Envelope,3,0.1,97.11,40.67,2025,Oct,10,0.4188034188034188
+ORD-11196,2025-10-31,Customer 121,North,Home Office,Office Supplies,Paper,2,0.0,108.57,48.44,2025,Oct,10,0.44616376531270147
+ORD-10194,2025-11-02,Customer 107,Central,Consumer,Technology,Printer,5,0.0,3543.12,901.18,2025,Nov,11,0.25434645171487275
+ORD-10829,2025-11-02,Customer 041,Central,Consumer,Office Supplies,Paper,3,0.2,19.39,6.68,2025,Nov,11,0.3445074780814853
+ORD-10663,2025-11-02,Customer 144,Central,Corporate,Technology,Monitor,6,0.2,2745.74,612.59,2025,Nov,11,0.22310561087357145
+ORD-10225,2025-11-02,Customer 037,North,Corporate,Furniture,Filing Cabinet,2,0.05,1257.88,384.23,2025,Nov,11,0.3054583903075015
+ORD-10286,2025-11-03,Customer 046,West,Consumer,Technology,Monitor,7,0.1,4255.5,1310.91,2025,Nov,11,0.3080507578427917
+ORD-10988,2025-11-03,Customer 025,Central,Consumer,Office Supplies,Storage Box,5,0.2,71.67,26.77,2025,Nov,11,0.3735175108134505
+ORD-10770,2025-11-04,Customer 239,North,Consumer,Office Supplies,Stapler,3,0.0,117.97,50.31,2025,Nov,11,0.42646435534457916
+ORD-10499,2025-11-05,Customer 070,Central,Consumer,Office Supplies,Paper,2,0.15,96.38,37.35,2025,Nov,11,0.38752853289064126
+ORD-10110,2025-11-05,Customer 145,West,Consumer,Office Supplies,Pen Set,7,0.05,330.62,148.34,2025,Nov,11,0.4486721916399492
+ORD-10670,2025-11-06,Customer 259,South,Corporate,Technology,Laptop,6,0.0,274.68,68.15,2025,Nov,11,0.2481068880151449
+ORD-10697,2025-11-06,Customer 066,Central,Consumer,Furniture,Table,2,0.1,128.23,39.72,2025,Nov,11,0.30975590735397335
+ORD-10536,2025-11-06,Customer 011,North,Corporate,Furniture,Bookshelf,3,0.0,699.98,214.21,2025,Nov,11,0.30602302922940655
+ORD-10748,2025-11-07,Customer 134,North,Consumer,Furniture,Filing Cabinet,3,0.0,1607.33,539.37,2025,Nov,11,0.3355689248629715
+ORD-10188,2025-11-07,Customer 298,Central,Home Office,Office Supplies,Pen Set,1,0.1,43.37,17.75,2025,Nov,11,0.40926908000922296
+ORD-10304,2025-11-11,Customer 168,Central,Consumer,Technology,Monitor,6,0.15,5038.43,1391.83,2025,Nov,11,0.2762427978556812
+ORD-10413,2025-11-12,Customer 106,South,Consumer,Furniture,Desk,6,0.15,2018.36,623.62,2025,Nov,11,0.3089736221486752
+ORD-10160,2025-11-12,Customer 094,North,Consumer,Office Supplies,Stapler,2,0.1,58.62,19.8,2025,Nov,11,0.3377686796315251
+ORD-10384,2025-11-12,Customer 131,Central,Consumer,Furniture,Filing Cabinet,6,0.2,2996.31,739.92,2025,Nov,11,0.24694374080118545
+ORD-10837,2025-11-12,Customer 078,North,Home Office,Office Supplies,Paper,3,0.05,138.11,55.57,2025,Nov,11,0.40236043733256094
+ORD-10036,2025-11-12,Customer 265,Central,Consumer,Technology,Mouse,3,0.0,296.29,65.62,2025,Nov,11,0.22147220628438355
+ORD-11116,2025-11-13,Customer 072,South,Consumer,Technology,Mouse,1,0.0,845.42,258.89,2025,Nov,11,0.30622649097490007
+ORD-10191,2025-11-14,Customer 026,North,Corporate,Office Supplies,Pen Set,1,0.15,37.07,14.05,2025,Nov,11,0.37901267871594285
+ORD-10127,2025-11-14,Customer 167,North,Consumer,Technology,Keyboard,3,0.2,602.4,131.25,2025,Nov,11,0.2178784860557769
+ORD-10223,2025-11-14,Customer 182,Central,Consumer,Technology,Laptop,7,0.0,4842.28,1295.65,2025,Nov,11,0.26757023550889253
+ORD-10662,2025-11-15,Customer 070,South,Corporate,Office Supplies,Paper,5,0.0,219.41,80.55,2025,Nov,11,0.36712091518162343
+ORD-10390,2025-11-15,Customer 115,North,Consumer,Technology,Laptop,5,0.15,783.43,179.2,2025,Nov,11,0.22873773023754515
+ORD-10758,2025-11-15,Customer 097,South,Corporate,Furniture,Bookshelf,2,0.2,751.98,218.82,2025,Nov,11,0.29099178169632167
+ORD-11091,2025-11-15,Customer 181,North,Corporate,Office Supplies,Envelope,7,0.05,44.19,15.61,2025,Nov,11,0.35324734102738176
+ORD-10370,2025-11-16,Customer 138,South,Consumer,Technology,Laptop,5,0.05,4405.97,1084.59,2025,Nov,11,0.24616372785107477
+ORD-10040,2025-11-17,Customer 079,South,Corporate,Furniture,Table,2,0.2,838.22,236.95,2025,Nov,11,0.28268235069552144
+ORD-10316,2025-11-18,Customer 010,West,Home Office,Office Supplies,Stapler,2,0.2,76.36,25.94,2025,Nov,11,0.3397066526977475
+ORD-10540,2025-11-19,Customer 144,South,Corporate,Technology,Printer,1,0.2,877.87,163.3,2025,Nov,11,0.18601843097497353
+ORD-10733,2025-11-19,Customer 127,West,Home Office,Office Supplies,Notebook,6,0.25,227.85,75.36,2025,Nov,11,0.3307439104674128
+ORD-11180,2025-11-19,Customer 092,North,Consumer,Technology,Keyboard,2,0.2,1070.48,260.8,2025,Nov,11,0.24362902623122337
+ORD-10498,2025-11-20,Customer 187,East,Consumer,Technology,Printer,2,0.05,319.81,100.47,2025,Nov,11,0.31415527969732027
+ORD-10989,2025-11-20,Customer 201,South,Home Office,Office Supplies,Storage Box,6,0.05,207.0,94.47,2025,Nov,11,0.4563768115942029
+ORD-10502,2025-11-21,Customer 281,South,Consumer,Technology,Mouse,1,0.0,370.7,111.1,2025,Nov,11,0.29970326409495546
+ORD-11039,2025-11-21,Customer 244,West,Consumer,Office Supplies,Envelope,7,0.15,131.1,53.62,2025,Nov,11,0.4090007627765065
+ORD-10142,2025-11-21,Customer 184,Central,Consumer,Furniture,Table,3,0.2,600.72,188.02,2025,Nov,11,0.3129910773738181
+ORD-10925,2025-11-22,Customer 242,Central,Corporate,Technology,Mouse,7,0.0,1172.73,377.99,2025,Nov,11,0.3223163046907643
+ORD-10866,2025-11-22,Customer 239,South,Corporate,Office Supplies,Storage Box,7,0.25,164.79,61.59,2025,Nov,11,0.37374840706353546
+ORD-10198,2025-11-22,Customer 141,Central,Home Office,Office Supplies,Paper,6,0.0,142.79,44.95,2025,Nov,11,0.3147979550388683
+ORD-10412,2025-11-22,Customer 218,East,Consumer,Furniture,Desk,1,0.0,589.93,201.32,2025,Nov,11,0.3412608275558117
+ORD-10587,2025-11-23,Customer 093,South,Consumer,Office Supplies,Envelope,2,0.0,50.81,19.42,2025,Nov,11,0.38220822672702226
+ORD-10549,2025-11-25,Customer 008,East,Home Office,Furniture,Filing Cabinet,7,0.0,2312.23,838.36,2025,Nov,11,0.36257638729711145
+ORD-11083,2025-11-26,Customer 020,North,Consumer,Technology,Laptop,7,0.2,6708.95,1274.32,2025,Nov,11,0.18994328471668442
+ORD-10823,2025-11-26,Customer 173,West,Consumer,Technology,Monitor,1,0.1,374.34,102.26,2025,Nov,11,0.27317411978415346
+ORD-10464,2025-11-27,Customer 193,South,Consumer,Office Supplies,Stapler,3,0.2,42.26,17.57,2025,Nov,11,0.41575958353052533
+ORD-10403,2025-11-28,Customer 233,East,Home Office,Furniture,Office Chair,1,0.1,576.43,175.84,2025,Nov,11,0.30505004944225667
+ORD-10700,2025-11-28,Customer 107,East,Home Office,Furniture,Filing Cabinet,2,0.05,1149.41,374.54,2025,Nov,11,0.32585413385998035
+ORD-10881,2025-11-29,Customer 122,North,Consumer,Furniture,Desk,5,0.05,1116.03,321.96,2025,Nov,11,0.2884868686325636
+ORD-10559,2025-11-29,Customer 251,Central,Corporate,Technology,Laptop,1,0.0,632.73,195.32,2025,Nov,11,0.3086940717209552
+ORD-10211,2025-11-29,Customer 278,North,Corporate,Office Supplies,Notebook,3,0.1,142.02,50.75,2025,Nov,11,0.35734403605126036
+ORD-10156,2025-11-29,Customer 255,Central,Consumer,Technology,Keyboard,2,0.15,1370.22,304.07,2025,Nov,11,0.22191326940199382
+ORD-10358,2025-11-30,Customer 239,West,Consumer,Furniture,Table,7,0.15,2913.54,878.32,2025,Nov,11,0.30146145239124916
+ORD-10038,2025-11-30,Customer 284,West,Home Office,Technology,Laptop,4,0.1,2274.98,586.68,2025,Nov,11,0.25788358578976517
+ORD-10006,2025-12-01,Customer 025,East,Consumer,Office Supplies,Notebook,7,0.15,32.93,10.48,2025,Dec,12,0.3182508351047677
+ORD-11186,2025-12-01,Customer 269,East,Consumer,Furniture,Desk,7,0.0,3142.69,1058.33,2025,Dec,12,0.33675927310679704
+ORD-10086,2025-12-02,Customer 180,West,Corporate,Office Supplies,Stapler,1,0.0,8.63,2.83,2025,Dec,12,0.32792584009269987
+ORD-10074,2025-12-03,Customer 048,North,Corporate,Technology,Monitor,4,0.0,4064.22,1658.28,2025,Dec,12,0.40801925092637703
+ORD-10788,2025-12-04,Customer 278,North,Consumer,Furniture,Table,4,0.1,2362.58,713.59,2025,Dec,12,0.3020384494916574
+ORD-10455,2025-12-04,Customer 229,Central,Corporate,Office Supplies,Stapler,1,0.0,49.19,24.24,2025,Dec,12,0.492783085993088
+ORD-10705,2025-12-04,Customer 117,North,Consumer,Technology,Laptop,5,0.0,3610.79,909.53,2025,Dec,12,0.25189224518734127
+ORD-10301,2025-12-06,Customer 187,Central,Consumer,Technology,Keyboard,5,0.05,4007.4,943.12,2025,Dec,12,0.23534461246693616
+ORD-10743,2025-12-09,Customer 186,Central,Consumer,Technology,Laptop,4,0.2,222.13,59.03,2025,Dec,12,0.2657452842929816
+ORD-10717,2025-12-09,Customer 223,Central,Corporate,Furniture,Desk,7,0.15,2646.71,586.52,2025,Dec,12,0.22160342462906776
+ORD-10183,2025-12-10,Customer 067,South,Home Office,Technology,Printer,4,0.05,3541.88,938.87,2025,Dec,12,0.2650767389070211
+ORD-11167,2025-12-10,Customer 028,North,Corporate,Technology,Printer,1,0.15,443.5,98.21,2025,Dec,12,0.22144306651634724
+ORD-10226,2025-12-10,Customer 053,South,Consumer,Furniture,Desk,1,0.15,588.76,173.94,2025,Dec,12,0.2954344724505741
+ORD-10935,2025-12-10,Customer 247,West,Home Office,Office Supplies,Notebook,2,0.15,62.33,23.2,2025,Dec,12,0.37221241777635167
+ORD-10253,2025-12-11,Customer 141,North,Consumer,Furniture,Office Chair,4,0.0,1617.26,582.26,2025,Dec,12,0.3600286905012181
+ORD-11104,2025-12-12,Customer 142,North,Consumer,Furniture,Filing Cabinet,4,0.2,1054.51,197.85,2025,Dec,12,0.1876226873144873
+ORD-10895,2025-12-14,Customer 005,North,Consumer,Office Supplies,Notebook,2,0.0,104.44,39.62,2025,Dec,12,0.37935656836461124
+ORD-10635,2025-12-14,Customer 069,South,Corporate,Furniture,Filing Cabinet,1,0.05,328.39,99.97,2025,Dec,12,0.3044246170711654
+ORD-10749,2025-12-14,Customer 114,East,Consumer,Office Supplies,Pen Set,2,0.1,80.61,29.48,2025,Dec,12,0.36571145019228385
+ORD-10964,2025-12-15,Customer 105,North,Consumer,Technology,Printer,2,0.05,813.9,259.39,2025,Dec,12,0.3187000860056518
+ORD-10759,2025-12-17,Customer 043,West,Consumer,Office Supplies,Stapler,6,0.0,357.64,161.59,2025,Dec,12,0.4518230622972822
+ORD-10569,2025-12-18,Customer 187,Central,Consumer,Office Supplies,Storage Box,4,0.2,35.31,9.93,2025,Dec,12,0.28122344944774846
+ORD-10867,2025-12-19,Customer 222,North,Home Office,Technology,Headphones,6,0.1,4283.68,989.35,2025,Dec,12,0.2309579613790012
+ORD-10089,2025-12-20,Customer 161,North,Corporate,Office Supplies,Pen Set,6,0.0,319.91,136.44,2025,Dec,12,0.42649495170516705
+ORD-10303,2025-12-20,Customer 022,North,Consumer,Technology,Keyboard,1,0.1,404.27,89.33,2025,Dec,12,0.2209661859648255
+ORD-11193,2025-12-23,Customer 200,North,Corporate,Office Supplies,Paper,7,0.0,353.42,147.39,2025,Dec,12,0.4170392167958802
+ORD-10974,2025-12-24,Customer 190,Central,Corporate,Technology,Mouse,2,0.15,617.16,133.35,2025,Dec,12,0.2160703869336963
+ORD-10709,2025-12-24,Customer 276,South,Corporate,Office Supplies,Pen Set,7,0.05,197.08,76.83,2025,Dec,12,0.38984168865435354
+ORD-10088,2025-12-25,Customer 246,North,Consumer,Furniture,Desk,2,0.2,464.72,106.76,2025,Dec,12,0.22972972972972971
+ORD-11023,2025-12-25,Customer 193,East,Consumer,Office Supplies,Envelope,7,0.25,104.08,38.64,2025,Dec,12,0.3712528823981553
+ORD-10871,2025-12-26,Customer 010,Central,Home Office,Office Supplies,Paper,2,0.0,46.76,21.7,2025,Dec,12,0.46407185628742514
+ORD-10128,2025-12-26,Customer 038,West,Consumer,Office Supplies,Notebook,5,0.15,236.72,83.21,2025,Dec,12,0.3515123352483947
+ORD-11130,2025-12-26,Customer 129,West,Home Office,Furniture,Table,1,0.0,430.45,127.6,2025,Dec,12,0.29643396445580206
+ORD-10519,2025-12-27,Customer 141,Central,Home Office,Office Supplies,Stapler,6,0.1,141.86,45.92,2025,Dec,12,0.3236994219653179
+ORD-10084,2025-12-27,Customer 242,South,Home Office,Office Supplies,Stapler,6,0.1,14.56,5.87,2025,Dec,12,0.40315934065934067
+ORD-10400,2025-12-27,Customer 116,North,Consumer,Furniture,Filing Cabinet,2,0.15,551.82,155.64,2025,Dec,12,0.28204849407415455
+ORD-10125,2025-12-28,Customer 214,West,Consumer,Technology,Keyboard,7,0.15,2873.62,799.91,2025,Dec,12,0.2783631795435722
+ORD-10556,2025-12-29,Customer 255,South,Consumer,Technology,Printer,3,0.0,811.28,229.51,2025,Dec,12,0.2828986293264964
+ORD-10534,2025-12-29,Customer 208,North,Consumer,Office Supplies,Paper,7,0.05,355.7,147.12,2025,Dec,12,0.41360697216755693
+ORD-10848,2025-12-30,Customer 257,South,Consumer,Furniture,Filing Cabinet,7,0.05,1830.28,566.15,2025,Dec,12,0.30932425639792815
+ORD-10076,2025-12-30,Customer 149,Central,Consumer,Furniture,Table,5,0.1,539.41,171.17,2025,Dec,12,0.31732819191338685
+ORD-10224,2025-12-30,Customer 273,West,Consumer,Technology,Headphones,7,0.0,6138.48,1807.9,2025,Dec,12,0.29451916435339043

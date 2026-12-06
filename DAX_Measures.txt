@@ -1,0 +1,12 @@
+-- Create these measures in Power BI (Modeling > New measure)
+Total Sales = SUM(Orders[Sales])
+Total Profit = SUM(Orders[Profit])
+Total Orders = DISTINCTCOUNT(Orders[Order ID])
+Total Quantity = SUM(Orders[Quantity])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
+
+-- Optional calculated columns
+Order Year = YEAR(Orders[Order Date])
+Order Month = FORMAT(Orders[Order Date], "MMM")
+Order Month Number = MONTH(Orders[Order Date])
